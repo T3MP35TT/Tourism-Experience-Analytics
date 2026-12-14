@@ -1,0 +1,46 @@
+{
+  "source_rows": {
+    "Transaction": 52930,
+    "User": 33530,
+    "City": 9143,
+    "Continent": 6,
+    "Region": 22,
+    "Country": 165,
+    "Type": 17,
+    "Mode": 6,
+    "Item": 30,
+    "Updated_Item": 1698
+  },
+  "exact_duplicate_rows": {
+    "Transaction": 0,
+    "User": 0,
+    "City": 0,
+    "Continent": 0,
+    "Region": 0,
+    "Country": 0,
+    "Type": 0,
+    "Mode": 0,
+    "Item": 0,
+    "Updated_Item": 0
+  },
+  "transaction_rows_removed": 0,
+  "transactions_after_cleaning": 52930,
+  "repeated_user_attraction_period_mode_rows": 8333,
+  "user_city_country_key_mismatches": 6044,
+  "user_country_region_key_mismatches": 1,
+  "user_region_continent_key_mismatches": 19,
+  "users_with_missing_city_id": 4,
+  "catalogue": {
+    "base_catalogue_rows": 30,
+    "expanded_catalogue_rows": 1698,
+    "overlapping_attraction_ids": 30,
+    "base_only_rows_added": 0,
+    "final_catalogue_rows": 1698,
+    "transaction_attractions_present": 30,
+    "type_format_note": "Numeric type ids use Type.xlsx; text labels are normalized and retained."
+  },
+  "transaction_attraction_ids": 30,
+  "transaction_rows_missing_user_geo": 0,
+  "transaction_rows_missing_attraction": 0,
+  "ratings_outside_1_5_after_cleaning": 0
+}

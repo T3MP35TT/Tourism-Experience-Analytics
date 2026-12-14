@@ -1,0 +1,3374 @@
+Continent,Country,VisitMode,AttractionId,AttractionCategory,MeanRating,Interactions,Users
+Africa,Algeria,Friends,369,Beaches,4.0,1,1
+Africa,Algeria,Friends,640,Nature & Wildlife Areas,4.0,1,1
+Africa,Algeria,Solo,369,Beaches,5.0,1,1
+Africa,Algeria,Solo,748,Points of Interest & Landmarks,5.0,1,1
+Africa,Angola,Couples,640,Nature & Wildlife Areas,2.5,2,2
+Africa,Angola,Couples,749,Waterfalls,3.0,1,1
+Africa,Angola,Family,748,Points of Interest & Landmarks,3.0,1,1
+Africa,Angola,Family,824,Religious Sites,5.0,1,1
+Africa,Angola,Friends,824,Religious Sites,3.0,1,1
+Africa,Botswana,Business,673,Beaches,5.0,1,1
+Africa,Botswana,Family,481,Beaches,5.0,2,2
+Africa,Botswana,Solo,640,Nature & Wildlife Areas,3.0,1,1
+Africa,Burkina Faso,Couples,650,Beaches,3.0,1,1
+Africa,Cameroon,Family,640,Nature & Wildlife Areas,3.0,1,1
+Africa,Cameroon,Family,748,Points of Interest & Landmarks,4.0,1,1
+Africa,Cape Verde,Couples,748,Points of Interest & Landmarks,4.0,1,1
+Africa,Chad,Solo,888,National Parks,3.0,1,1
+Africa,Egypt,Couples,369,Beaches,1.5,2,2
+Africa,Egypt,Couples,481,Beaches,4.5,2,2
+Africa,Egypt,Couples,640,Nature & Wildlife Areas,4.086956521739131,23,23
+Africa,Egypt,Couples,673,Beaches,3.875,8,8
+Africa,Egypt,Couples,737,Religious Sites,4.0,6,6
+Africa,Egypt,Couples,748,Points of Interest & Landmarks,4.4375,16,16
+Africa,Egypt,Couples,749,Waterfalls,4.2727272727272725,11,11
+Africa,Egypt,Couples,824,Religious Sites,4.0,2,2
+Africa,Egypt,Couples,841,Water Parks,4.857142857142857,14,14
+Africa,Egypt,Family,1171,Volcanos,5.0,1,1
+Africa,Egypt,Family,369,Beaches,1.5,2,2
+Africa,Egypt,Family,640,Nature & Wildlife Areas,4.6,5,5
+Africa,Egypt,Family,673,Beaches,5.0,1,1
+Africa,Egypt,Family,737,Religious Sites,5.0,1,1
+Africa,Egypt,Family,748,Points of Interest & Landmarks,5.0,4,4
+Africa,Egypt,Family,749,Waterfalls,5.0,1,1
+Africa,Egypt,Family,824,Religious Sites,4.0,3,3
+Africa,Egypt,Family,841,Water Parks,4.333333333333333,3,3
+Africa,Egypt,Friends,481,Beaches,4.0,2,2
+Africa,Egypt,Friends,640,Nature & Wildlife Areas,4.5,4,4
+Africa,Egypt,Friends,673,Beaches,3.5,2,2
+Africa,Egypt,Friends,737,Religious Sites,4.5,2,2
+Africa,Egypt,Friends,748,Points of Interest & Landmarks,4.0,7,7
+Africa,Egypt,Friends,749,Waterfalls,4.5,2,2
+Africa,Egypt,Friends,824,Religious Sites,5.0,3,3
+Africa,Egypt,Friends,841,Water Parks,5.0,6,6
+Africa,Egypt,Solo,369,Beaches,4.0,2,2
+Africa,Egypt,Solo,640,Nature & Wildlife Areas,3.5,4,4
+Africa,Egypt,Solo,737,Religious Sites,5.0,1,1
+Africa,Egypt,Solo,748,Points of Interest & Landmarks,3.0,1,1
+Africa,Egypt,Solo,749,Waterfalls,5.0,1,1
+Africa,Egypt,Solo,824,Religious Sites,4.5,2,2
+Africa,Ethiopia,Couples,748,Points of Interest & Landmarks,3.0,1,1
+Africa,Ethiopia,Couples,824,Religious Sites,5.0,1,1
+Africa,Ghana,Couples,369,Beaches,4.0,1,1
+Africa,Ghana,Family,369,Beaches,5.0,1,1
+Africa,Ghana,Family,673,Beaches,4.0,1,1
+Africa,Ghana,Friends,640,Nature & Wildlife Areas,4.0,1,1
+Africa,Ghana,Solo,748,Points of Interest & Landmarks,5.0,1,1
+Africa,Kenya,Couples,640,Nature & Wildlife Areas,5.0,1,1
+Africa,Kenya,Couples,748,Points of Interest & Landmarks,5.0,1,1
+Africa,Kenya,Couples,749,Waterfalls,3.0,1,1
+Africa,Kenya,Family,841,Water Parks,5.0,1,1
+Africa,Kenya,Friends,481,Beaches,5.0,1,1
+Africa,Kenya,Friends,640,Nature & Wildlife Areas,4.0,1,1
+Africa,Kenya,Friends,650,Beaches,4.5,2,2
+Africa,Kenya,Friends,673,Beaches,4.0,1,1
+Africa,Kenya,Friends,748,Points of Interest & Landmarks,4.0,2,2
+Africa,Kenya,Friends,824,Religious Sites,2.0,1,1
+Africa,Kenya,Solo,369,Beaches,3.0,1,1
+Africa,Kenya,Solo,824,Religious Sites,4.0,1,1
+Africa,Mauritius,Couples,369,Beaches,3.0,1,1
+Africa,Mauritius,Couples,640,Nature & Wildlife Areas,4.666666666666667,3,3
+Africa,Mauritius,Couples,650,Beaches,3.0,1,1
+Africa,Mauritius,Couples,737,Religious Sites,5.0,1,1
+Africa,Mauritius,Couples,748,Points of Interest & Landmarks,3.0,1,1
+Africa,Mauritius,Family,481,Beaches,5.0,1,1
+Africa,Mauritius,Family,640,Nature & Wildlife Areas,4.25,4,4
+Africa,Mauritius,Family,748,Points of Interest & Landmarks,4.5,2,2
+Africa,Mauritius,Family,749,Waterfalls,3.0,1,1
+Africa,Mauritius,Family,824,Religious Sites,5.0,1,1
+Africa,Mauritius,Family,841,Water Parks,4.0,1,1
+Africa,Mauritius,Friends,369,Beaches,1.0,1,1
+Africa,Mauritius,Friends,673,Beaches,4.5,2,2
+Africa,Mauritius,Friends,737,Religious Sites,3.5,2,2
+Africa,Mauritius,Friends,748,Points of Interest & Landmarks,4.333333333333333,3,3
+Africa,Mauritius,Friends,824,Religious Sites,4.0,2,2
+Africa,Mauritius,Friends,841,Water Parks,4.0,1,1
+Africa,Mauritius,Solo,673,Beaches,5.0,1,1
+Africa,Mauritius,Solo,841,Water Parks,5.0,1,1
+Africa,Morocco,Couples,640,Nature & Wildlife Areas,1.0,1,1
+Africa,Morocco,Couples,748,Points of Interest & Landmarks,4.0,2,2
+Africa,Morocco,Family,481,Beaches,5.0,1,1
+Africa,Morocco,Family,673,Beaches,5.0,1,1
+Africa,Morocco,Family,748,Points of Interest & Landmarks,5.0,1,1
+Africa,Morocco,Family,749,Waterfalls,5.0,1,1
+Africa,Morocco,Friends,369,Beaches,2.0,1,1
+Africa,Morocco,Friends,640,Nature & Wildlife Areas,5.0,2,2
+Africa,Morocco,Friends,737,Religious Sites,4.0,1,1
+Africa,Morocco,Friends,824,Religious Sites,4.0,1,1
+Africa,Morocco,Friends,841,Water Parks,5.0,1,1
+Africa,Morocco,Solo,673,Beaches,4.0,1,1
+Africa,Morocco,Solo,737,Religious Sites,5.0,1,1
+Africa,Mozambique,Couples,650,Beaches,4.0,1,1
+Africa,Mozambique,Solo,369,Beaches,3.0,1,1
+Africa,NIGERIA,Couples,369,Beaches,3.0,1,1
+Africa,NIGERIA,Couples,650,Beaches,5.0,1,1
+Africa,NIGERIA,Couples,737,Religious Sites,5.0,1,1
+Africa,NIGERIA,Couples,748,Points of Interest & Landmarks,3.0,1,1
+Africa,NIGERIA,Family,640,Nature & Wildlife Areas,3.0,1,1
+Africa,NIGERIA,Friends,737,Religious Sites,4.0,1,1
+Africa,NIGERIA,Friends,748,Points of Interest & Landmarks,3.0,1,1
+Africa,NIGERIA,Solo,640,Nature & Wildlife Areas,3.0,1,1
+Africa,Namibia,Couples,481,Beaches,4.0,1,1
+Africa,Namibia,Friends,748,Points of Interest & Landmarks,5.0,1,1
+Africa,Namibia,Solo,1278,History Museums,5.0,1,1
+Africa,Namibia,Solo,748,Points of Interest & Landmarks,5.0,1,1
+Africa,Rwanda,Solo,1238,Ancient Ruins,4.333333333333333,1,1
+Africa,Rwanda,Solo,640,Nature & Wildlife Areas,4.0,1,1
+Africa,Senegal,Couples,748,Points of Interest & Landmarks,2.0,1,1
+Africa,Senegal,Couples,824,Religious Sites,4.0,1,1
+Africa,Senegal,Family,1278,History Museums,5.0,1,1
+Africa,Senegal,Family,748,Points of Interest & Landmarks,4.0,1,1
+Africa,Seychelles,Couples,640,Nature & Wildlife Areas,4.0,1,1
+Africa,Seychelles,Couples,748,Points of Interest & Landmarks,3.0,1,1
+Africa,South Africa,Business,369,Beaches,3.0,1,1
+Africa,South Africa,Business,640,Nature & Wildlife Areas,4.0,1,1
+Africa,South Africa,Business,824,Religious Sites,5.0,1,1
+Africa,South Africa,Couples,1171,Volcanos,3.428571428571429,2,2
+Africa,South Africa,Couples,1220,Ballets,4.0,1,1
+Africa,South Africa,Couples,369,Beaches,3.8181818181818183,33,33
+Africa,South Africa,Couples,481,Beaches,4.428571428571429,14,14
+Africa,South Africa,Couples,640,Nature & Wildlife Areas,4.310975609756097,82,82
+Africa,South Africa,Couples,650,Beaches,4.2063492063492065,21,21
+Africa,South Africa,Couples,673,Beaches,3.3529411764705883,17,17
+Africa,South Africa,Couples,737,Religious Sites,4.0,28,28
+Africa,South Africa,Couples,748,Points of Interest & Landmarks,4.2439024390243905,41,41
+Africa,South Africa,Couples,749,Waterfalls,3.533333333333333,15,15
+Africa,South Africa,Couples,824,Religious Sites,3.75,16,16
+Africa,South Africa,Couples,841,Water Parks,4.777777777777778,18,18
+Africa,South Africa,Couples,888,National Parks,4.0,1,1
+Africa,South Africa,Family,369,Beaches,3.3,10,10
+Africa,South Africa,Family,481,Beaches,3.642857142857143,14,14
+Africa,South Africa,Family,640,Nature & Wildlife Areas,4.238095238095238,24,24
+Africa,South Africa,Family,650,Beaches,3.5,6,6
+Africa,South Africa,Family,673,Beaches,3.7142857142857144,7,7
+Africa,South Africa,Family,737,Religious Sites,3.0,5,5
+Africa,South Africa,Family,748,Points of Interest & Landmarks,4.0,15,15
+Africa,South Africa,Family,749,Waterfalls,3.6666666666666665,15,15
+Africa,South Africa,Family,824,Religious Sites,3.0,5,5
+Africa,South Africa,Family,841,Water Parks,4.695652173913044,23,23
+Africa,South Africa,Friends,1220,Ballets,3.3333333333333335,1,1
+Africa,South Africa,Friends,369,Beaches,3.4615384615384617,13,13
+Africa,South Africa,Friends,481,Beaches,4.5,4,4
+Africa,South Africa,Friends,640,Nature & Wildlife Areas,4.0,32,32
+Africa,South Africa,Friends,650,Beaches,4.5,4,4
+Africa,South Africa,Friends,673,Beaches,4.166666666666667,12,12
+Africa,South Africa,Friends,737,Religious Sites,4.0,9,9
+Africa,South Africa,Friends,748,Points of Interest & Landmarks,4.315789473684211,19,19
+Africa,South Africa,Friends,749,Waterfalls,3.625,8,8
+Africa,South Africa,Friends,824,Religious Sites,4.0,5,5
+Africa,South Africa,Friends,841,Water Parks,4.666666666666667,12,12
+Africa,South Africa,Solo,369,Beaches,2.5,2,2
+Africa,South Africa,Solo,640,Nature & Wildlife Areas,4.25,12,12
+Africa,South Africa,Solo,650,Beaches,5.0,2,2
+Africa,South Africa,Solo,673,Beaches,1.5,2,2
+Africa,South Africa,Solo,737,Religious Sites,3.8,5,5
+Africa,South Africa,Solo,748,Points of Interest & Landmarks,4.166666666666667,6,6
+Africa,South Africa,Solo,749,Waterfalls,4.5,2,2
+Africa,South Africa,Solo,824,Religious Sites,4.0,1,1
+Africa,Sudan,Couples,748,Points of Interest & Landmarks,5.0,1,1
+Africa,Tanzania,Couples,640,Nature & Wildlife Areas,4.0,2,2
+Africa,Tanzania,Couples,737,Religious Sites,3.0,1,1
+Africa,Tanzania,Family,640,Nature & Wildlife Areas,4.0,2,2
+Africa,Tanzania,Family,673,Beaches,5.0,1,1
+Africa,Tanzania,Family,748,Points of Interest & Landmarks,3.0,1,1
+Africa,Tanzania,Solo,640,Nature & Wildlife Areas,4.0,1,1
+Africa,Tunisia,Couples,640,Nature & Wildlife Areas,3.0,1,1
+Africa,Tunisia,Family,640,Nature & Wildlife Areas,4.5,2,2
+Africa,Tunisia,Family,748,Points of Interest & Landmarks,5.0,1,1
+Africa,Tunisia,Family,749,Waterfalls,4.0,1,1
+Africa,Tunisia,Friends,748,Points of Interest & Landmarks,5.0,1,1
+Africa,Uganda,Couples,1238,Ancient Ruins,4.5,1,1
+Africa,Zambia,Couples,749,Waterfalls,4.0,1,1
+Africa,Zambia,Friends,749,Waterfalls,2.0,1,1
+Africa,Zimbabwe,Solo,481,Beaches,5.0,1,1
+America,Argentina,Couples,1297,Historic Sites,4.0,1,1
+America,Argentina,Couples,369,Beaches,2.5,2,2
+America,Argentina,Couples,481,Beaches,5.0,1,1
+America,Argentina,Couples,640,Nature & Wildlife Areas,4.666666666666667,6,6
+America,Argentina,Couples,650,Beaches,4.0,1,1
+America,Argentina,Couples,673,Beaches,4.0,1,1
+America,Argentina,Couples,737,Religious Sites,5.0,2,2
+America,Argentina,Couples,748,Points of Interest & Landmarks,4.0,2,2
+America,Argentina,Couples,824,Religious Sites,4.0,2,2
+America,Argentina,Family,369,Beaches,2.0,1,1
+America,Argentina,Family,748,Points of Interest & Landmarks,5.0,1,1
+America,Argentina,Friends,369,Beaches,1.0,1,1
+America,Argentina,Friends,481,Beaches,4.0,1,1
+America,Argentina,Friends,640,Nature & Wildlife Areas,4.5,2,2
+America,Argentina,Friends,650,Beaches,4.5,2,2
+America,Argentina,Friends,737,Religious Sites,5.0,1,1
+America,Argentina,Friends,749,Waterfalls,3.0,1,1
+America,Argentina,Friends,824,Religious Sites,4.0,2,2
+America,Argentina,Solo,640,Nature & Wildlife Areas,4.0,1,1
+America,Bahamas,Couples,640,Nature & Wildlife Areas,5.0,1,1
+America,Bahamas,Family,749,Waterfalls,3.0,1,1
+America,Bahamas,Family,841,Water Parks,5.0,1,1
+America,Bahamas,Solo,640,Nature & Wildlife Areas,5.0,1,1
+America,Barbados,Family,640,Nature & Wildlife Areas,4.0,1,1
+America,Barbados,Friends,748,Points of Interest & Landmarks,5.0,1,1
+America,Belize,Couples,640,Nature & Wildlife Areas,5.0,1,1
+America,Belize,Family,640,Nature & Wildlife Areas,4.0,1,1
+America,Bolivia,Couples,369,Beaches,5.0,1,1
+America,Brazil,Business,481,Beaches,5.0,1,1
+America,Brazil,Couples,1225,Ancient Ruins,1.0,1,1
+America,Brazil,Couples,369,Beaches,2.0,5,5
+America,Brazil,Couples,481,Beaches,4.25,4,4
+America,Brazil,Couples,640,Nature & Wildlife Areas,4.555555555555555,18,18
+America,Brazil,Couples,650,Beaches,2.5,2,2
+America,Brazil,Couples,673,Beaches,2.0,3,3
+America,Brazil,Couples,737,Religious Sites,4.333333333333333,3,3
+America,Brazil,Couples,748,Points of Interest & Landmarks,4.2272727272727275,11,11
+America,Brazil,Couples,749,Waterfalls,4.333333333333333,3,3
+America,Brazil,Couples,824,Religious Sites,4.5,10,10
+America,Brazil,Family,1166,Flea & Street Markets,3.0,1,1
+America,Brazil,Family,369,Beaches,4.0,1,1
+America,Brazil,Family,481,Beaches,5.0,1,1
+America,Brazil,Family,640,Nature & Wildlife Areas,3.8125,8,8
+America,Brazil,Family,673,Beaches,3.5,2,2
+America,Brazil,Family,748,Points of Interest & Landmarks,5.0,1,1
+America,Brazil,Family,841,Water Parks,4.75,2,2
+America,Brazil,Family,888,National Parks,5.0,1,1
+America,Brazil,Friends,1297,Historic Sites,3.0,1,1
+America,Brazil,Friends,369,Beaches,2.5,2,2
+America,Brazil,Friends,481,Beaches,4.0,1,1
+America,Brazil,Friends,640,Nature & Wildlife Areas,4.2,10,10
+America,Brazil,Friends,673,Beaches,5.0,1,1
+America,Brazil,Friends,748,Points of Interest & Landmarks,4.0,5,5
+America,Brazil,Friends,749,Waterfalls,3.6666666666666665,3,3
+America,Brazil,Friends,824,Religious Sites,4.5,4,4
+America,Brazil,Friends,841,Water Parks,5.0,3,3
+America,Brazil,Solo,369,Beaches,3.0,3,3
+America,Brazil,Solo,481,Beaches,4.0,1,1
+America,Brazil,Solo,640,Nature & Wildlife Areas,4.0,8,8
+America,Brazil,Solo,737,Religious Sites,4.333333333333333,3,3
+America,Brazil,Solo,749,Waterfalls,5.0,1,1
+America,Brazil,Solo,824,Religious Sites,4.333333333333333,3,3
+America,Brazil,Solo,920,Neighborhoods,5.0,1,1
+America,Canada,Business,369,Beaches,5.0,1,1
+America,Canada,Business,481,Beaches,5.0,2,2
+America,Canada,Business,640,Nature & Wildlife Areas,5.0,3,3
+America,Canada,Business,748,Points of Interest & Landmarks,4.5,2,2
+America,Canada,Couples,1171,Volcanos,3.5,2,2
+America,Canada,Couples,1225,Ancient Ruins,3.5,2,2
+America,Canada,Couples,1238,Ancient Ruins,4.166666666666667,3,3
+America,Canada,Couples,1297,Historic Sites,3.888888888888889,3,3
+America,Canada,Couples,369,Beaches,3.1,35,35
+America,Canada,Couples,481,Beaches,4.413793103448276,29,29
+America,Canada,Couples,640,Nature & Wildlife Areas,4.456696595585485,297,297
+America,Canada,Couples,650,Beaches,3.776595744680851,47,47
+America,Canada,Couples,673,Beaches,3.8970588235294117,34,34
+America,Canada,Couples,737,Religious Sites,3.953488372093023,43,43
+America,Canada,Couples,748,Points of Interest & Landmarks,4.161458333333333,96,96
+America,Canada,Couples,749,Waterfalls,3.7666666666666666,30,30
+America,Canada,Couples,824,Religious Sites,4.105263157894737,57,57
+America,Canada,Couples,841,Water Parks,4.615384615384615,13,13
+America,Canada,Couples,937,Points of Interest & Landmarks,3.0,1,1
+America,Canada,Family,1278,History Museums,3.6666666666666665,1,1
+America,Canada,Family,1297,Historic Sites,5.0,1,1
+America,Canada,Family,369,Beaches,3.2222222222222223,9,9
+America,Canada,Family,481,Beaches,4.625,8,8
+America,Canada,Family,640,Nature & Wildlife Areas,4.347222222222222,72,72
+America,Canada,Family,650,Beaches,4.117647058823529,17,17
+America,Canada,Family,673,Beaches,3.6666666666666665,15,15
+America,Canada,Family,737,Religious Sites,4.4,15,15
+America,Canada,Family,748,Points of Interest & Landmarks,4.394444444444445,30,30
+America,Canada,Family,749,Waterfalls,3.6333333333333337,10,10
+America,Canada,Family,824,Religious Sites,4.25,12,12
+America,Canada,Family,841,Water Parks,4.673076923076923,26,26
+America,Canada,Family,888,National Parks,4.0,1,1
+America,Canada,Friends,1220,Ballets,4.0,1,1
+America,Canada,Friends,1278,History Museums,3.8,1,1
+America,Canada,Friends,369,Beaches,3.0,10,10
+America,Canada,Friends,481,Beaches,4.555555555555555,9,9
+America,Canada,Friends,640,Nature & Wildlife Areas,4.337301587301587,84,84
+America,Canada,Friends,650,Beaches,4.111111111111112,12,12
+America,Canada,Friends,673,Beaches,3.8666666666666667,15,15
+America,Canada,Friends,737,Religious Sites,3.888888888888889,15,15
+America,Canada,Friends,748,Points of Interest & Landmarks,4.2976190476190474,42,42
+America,Canada,Friends,749,Waterfalls,3.75,20,20
+America,Canada,Friends,824,Religious Sites,4.3125,16,16
+America,Canada,Friends,841,Water Parks,4.714285714285714,14,14
+America,Canada,Friends,888,National Parks,5.0,2,2
+America,Canada,Solo,1133,Caverns & Caves,5.0,1,1
+America,Canada,Solo,1166,Flea & Street Markets,4.375,2,2
+America,Canada,Solo,1220,Ballets,4.375,2,2
+America,Canada,Solo,369,Beaches,2.7,10,10
+America,Canada,Solo,481,Beaches,2.5,2,2
+America,Canada,Solo,640,Nature & Wildlife Areas,4.266949152542373,59,59
+America,Canada,Solo,650,Beaches,4.0,6,6
+America,Canada,Solo,673,Beaches,3.5,4,4
+America,Canada,Solo,737,Religious Sites,4.0,3,3
+America,Canada,Solo,748,Points of Interest & Landmarks,4.116666666666666,30,30
+America,Canada,Solo,749,Waterfalls,3.5714285714285716,7,7
+America,Canada,Solo,824,Religious Sites,4.285714285714286,7,7
+America,Canada,Solo,841,Water Parks,5.0,2,2
+America,Canada,Solo,888,National Parks,5.0,1,1
+America,Canada,Solo,937,Points of Interest & Landmarks,3.0,1,1
+America,Canada,Solo,947,Volcanos,3.0,1,1
+America,Chile,Couples,640,Nature & Wildlife Areas,4.0,3,3
+America,Chile,Couples,673,Beaches,4.0,1,1
+America,Chile,Couples,737,Religious Sites,4.0,1,1
+America,Chile,Couples,748,Points of Interest & Landmarks,4.5,2,2
+America,Chile,Couples,824,Religious Sites,4.0,2,2
+America,Chile,Family,640,Nature & Wildlife Areas,4.333333333333333,3,3
+America,Chile,Family,673,Beaches,3.0,1,1
+America,Chile,Family,748,Points of Interest & Landmarks,5.0,1,1
+America,Chile,Family,824,Religious Sites,5.0,1,1
+America,Chile,Family,841,Water Parks,5.0,1,1
+America,Chile,Friends,369,Beaches,4.0,1,1
+America,Chile,Friends,640,Nature & Wildlife Areas,4.5,2,2
+America,Chile,Friends,748,Points of Interest & Landmarks,5.0,1,1
+America,Chile,Friends,749,Waterfalls,2.0,1,1
+America,Chile,Friends,841,Water Parks,5.0,1,1
+America,Chile,Friends,888,National Parks,3.0,1,1
+America,Chile,Solo,369,Beaches,3.75,4,4
+America,Chile,Solo,640,Nature & Wildlife Areas,2.5,2,2
+America,Chile,Solo,737,Religious Sites,3.0,1,1
+America,Colombia,Couples,481,Beaches,5.0,1,1
+America,Colombia,Couples,640,Nature & Wildlife Areas,5.0,4,4
+America,Colombia,Couples,673,Beaches,3.0,1,1
+America,Colombia,Couples,748,Points of Interest & Landmarks,5.0,1,1
+America,Colombia,Family,748,Points of Interest & Landmarks,4.0,1,1
+America,Colombia,Family,841,Water Parks,5.0,1,1
+America,Colombia,Friends,824,Religious Sites,5.0,1,1
+America,Colombia,Solo,748,Points of Interest & Landmarks,3.0,1,1
+America,Colombia,Solo,877,Beaches,5.0,1,1
+America,Costa Rica,Couples,640,Nature & Wildlife Areas,4.25,4,4
+America,Costa Rica,Couples,673,Beaches,2.5,2,2
+America,Costa Rica,Couples,748,Points of Interest & Landmarks,5.0,1,1
+America,Costa Rica,Family,369,Beaches,3.0,1,1
+America,Costa Rica,Family,481,Beaches,4.0,1,1
+America,Costa Rica,Family,640,Nature & Wildlife Areas,4.666666666666667,3,3
+America,Costa Rica,Family,748,Points of Interest & Landmarks,2.0,1,1
+America,Costa Rica,Family,749,Waterfalls,4.0,1,1
+America,Costa Rica,Friends,640,Nature & Wildlife Areas,5.0,2,2
+America,Costa Rica,Friends,824,Religious Sites,4.0,1,1
+America,Costa Rica,Friends,841,Water Parks,4.0,1,1
+America,Costa Rica,Solo,369,Beaches,3.5,2,2
+America,Costa Rica,Solo,640,Nature & Wildlife Areas,4.5,2,2
+America,Costa Rica,Solo,650,Beaches,3.0,1,1
+America,Costa Rica,Solo,673,Beaches,4.0,1,1
+America,Cuba,Couples,369,Beaches,1.0,1,1
+America,Curacao,Couples,369,Beaches,3.0,1,1
+America,Curacao,Couples,640,Nature & Wildlife Areas,4.0,2,2
+America,Curacao,Couples,650,Beaches,3.0,1,1
+America,Curacao,Couples,748,Points of Interest & Landmarks,4.0,2,2
+America,Curacao,Solo,640,Nature & Wildlife Areas,4.0,1,1
+America,Dominican Republic,Couples,650,Beaches,4.0,1,1
+America,Dominican Republic,Family,888,National Parks,5.0,1,1
+America,Ecuador,Couples,369,Beaches,5.0,1,1
+America,Ecuador,Couples,673,Beaches,4.0,1,1
+America,Ecuador,Couples,737,Religious Sites,5.0,1,1
+America,Ecuador,Couples,748,Points of Interest & Landmarks,3.6666666666666665,3,3
+America,Ecuador,Couples,824,Religious Sites,4.5,1,1
+America,Ecuador,Family,640,Nature & Wildlife Areas,3.0,1,1
+America,Ecuador,Friends,369,Beaches,2.5,2,2
+America,Grand Cayman,Couples,640,Nature & Wildlife Areas,4.0,1,1
+America,Grand Cayman,Friends,841,Water Parks,5.0,1,1
+America,Guatemala,Couples,640,Nature & Wildlife Areas,3.5,2,2
+America,Guatemala,Couples,824,Religious Sites,4.0,1,1
+America,Guatemala,Family,640,Nature & Wildlife Areas,5.0,1,1
+America,Guatemala,Friends,673,Beaches,3.0,1,1
+America,Guatemala,Solo,640,Nature & Wildlife Areas,5.0,1,1
+America,Honduras,Couples,1166,Flea & Street Markets,3.0,1,1
+America,Honduras,Solo,841,Water Parks,4.0,1,1
+America,Jamaica,Friends,673,Beaches,3.0,1,1
+America,Jamaica,Friends,737,Religious Sites,4.0,1,1
+America,Jamaica,Friends,748,Points of Interest & Landmarks,4.0,1,1
+America,Jamaica,Friends,749,Waterfalls,5.0,1,1
+America,Jamaica,Friends,824,Religious Sites,5.0,1,1
+America,Jamaica,Solo,1278,History Museums,3.8333333333333335,1,1
+America,Mexico,Business,673,Beaches,5.0,1,1
+America,Mexico,Couples,1225,Ancient Ruins,3.0,1,1
+America,Mexico,Couples,1297,Historic Sites,3.6666666666666665,1,1
+America,Mexico,Couples,369,Beaches,4.5,2,2
+America,Mexico,Couples,481,Beaches,4.333333333333333,3,3
+America,Mexico,Couples,640,Nature & Wildlife Areas,4.380952380952381,21,21
+America,Mexico,Couples,650,Beaches,4.0,1,1
+America,Mexico,Couples,673,Beaches,5.0,1,1
+America,Mexico,Couples,737,Religious Sites,4.5,2,2
+America,Mexico,Couples,748,Points of Interest & Landmarks,4.0,10,10
+America,Mexico,Couples,749,Waterfalls,4.666666666666667,3,3
+America,Mexico,Couples,824,Religious Sites,4.5,4,4
+America,Mexico,Couples,841,Water Parks,4.666666666666667,3,3
+America,Mexico,Family,481,Beaches,3.5,2,2
+America,Mexico,Family,640,Nature & Wildlife Areas,5.0,2,2
+America,Mexico,Family,650,Beaches,5.0,1,1
+America,Mexico,Family,737,Religious Sites,5.0,1,1
+America,Mexico,Family,748,Points of Interest & Landmarks,4.5,4,4
+America,Mexico,Family,824,Religious Sites,5.0,1,1
+America,Mexico,Friends,369,Beaches,2.0,2,2
+America,Mexico,Friends,640,Nature & Wildlife Areas,4.571428571428571,7,7
+America,Mexico,Friends,650,Beaches,5.0,1,1
+America,Mexico,Friends,673,Beaches,3.0,1,1
+America,Mexico,Friends,737,Religious Sites,4.0,3,3
+America,Mexico,Friends,748,Points of Interest & Landmarks,4.666666666666667,3,3
+America,Mexico,Friends,824,Religious Sites,5.0,1,1
+America,Mexico,Friends,841,Water Parks,4.5,2,2
+America,Mexico,Solo,481,Beaches,5.0,1,1
+America,Mexico,Solo,640,Nature & Wildlife Areas,4.75,4,4
+America,Mexico,Solo,748,Points of Interest & Landmarks,3.5,2,2
+America,Mexico,Solo,749,Waterfalls,5.0,1,1
+America,Mexico,Solo,824,Religious Sites,4.0,1,1
+America,Nicaragua,Couples,640,Nature & Wildlife Areas,5.0,1,1
+America,Nicaragua,Solo,640,Nature & Wildlife Areas,3.0,1,1
+America,Panama,Couples,1171,Volcanos,5.0,1,1
+America,Panama,Couples,481,Beaches,4.0,1,1
+America,Panama,Couples,640,Nature & Wildlife Areas,5.0,2,2
+America,Panama,Family,640,Nature & Wildlife Areas,5.0,1,1
+America,Panama,Family,824,Religious Sites,5.0,1,1
+America,Panama,Friends,640,Nature & Wildlife Areas,5.0,1,1
+America,Peru,Couples,481,Beaches,5.0,1,1
+America,Peru,Family,640,Nature & Wildlife Areas,5.0,1,1
+America,Peru,Family,737,Religious Sites,4.0,1,1
+America,Peru,Family,824,Religious Sites,3.0,1,1
+America,Peru,Friends,640,Nature & Wildlife Areas,5.0,1,1
+America,Peru,Friends,824,Religious Sites,3.0,1,1
+America,Peru,Solo,640,Nature & Wildlife Areas,4.0,1,1
+America,Peru,Solo,748,Points of Interest & Landmarks,5.0,1,1
+America,Puerto Rico,Couples,673,Beaches,3.0,1,1
+America,Puerto Rico,Couples,737,Religious Sites,5.0,1,1
+America,Puerto Rico,Couples,748,Points of Interest & Landmarks,3.0,1,1
+America,Puerto Rico,Couples,749,Waterfalls,4.0,1,1
+America,Puerto Rico,Couples,824,Religious Sites,5.0,1,1
+America,Puerto Rico,Friends,640,Nature & Wildlife Areas,5.0,1,1
+America,Puerto Rico,Friends,650,Beaches,5.0,1,1
+America,Puerto Rico,Solo,481,Beaches,5.0,1,1
+America,Puerto Rico,Solo,640,Nature & Wildlife Areas,4.0,1,1
+America,Puerto Rico,Solo,673,Beaches,5.0,1,1
+America,Puerto Rico,Solo,748,Points of Interest & Landmarks,5.0,1,1
+America,St Martin / St Maarten,Couples,748,Points of Interest & Landmarks,5.0,1,1
+America,St Martin / St Maarten,Couples,749,Waterfalls,4.0,1,1
+America,St Martin / St Maarten,Family,640,Nature & Wildlife Areas,3.0,1,1
+America,St Martin / St Maarten,Friends,737,Religious Sites,5.0,1,1
+America,St Martin / St Maarten,Friends,824,Religious Sites,5.0,1,1
+America,Trinidad and Tobago,Couples,481,Beaches,4.0,1,1
+America,Trinidad and Tobago,Couples,640,Nature & Wildlife Areas,5.0,3,3
+America,Trinidad and Tobago,Family,640,Nature & Wildlife Areas,5.0,1,1
+America,Turks and Caicos Islands,Couples,640,Nature & Wildlife Areas,4.0,1,1
+America,Turks and Caicos Islands,Couples,748,Points of Interest & Landmarks,4.0,1,1
+America,Turks and Caicos Islands,Couples,749,Waterfalls,4.0,1,1
+America,United States,Business,1133,Caverns & Caves,4.5,2,2
+America,United States,Business,1166,Flea & Street Markets,3.6111111111111107,6,6
+America,United States,Business,1171,Volcanos,4.836111111111111,8,8
+America,United States,Business,1220,Ballets,3.5,2,2
+America,United States,Business,1278,History Museums,4.333333333333333,3,3
+America,United States,Business,1297,Historic Sites,3.277777777777778,6,6
+America,United States,Business,481,Beaches,3.5,4,4
+America,United States,Business,640,Nature & Wildlife Areas,4.5,9,9
+America,United States,Business,650,Beaches,4.0,3,3
+America,United States,Business,673,Beaches,4.0,1,1
+America,United States,Business,737,Religious Sites,4.0,1,1
+America,United States,Business,748,Points of Interest & Landmarks,4.2,5,5
+America,United States,Business,749,Waterfalls,5.0,1,1
+America,United States,Business,824,Religious Sites,4.666666666666667,3,3
+America,United States,Business,841,Water Parks,5.0,2,2
+America,United States,Business,949,Speciality Museums,5.0,1,1
+America,United States,Couples,1133,Caverns & Caves,4.5,14,14
+America,United States,Couples,1137,National Parks,2.75,4,4
+America,United States,Couples,1166,Flea & Street Markets,3.7727642276422766,41,41
+America,United States,Couples,1171,Volcanos,4.023177083333334,64,64
+America,United States,Couples,1220,Ballets,3.9466666666666668,25,25
+America,United States,Couples,1225,Ancient Ruins,3.2666666666666666,15,15
+America,United States,Couples,1238,Ancient Ruins,4.7,10,10
+America,United States,Couples,1278,History Museums,4.332323232323232,39,39
+America,United States,Couples,1280,Points of Interest & Landmarks,3.6777777777777776,30,30
+America,United States,Couples,1297,Historic Sites,3.1472868217054266,43,43
+America,United States,Couples,369,Beaches,2.9692307692307693,65,65
+America,United States,Couples,481,Beaches,4.183098591549296,71,71
+America,United States,Couples,640,Nature & Wildlife Areas,4.436652592071312,812,812
+America,United States,Couples,650,Beaches,3.56872852233677,97,97
+America,United States,Couples,673,Beaches,3.763157894736842,95,95
+America,United States,Couples,737,Religious Sites,4.171875,128,128
+America,United States,Couples,748,Points of Interest & Landmarks,4.211927582534611,313,313
+America,United States,Couples,749,Waterfalls,3.8333333333333335,111,111
+America,United States,Couples,824,Religious Sites,4.182835820895522,134,134
+America,United States,Couples,841,Water Parks,4.5754716981132075,53,53
+America,United States,Couples,877,Beaches,3.0,1,1
+America,United States,Couples,888,National Parks,5.0,3,3
+America,United States,Family,1133,Caverns & Caves,5.0,1,1
+America,United States,Family,1137,National Parks,4.333333333333333,7,7
+America,United States,Family,1166,Flea & Street Markets,3.6842105263157894,19,19
+America,United States,Family,1171,Volcanos,4.144489247311828,62,62
+America,United States,Family,1220,Ballets,4.361111111111112,12,12
+America,United States,Family,1225,Ancient Ruins,4.222222222222222,9,9
+America,United States,Family,1238,Ancient Ruins,4.075,10,10
+America,United States,Family,1278,History Museums,4.491428571428571,35,35
+America,United States,Family,1280,Points of Interest & Landmarks,3.6833333333333336,10,10
+America,United States,Family,1297,Historic Sites,3.851785714285714,28,28
+America,United States,Family,369,Beaches,2.8,25,25
+America,United States,Family,481,Beaches,4.2682926829268295,41,41
+America,United States,Family,640,Nature & Wildlife Areas,4.390476190476191,315,315
+America,United States,Family,650,Beaches,3.9027777777777777,36,36
+America,United States,Family,673,Beaches,3.4186046511627906,43,43
+America,United States,Family,737,Religious Sites,4.1923076923076925,52,52
+America,United States,Family,748,Points of Interest & Landmarks,4.214285714285714,84,84
+America,United States,Family,749,Waterfalls,3.77027027027027,37,37
+America,United States,Family,824,Religious Sites,4.105263157894737,57,57
+America,United States,Family,841,Water Parks,4.758417508417509,99,99
+America,United States,Family,888,National Parks,5.0,1,1
+America,United States,Family,937,Points of Interest & Landmarks,3.0,1,1
+America,United States,Family,947,Volcanos,4.0,1,1
+America,United States,Family,975,Nature & Wildlife Areas,5.0,1,1
+America,United States,Friends,1133,Caverns & Caves,4.6521739130434785,23,23
+America,United States,Friends,1137,National Parks,3.9166666666666665,6,6
+America,United States,Friends,1166,Flea & Street Markets,3.9624603174603177,30,30
+America,United States,Friends,1171,Volcanos,4.2156766486663395,97,97
+America,United States,Friends,1220,Ballets,3.990196078431372,17,17
+America,United States,Friends,1225,Ancient Ruins,4.097222222222222,12,12
+America,United States,Friends,1238,Ancient Ruins,4.133333333333334,6,6
+America,United States,Friends,1278,History Museums,4.493410852713178,43,43
+America,United States,Friends,1280,Points of Interest & Landmarks,4.06712962962963,24,24
+America,United States,Friends,1297,Historic Sites,4.027777777777778,30,30
+America,United States,Friends,369,Beaches,3.0526315789473686,38,38
+America,United States,Friends,481,Beaches,4.409090909090909,22,22
+America,United States,Friends,640,Nature & Wildlife Areas,4.377268385864375,349,349
+America,United States,Friends,650,Beaches,4.033333333333333,45,45
+America,United States,Friends,673,Beaches,3.6444444444444444,45,45
+America,United States,Friends,737,Religious Sites,4.298507462686567,67,67
+America,United States,Friends,748,Points of Interest & Landmarks,4.210401891252955,141,141
+America,United States,Friends,749,Waterfalls,3.896551724137931,58,58
+America,United States,Friends,824,Religious Sites,4.2976190476190474,84,84
+America,United States,Friends,841,Water Parks,4.756132756132756,33,33
+America,United States,Friends,913,Beaches,4.0,1,1
+America,United States,Friends,920,Neighborhoods,4.5,2,2
+America,United States,Friends,975,Nature & Wildlife Areas,1.0,1,1
+America,United States,Solo,1133,Caverns & Caves,4.333333333333333,6,6
+America,United States,Solo,1137,National Parks,4.125,4,4
+America,United States,Solo,1166,Flea & Street Markets,3.7779448621553886,19,19
+America,United States,Solo,1171,Volcanos,4.265171717171717,25,25
+America,United States,Solo,1220,Ballets,3.783333333333333,8,8
+America,United States,Solo,1225,Ancient Ruins,4.5,8,8
+America,United States,Solo,1238,Ancient Ruins,4.354166666666667,8,8
+America,United States,Solo,1278,History Museums,4.590909090909091,11,11
+America,United States,Solo,1280,Points of Interest & Landmarks,3.4166666666666665,6,6
+America,United States,Solo,1297,Historic Sites,3.5572916666666665,16,16
+America,United States,Solo,369,Beaches,3.269230769230769,26,26
+America,United States,Solo,481,Beaches,4.3,10,10
+America,United States,Solo,640,Nature & Wildlife Areas,4.326055312954876,229,229
+America,United States,Solo,650,Beaches,3.9310344827586206,29,29
+America,United States,Solo,673,Beaches,3.8181818181818183,33,33
+America,United States,Solo,737,Religious Sites,4.129032258064516,31,31
+America,United States,Solo,748,Points of Interest & Landmarks,4.373626373626373,91,91
+America,United States,Solo,749,Waterfalls,4.090909090909091,22,22
+America,United States,Solo,824,Religious Sites,4.333333333333333,24,24
+America,United States,Solo,841,Water Parks,4.142857142857143,7,7
+America,United States,Solo,888,National Parks,5.0,1,1
+America,United States,Solo,897,Waterfalls,3.0,1,1
+America,United States,Solo,937,Points of Interest & Landmarks,4.0,1,1
+America,United States,Solo,947,Volcanos,5.0,1,1
+America,Uruguay,Couples,673,Beaches,1.0,1,1
+America,Uruguay,Couples,824,Religious Sites,5.0,1,1
+Asia,Afghanistan,Solo,640,Nature & Wildlife Areas,5.0,1,1
+Asia,Armenia,Family,841,Water Parks,5.0,1,1
+Asia,Armenia,Friends,640,Nature & Wildlife Areas,3.0,1,1
+Asia,Asia,Couples,1238,Ancient Ruins,4.4,1,1
+Asia,Asia,Couples,369,Beaches,4.0,1,1
+Asia,Asia,Couples,481,Beaches,4.0,1,1
+Asia,Asia,Couples,640,Nature & Wildlife Areas,4.0,2,2
+Asia,Asia,Couples,650,Beaches,5.0,1,1
+Asia,Asia,Couples,673,Beaches,4.0,1,1
+Asia,Asia,Couples,737,Religious Sites,2.0,1,1
+Asia,Asia,Family,640,Nature & Wildlife Areas,4.0,1,1
+Asia,Asia,Family,748,Points of Interest & Landmarks,4.0,1,1
+Asia,Asia,Family,824,Religious Sites,4.0,1,1
+Asia,Asia,Family,841,Water Parks,4.0,1,1
+Asia,Asia,Family,888,National Parks,2.0,1,1
+Asia,Asia,Friends,369,Beaches,3.0,1,1
+Asia,Asia,Friends,737,Religious Sites,4.0,1,1
+Asia,Asia,Friends,841,Water Parks,5.0,1,1
+Asia,Asia,Solo,369,Beaches,3.0,1,1
+Asia,Asia,Solo,673,Beaches,2.0,1,1
+Asia,Asia,Solo,824,Religious Sites,3.0,1,1
+Asia,Bahrain,Couples,1171,Volcanos,3.5,1,1
+Asia,Bahrain,Couples,369,Beaches,3.0,1,1
+Asia,Bahrain,Couples,640,Nature & Wildlife Areas,5.0,2,2
+Asia,Bahrain,Couples,650,Beaches,3.0,2,2
+Asia,Bahrain,Couples,673,Beaches,4.0,1,1
+Asia,Bahrain,Couples,737,Religious Sites,5.0,1,1
+Asia,Bahrain,Couples,748,Points of Interest & Landmarks,4.0,1,1
+Asia,Bahrain,Couples,841,Water Parks,4.0,1,1
+Asia,Bahrain,Family,481,Beaches,3.0,2,2
+Asia,Bahrain,Family,640,Nature & Wildlife Areas,4.0,2,2
+Asia,Bahrain,Family,737,Religious Sites,3.0,1,1
+Asia,Bahrain,Family,749,Waterfalls,5.0,1,1
+Asia,Bahrain,Family,824,Religious Sites,5.0,1,1
+Asia,Bahrain,Family,841,Water Parks,5.0,1,1
+Asia,Bahrain,Friends,640,Nature & Wildlife Areas,3.0,1,1
+Asia,Bahrain,Friends,824,Religious Sites,4.0,1,1
+Asia,Bahrain,Friends,841,Water Parks,5.0,1,1
+Asia,Bahrain,Solo,748,Points of Interest & Landmarks,5.0,1,1
+Asia,Bangladesh,Business,824,Religious Sites,4.0,1,1
+Asia,Bangladesh,Couples,369,Beaches,3.6,5,5
+Asia,Bangladesh,Couples,481,Beaches,4.0,2,2
+Asia,Bangladesh,Couples,640,Nature & Wildlife Areas,4.666666666666667,6,6
+Asia,Bangladesh,Couples,673,Beaches,5.0,1,1
+Asia,Bangladesh,Couples,737,Religious Sites,4.5,4,4
+Asia,Bangladesh,Couples,748,Points of Interest & Landmarks,4.0,4,4
+Asia,Bangladesh,Couples,749,Waterfalls,4.142857142857143,7,7
+Asia,Bangladesh,Couples,824,Religious Sites,4.666666666666667,9,9
+Asia,Bangladesh,Couples,841,Water Parks,4.333333333333333,3,3
+Asia,Bangladesh,Couples,888,National Parks,5.0,1,1
+Asia,Bangladesh,Family,369,Beaches,3.8,10,10
+Asia,Bangladesh,Family,481,Beaches,4.333333333333333,3,3
+Asia,Bangladesh,Family,640,Nature & Wildlife Areas,4.333333333333333,3,3
+Asia,Bangladesh,Family,650,Beaches,4.25,4,4
+Asia,Bangladesh,Family,673,Beaches,5.0,1,1
+Asia,Bangladesh,Family,737,Religious Sites,4.357142857142857,14,14
+Asia,Bangladesh,Family,748,Points of Interest & Landmarks,4.166666666666667,6,6
+Asia,Bangladesh,Family,749,Waterfalls,3.75,4,4
+Asia,Bangladesh,Family,824,Religious Sites,4.7,10,10
+Asia,Bangladesh,Family,841,Water Parks,5.0,6,6
+Asia,Bangladesh,Friends,369,Beaches,3.6666666666666665,3,3
+Asia,Bangladesh,Friends,481,Beaches,5.0,2,2
+Asia,Bangladesh,Friends,640,Nature & Wildlife Areas,4.0,2,2
+Asia,Bangladesh,Friends,650,Beaches,4.0,2,2
+Asia,Bangladesh,Friends,673,Beaches,4.0,1,1
+Asia,Bangladesh,Friends,737,Religious Sites,5.0,2,2
+Asia,Bangladesh,Friends,748,Points of Interest & Landmarks,4.5,2,2
+Asia,Bangladesh,Friends,749,Waterfalls,4.0,1,1
+Asia,Bangladesh,Friends,824,Religious Sites,4.2,5,5
+Asia,Bangladesh,Friends,841,Water Parks,4.666666666666667,3,3
+Asia,Bangladesh,Solo,369,Beaches,3.75,4,4
+Asia,Bangladesh,Solo,640,Nature & Wildlife Areas,4.0,1,1
+Asia,Bangladesh,Solo,748,Points of Interest & Landmarks,4.0,1,1
+Asia,Bangladesh,Solo,824,Religious Sites,5.0,1,1
+Asia,Bhutan,Family,748,Points of Interest & Landmarks,5.0,1,1
+Asia,Bhutan,Family,824,Religious Sites,5.0,1,1
+Asia,Bhutan,Solo,748,Points of Interest & Landmarks,4.0,1,1
+Asia,Brunei Darussalam,Couples,1166,Flea & Street Markets,5.0,1,1
+Asia,Brunei Darussalam,Couples,640,Nature & Wildlife Areas,4.0,2,2
+Asia,Brunei Darussalam,Couples,748,Points of Interest & Landmarks,4.0,2,2
+Asia,Brunei Darussalam,Couples,749,Waterfalls,4.0,1,1
+Asia,Brunei Darussalam,Couples,824,Religious Sites,4.0,1,1
+Asia,Brunei Darussalam,Couples,841,Water Parks,4.0,1,1
+Asia,Brunei Darussalam,Family,481,Beaches,4.0,1,1
+Asia,Brunei Darussalam,Family,640,Nature & Wildlife Areas,3.0,3,3
+Asia,Brunei Darussalam,Family,673,Beaches,5.0,1,1
+Asia,Brunei Darussalam,Family,737,Religious Sites,4.5,2,2
+Asia,Brunei Darussalam,Family,748,Points of Interest & Landmarks,3.75,4,4
+Asia,Brunei Darussalam,Family,749,Waterfalls,2.5,2,2
+Asia,Brunei Darussalam,Family,841,Water Parks,4.428571428571429,7,7
+Asia,Brunei Darussalam,Friends,369,Beaches,4.0,1,1
+Asia,Brunei Darussalam,Friends,640,Nature & Wildlife Areas,5.0,1,1
+Asia,Brunei Darussalam,Friends,737,Religious Sites,5.0,2,2
+Asia,Brunei Darussalam,Friends,748,Points of Interest & Landmarks,5.0,2,2
+Asia,Brunei Darussalam,Friends,824,Religious Sites,5.0,3,3
+Asia,Brunei Darussalam,Friends,841,Water Parks,4.5,2,2
+Asia,Brunei Darussalam,Friends,888,National Parks,4.0,1,1
+Asia,Brunei Darussalam,Friends,947,Volcanos,5.0,2,2
+Asia,Brunei Darussalam,Solo,749,Waterfalls,4.0,1,1
+Asia,Brunei Darussalam,Solo,824,Religious Sites,4.0,1,1
+Asia,Cambodia,Business,369,Beaches,3.0,1,1
+Asia,Cambodia,Couples,369,Beaches,4.0,2,2
+Asia,Cambodia,Couples,640,Nature & Wildlife Areas,3.6,5,5
+Asia,Cambodia,Couples,650,Beaches,4.0,4,4
+Asia,Cambodia,Couples,673,Beaches,4.5,2,2
+Asia,Cambodia,Couples,737,Religious Sites,4.5,2,2
+Asia,Cambodia,Couples,748,Points of Interest & Landmarks,3.3333333333333335,3,3
+Asia,Cambodia,Couples,824,Religious Sites,5.0,1,1
+Asia,Cambodia,Couples,841,Water Parks,5.0,1,1
+Asia,Cambodia,Family,640,Nature & Wildlife Areas,3.0,1,1
+Asia,Cambodia,Family,737,Religious Sites,4.5,2,2
+Asia,Cambodia,Family,748,Points of Interest & Landmarks,4.0,2,2
+Asia,Cambodia,Family,841,Water Parks,5.0,1,1
+Asia,Cambodia,Friends,640,Nature & Wildlife Areas,2.0,1,1
+Asia,Cambodia,Friends,673,Beaches,3.0,3,3
+Asia,Cambodia,Friends,748,Points of Interest & Landmarks,4.0,3,3
+Asia,Cambodia,Solo,369,Beaches,2.25,4,4
+Asia,Cambodia,Solo,481,Beaches,3.0,1,1
+Asia,Cambodia,Solo,640,Nature & Wildlife Areas,1.0,1,1
+Asia,Cambodia,Solo,673,Beaches,3.0,2,2
+Asia,Cambodia,Solo,748,Points of Interest & Landmarks,2.6666666666666665,3,3
+Asia,China,Business,369,Beaches,3.0,1,1
+Asia,China,Business,481,Beaches,4.0,2,2
+Asia,China,Business,673,Beaches,4.0,1,1
+Asia,China,Business,748,Points of Interest & Landmarks,5.0,1,1
+Asia,China,Couples,1166,Flea & Street Markets,3.5714285714285716,3,3
+Asia,China,Couples,1171,Volcanos,3.0,1,1
+Asia,China,Couples,1238,Ancient Ruins,2.0,1,1
+Asia,China,Couples,1280,Points of Interest & Landmarks,5.0,1,1
+Asia,China,Couples,369,Beaches,2.642857142857143,14,14
+Asia,China,Couples,481,Beaches,4.818181818181818,11,11
+Asia,China,Couples,640,Nature & Wildlife Areas,4.241071428571429,56,56
+Asia,China,Couples,650,Beaches,3.923076923076923,13,13
+Asia,China,Couples,673,Beaches,3.6666666666666665,18,18
+Asia,China,Couples,737,Religious Sites,4.166666666666667,30,30
+Asia,China,Couples,748,Points of Interest & Landmarks,4.013513513513513,37,37
+Asia,China,Couples,749,Waterfalls,4.0,16,16
+Asia,China,Couples,824,Religious Sites,4.28,25,25
+Asia,China,Couples,841,Water Parks,4.571428571428571,14,14
+Asia,China,Couples,888,National Parks,5.0,2,2
+Asia,China,Family,1166,Flea & Street Markets,4.166666666666667,1,1
+Asia,China,Family,1171,Volcanos,4.166666666666667,2,2
+Asia,China,Family,1220,Ballets,4.0,1,1
+Asia,China,Family,1297,Historic Sites,3.0,1,1
+Asia,China,Family,369,Beaches,3.125,8,8
+Asia,China,Family,481,Beaches,4.473684210526316,19,19
+Asia,China,Family,640,Nature & Wildlife Areas,4.078947368421052,38,38
+Asia,China,Family,650,Beaches,4.25,8,8
+Asia,China,Family,673,Beaches,3.8,10,10
+Asia,China,Family,737,Religious Sites,3.9,10,10
+Asia,China,Family,748,Points of Interest & Landmarks,4.0,17,17
+Asia,China,Family,749,Waterfalls,3.8333333333333335,6,6
+Asia,China,Family,824,Religious Sites,3.8333333333333335,12,12
+Asia,China,Family,841,Water Parks,4.48,25,25
+Asia,China,Family,888,National Parks,4.0,1,1
+Asia,China,Friends,1297,Historic Sites,3.2,2,2
+Asia,China,Friends,369,Beaches,3.0,8,8
+Asia,China,Friends,481,Beaches,4.5,4,4
+Asia,China,Friends,640,Nature & Wildlife Areas,4.370967741935484,31,31
+Asia,China,Friends,650,Beaches,5.0,3,3
+Asia,China,Friends,673,Beaches,3.3333333333333335,6,6
+Asia,China,Friends,737,Religious Sites,4.0,5,5
+Asia,China,Friends,748,Points of Interest & Landmarks,4.32,25,25
+Asia,China,Friends,749,Waterfalls,3.2857142857142856,7,7
+Asia,China,Friends,824,Religious Sites,4.214285714285714,14,14
+Asia,China,Friends,841,Water Parks,2.6666666666666665,3,3
+Asia,China,Solo,1166,Flea & Street Markets,4.0,1,1
+Asia,China,Solo,1171,Volcanos,3.0,2,2
+Asia,China,Solo,1225,Ancient Ruins,5.0,1,1
+Asia,China,Solo,1297,Historic Sites,5.0,1,1
+Asia,China,Solo,369,Beaches,4.5,4,4
+Asia,China,Solo,481,Beaches,4.333333333333333,3,3
+Asia,China,Solo,640,Nature & Wildlife Areas,3.909090909090909,11,11
+Asia,China,Solo,650,Beaches,3.75,4,4
+Asia,China,Solo,673,Beaches,5.0,3,3
+Asia,China,Solo,737,Religious Sites,4.5,6,6
+Asia,China,Solo,748,Points of Interest & Landmarks,4.625,8,8
+Asia,China,Solo,749,Waterfalls,3.3333333333333335,3,3
+Asia,China,Solo,824,Religious Sites,4.6,5,5
+Asia,Cyprus,Couples,369,Beaches,4.0,1,1
+Asia,Cyprus,Couples,481,Beaches,4.285714285714286,7,7
+Asia,Cyprus,Couples,640,Nature & Wildlife Areas,4.708333333333333,12,12
+Asia,Cyprus,Couples,650,Beaches,3.0,2,2
+Asia,Cyprus,Couples,737,Religious Sites,2.0,1,1
+Asia,Cyprus,Couples,748,Points of Interest & Landmarks,3.8333333333333335,6,6
+Asia,Cyprus,Couples,749,Waterfalls,4.0,3,3
+Asia,Cyprus,Couples,824,Religious Sites,5.0,1,1
+Asia,Cyprus,Family,640,Nature & Wildlife Areas,4.333333333333333,3,3
+Asia,Cyprus,Family,673,Beaches,3.0,1,1
+Asia,Cyprus,Family,748,Points of Interest & Landmarks,3.0,1,1
+Asia,Cyprus,Family,824,Religious Sites,3.0,2,2
+Asia,Cyprus,Family,841,Water Parks,4.0,1,1
+Asia,Cyprus,Friends,481,Beaches,4.666666666666667,3,3
+Asia,Cyprus,Friends,640,Nature & Wildlife Areas,4.0,1,1
+Asia,Cyprus,Friends,650,Beaches,3.5,1,1
+Asia,Cyprus,Friends,673,Beaches,3.5,2,2
+Asia,Cyprus,Friends,748,Points of Interest & Landmarks,5.0,1,1
+Asia,Cyprus,Solo,481,Beaches,4.0,1,1
+Asia,Cyprus,Solo,640,Nature & Wildlife Areas,5.0,1,1
+Asia,Cyprus,Solo,650,Beaches,5.0,1,1
+Asia,Cyprus,Solo,737,Religious Sites,4.0,1,1
+Asia,Cyprus,Solo,749,Waterfalls,5.0,1,1
+Asia,Cyprus,Solo,824,Religious Sites,5.0,1,1
+Asia,East Timor,Couples,640,Nature & Wildlife Areas,5.0,1,1
+Asia,East Timor,Family,640,Nature & Wildlife Areas,5.0,1,1
+Asia,East Timor,Family,737,Religious Sites,4.0,1,1
+Asia,East Timor,Family,748,Points of Interest & Landmarks,4.0,1,1
+Asia,East Timor,Family,749,Waterfalls,3.0,1,1
+Asia,East Timor,Family,841,Water Parks,5.0,1,1
+Asia,East Timor,Friends,640,Nature & Wildlife Areas,5.0,1,1
+Asia,East Timor,Friends,737,Religious Sites,4.0,2,2
+Asia,East Timor,Solo,369,Beaches,4.0,2,2
+Asia,East Timor,Solo,748,Points of Interest & Landmarks,5.0,1,1
+Asia,Hong Kong,Couples,481,Beaches,2.0,1,1
+Asia,Hong Kong,Couples,640,Nature & Wildlife Areas,4.0,3,3
+Asia,Hong Kong,Couples,650,Beaches,4.0,1,1
+Asia,Hong Kong,Couples,748,Points of Interest & Landmarks,5.0,1,1
+Asia,Hong Kong,Couples,841,Water Parks,5.0,1,1
+Asia,Hong Kong,Couples,920,Neighborhoods,4.0,1,1
+Asia,Hong Kong,Family,748,Points of Interest & Landmarks,4.0,1,1
+Asia,Hong Kong,Family,841,Water Parks,5.0,1,1
+Asia,Hong Kong,Family,888,National Parks,5.0,1,1
+Asia,Hong Kong,Friends,1220,Ballets,5.0,1,1
+Asia,Hong Kong,Friends,640,Nature & Wildlife Areas,3.6666666666666665,3,3
+Asia,Hong Kong,Friends,748,Points of Interest & Landmarks,4.0,1,1
+Asia,Hong Kong,Friends,888,National Parks,5.0,1,1
+Asia,Hong Kong,Solo,824,Religious Sites,5.0,1,1
+Asia,India,Business,1171,Volcanos,4.666666666666667,1,1
+Asia,India,Business,369,Beaches,3.0,3,3
+Asia,India,Business,481,Beaches,4.555555555555555,9,9
+Asia,India,Business,673,Beaches,4.5,2,2
+Asia,India,Business,737,Religious Sites,4.5,2,2
+Asia,India,Business,824,Religious Sites,4.333333333333333,6,6
+Asia,India,Business,841,Water Parks,4.0,1,1
+Asia,India,Couples,1166,Flea & Street Markets,4.166666666666667,3,3
+Asia,India,Couples,1171,Volcanos,4.053571428571429,4,4
+Asia,India,Couples,1220,Ballets,4.125,4,4
+Asia,India,Couples,1238,Ancient Ruins,3.8333333333333335,3,3
+Asia,India,Couples,1297,Historic Sites,3.0,1,1
+Asia,India,Couples,369,Beaches,3.9453125,128,128
+Asia,India,Couples,481,Beaches,4.328571428571428,70,70
+Asia,India,Couples,640,Nature & Wildlife Areas,4.0397727272727275,176,176
+Asia,India,Couples,650,Beaches,3.88,25,25
+Asia,India,Couples,673,Beaches,4.067415730337078,89,89
+Asia,India,Couples,737,Religious Sites,4.478048780487805,205,205
+Asia,India,Couples,748,Points of Interest & Landmarks,4.044444444444444,135,135
+Asia,India,Couples,749,Waterfalls,4.216666666666667,60,60
+Asia,India,Couples,824,Religious Sites,4.370588235294117,170,170
+Asia,India,Couples,841,Water Parks,4.470588235294118,34,34
+Asia,India,Couples,897,Waterfalls,5.0,1,1
+Asia,India,Couples,949,Speciality Museums,4.0,1,1
+Asia,India,Family,1166,Flea & Street Markets,4.0,2,2
+Asia,India,Family,1171,Volcanos,2.975,4,4
+Asia,India,Family,1220,Ballets,3.6666666666666665,1,1
+Asia,India,Family,1225,Ancient Ruins,5.0,1,1
+Asia,India,Family,1238,Ancient Ruins,5.0,1,1
+Asia,India,Family,1297,Historic Sites,2.0,1,1
+Asia,India,Family,369,Beaches,3.786764705882353,68,68
+Asia,India,Family,481,Beaches,4.4523809523809526,84,84
+Asia,India,Family,640,Nature & Wildlife Areas,4.066037735849057,106,106
+Asia,India,Family,650,Beaches,4.0,30,30
+Asia,India,Family,673,Beaches,4.2,55,55
+Asia,India,Family,737,Religious Sites,4.5,126,126
+Asia,India,Family,748,Points of Interest & Landmarks,3.987012987012987,77,77
+Asia,India,Family,749,Waterfalls,4.045454545454546,44,44
+Asia,India,Family,824,Religious Sites,4.316326530612245,98,98
+Asia,India,Family,841,Water Parks,4.640625,64,64
+Asia,India,Family,897,Waterfalls,4.0,1,1
+Asia,India,Family,937,Points of Interest & Landmarks,4.0,1,1
+Asia,India,Family,947,Volcanos,5.0,1,1
+Asia,India,Friends,1171,Volcanos,4.75,3,3
+Asia,India,Friends,1220,Ballets,3.75,2,2
+Asia,India,Friends,1225,Ancient Ruins,3.0,1,1
+Asia,India,Friends,369,Beaches,4.238095238095238,42,42
+Asia,India,Friends,481,Beaches,4.380952380952381,21,21
+Asia,India,Friends,640,Nature & Wildlife Areas,4.090909090909091,55,55
+Asia,India,Friends,650,Beaches,3.8333333333333335,6,6
+Asia,India,Friends,673,Beaches,4.12,25,25
+Asia,India,Friends,737,Religious Sites,4.196078431372549,51,51
+Asia,India,Friends,748,Points of Interest & Landmarks,4.129032258064516,31,31
+Asia,India,Friends,749,Waterfalls,3.9444444444444446,18,18
+Asia,India,Friends,824,Religious Sites,4.647058823529412,34,34
+Asia,India,Friends,841,Water Parks,4.611111111111111,18,18
+Asia,India,Friends,877,Beaches,5.0,1,1
+Asia,India,Friends,888,National Parks,5.0,1,1
+Asia,India,Friends,913,Beaches,4.0,1,1
+Asia,India,Friends,920,Neighborhoods,4.0,1,1
+Asia,India,Friends,947,Volcanos,4.0,1,1
+Asia,India,Friends,975,Nature & Wildlife Areas,4.0,2,2
+Asia,India,Solo,1166,Flea & Street Markets,3.5,1,1
+Asia,India,Solo,1171,Volcanos,4.416666666666666,2,2
+Asia,India,Solo,1220,Ballets,3.6666666666666665,1,1
+Asia,India,Solo,1280,Points of Interest & Landmarks,3.375,2,2
+Asia,India,Solo,1297,Historic Sites,3.0,1,1
+Asia,India,Solo,369,Beaches,4.15625,16,16
+Asia,India,Solo,481,Beaches,4.333333333333333,3,3
+Asia,India,Solo,640,Nature & Wildlife Areas,3.888888888888889,18,18
+Asia,India,Solo,650,Beaches,4.4,10,10
+Asia,India,Solo,673,Beaches,4.090909090909091,11,11
+Asia,India,Solo,737,Religious Sites,4.583333333333333,12,12
+Asia,India,Solo,748,Points of Interest & Landmarks,4.068181818181818,22,22
+Asia,India,Solo,749,Waterfalls,4.333333333333333,3,3
+Asia,India,Solo,824,Religious Sites,4.5,10,10
+Asia,India,Solo,841,Water Parks,5.0,6,6
+Asia,India,Solo,888,National Parks,5.0,1,1
+Asia,India,Solo,913,Beaches,3.0,1,1
+Asia,Indonesia,Business,1137,National Parks,4.0,1,1
+Asia,Indonesia,Business,1166,Flea & Street Markets,4.583333333333334,10,10
+Asia,Indonesia,Business,1171,Volcanos,4.468571428571428,5,5
+Asia,Indonesia,Business,1220,Ballets,4.5,2,2
+Asia,Indonesia,Business,1225,Ancient Ruins,5.0,2,2
+Asia,Indonesia,Business,1278,History Museums,4.642857142857143,7,7
+Asia,Indonesia,Business,1297,Historic Sites,3.777777777777778,3,3
+Asia,Indonesia,Business,369,Beaches,4.176470588235294,17,17
+Asia,Indonesia,Business,481,Beaches,4.5,10,10
+Asia,Indonesia,Business,640,Nature & Wildlife Areas,4.6875,16,16
+Asia,Indonesia,Business,650,Beaches,4.266666666666667,15,15
+Asia,Indonesia,Business,673,Beaches,5.0,1,1
+Asia,Indonesia,Business,737,Religious Sites,4.461538461538462,13,13
+Asia,Indonesia,Business,748,Points of Interest & Landmarks,4.777777777777778,18,18
+Asia,Indonesia,Business,749,Waterfalls,4.615384615384615,13,13
+Asia,Indonesia,Business,824,Religious Sites,4.7,20,20
+Asia,Indonesia,Business,841,Water Parks,4.714285714285714,7,7
+Asia,Indonesia,Business,877,Beaches,5.0,1,1
+Asia,Indonesia,Business,888,National Parks,4.705882352941177,17,17
+Asia,Indonesia,Business,897,Waterfalls,2.0,1,1
+Asia,Indonesia,Business,913,Beaches,5.0,1,1
+Asia,Indonesia,Business,920,Neighborhoods,5.0,1,1
+Asia,Indonesia,Business,937,Points of Interest & Landmarks,3.5,2,2
+Asia,Indonesia,Business,947,Volcanos,5.0,3,3
+Asia,Indonesia,Couples,1133,Caverns & Caves,5.0,3,3
+Asia,Indonesia,Couples,1137,National Parks,3.0,2,2
+Asia,Indonesia,Couples,1166,Flea & Street Markets,3.909150326797385,17,17
+Asia,Indonesia,Couples,1171,Volcanos,4.110714285714286,30,30
+Asia,Indonesia,Couples,1220,Ballets,4.511111111111111,9,9
+Asia,Indonesia,Couples,1225,Ancient Ruins,4.375,6,6
+Asia,Indonesia,Couples,1238,Ancient Ruins,4.022222222222222,3,3
+Asia,Indonesia,Couples,1278,History Museums,4.3379120879120885,26,26
+Asia,Indonesia,Couples,1280,Points of Interest & Landmarks,3.357142857142857,7,7
+Asia,Indonesia,Couples,1297,Historic Sites,3.4944444444444445,15,15
+Asia,Indonesia,Couples,369,Beaches,3.4464285714285716,56,56
+Asia,Indonesia,Couples,481,Beaches,4.486486486486487,37,37
+Asia,Indonesia,Couples,640,Nature & Wildlife Areas,4.372222222222223,150,150
+Asia,Indonesia,Couples,650,Beaches,4.208860759493671,79,79
+Asia,Indonesia,Couples,673,Beaches,4.081632653061225,49,49
+Asia,Indonesia,Couples,737,Religious Sites,4.244897959183674,49,49
+Asia,Indonesia,Couples,748,Points of Interest & Landmarks,4.314465408805031,106,106
+Asia,Indonesia,Couples,749,Waterfalls,4.116279069767442,43,43
+Asia,Indonesia,Couples,824,Religious Sites,4.459016393442623,61,61
+Asia,Indonesia,Couples,841,Water Parks,4.670886075949367,79,79
+Asia,Indonesia,Couples,877,Beaches,3.3333333333333335,3,3
+Asia,Indonesia,Couples,888,National Parks,4.681818181818182,22,22
+Asia,Indonesia,Couples,897,Waterfalls,4.0,1,1
+Asia,Indonesia,Couples,913,Beaches,4.0,4,4
+Asia,Indonesia,Couples,920,Neighborhoods,4.5,2,2
+Asia,Indonesia,Couples,928,Spas,4.0,5,5
+Asia,Indonesia,Couples,937,Points of Interest & Landmarks,3.3333333333333335,3,3
+Asia,Indonesia,Couples,947,Volcanos,4.5,4,4
+Asia,Indonesia,Couples,975,Nature & Wildlife Areas,4.75,4,4
+Asia,Indonesia,Family,1133,Caverns & Caves,4.0,1,1
+Asia,Indonesia,Family,1137,National Parks,4.25,8,8
+Asia,Indonesia,Family,1166,Flea & Street Markets,4.071415770609319,31,31
+Asia,Indonesia,Family,1171,Volcanos,4.269378306878307,42,42
+Asia,Indonesia,Family,1220,Ballets,4.555555555555555,6,6
+Asia,Indonesia,Family,1225,Ancient Ruins,4.059523809523809,14,14
+Asia,Indonesia,Family,1238,Ancient Ruins,4.35515873015873,6,6
+Asia,Indonesia,Family,1278,History Museums,4.43130081300813,41,41
+Asia,Indonesia,Family,1280,Points of Interest & Landmarks,4.178571428571429,14,14
+Asia,Indonesia,Family,1297,Historic Sites,3.814814814814815,18,18
+Asia,Indonesia,Family,369,Beaches,3.7745098039215685,102,102
+Asia,Indonesia,Family,481,Beaches,4.5227272727272725,88,88
+Asia,Indonesia,Family,640,Nature & Wildlife Areas,4.228260869565218,161,161
+Asia,Indonesia,Family,650,Beaches,4.216867469879518,83,83
+Asia,Indonesia,Family,673,Beaches,4.127906976744186,43,43
+Asia,Indonesia,Family,737,Religious Sites,4.447761194029851,67,67
+Asia,Indonesia,Family,748,Points of Interest & Landmarks,4.190972222222222,96,96
+Asia,Indonesia,Family,749,Waterfalls,3.9655172413793105,29,29
+Asia,Indonesia,Family,824,Religious Sites,4.460843373493976,83,83
+Asia,Indonesia,Family,841,Water Parks,4.608187134502924,228,228
+Asia,Indonesia,Family,877,Beaches,3.8461538461538463,13,13
+Asia,Indonesia,Family,888,National Parks,4.671428571428572,70,70
+Asia,Indonesia,Family,897,Waterfalls,4.2,15,15
+Asia,Indonesia,Family,913,Beaches,4.095238095238095,21,21
+Asia,Indonesia,Family,920,Neighborhoods,3.0,5,5
+Asia,Indonesia,Family,928,Spas,4.0,1,1
+Asia,Indonesia,Family,937,Points of Interest & Landmarks,3.769230769230769,13,13
+Asia,Indonesia,Family,947,Volcanos,5.0,4,4
+Asia,Indonesia,Family,949,Speciality Museums,3.8333333333333335,6,6
+Asia,Indonesia,Family,975,Nature & Wildlife Areas,4.2,10,10
+Asia,Indonesia,Friends,1133,Caverns & Caves,4.5,8,8
+Asia,Indonesia,Friends,1137,National Parks,4.025,10,10
+Asia,Indonesia,Friends,1166,Flea & Street Markets,3.9613991081382385,23,23
+Asia,Indonesia,Friends,1171,Volcanos,4.172007575757576,50,50
+Asia,Indonesia,Friends,1220,Ballets,4.3939393939393945,11,11
+Asia,Indonesia,Friends,1225,Ancient Ruins,3.9393939393939394,11,11
+Asia,Indonesia,Friends,1238,Ancient Ruins,4.555555555555556,3,3
+Asia,Indonesia,Friends,1278,History Museums,4.3501633986928105,51,51
+Asia,Indonesia,Friends,1280,Points of Interest & Landmarks,4.15,10,10
+Asia,Indonesia,Friends,1297,Historic Sites,3.484375,16,16
+Asia,Indonesia,Friends,369,Beaches,3.9166666666666665,48,48
+Asia,Indonesia,Friends,481,Beaches,4.444444444444445,27,27
+Asia,Indonesia,Friends,640,Nature & Wildlife Areas,4.17037037037037,135,135
+Asia,Indonesia,Friends,650,Beaches,4.366197183098592,71,71
+Asia,Indonesia,Friends,673,Beaches,4.384615384615385,52,52
+Asia,Indonesia,Friends,737,Religious Sites,4.2615384615384615,65,65
+Asia,Indonesia,Friends,748,Points of Interest & Landmarks,4.21505376344086,93,93
+Asia,Indonesia,Friends,749,Waterfalls,3.9166666666666665,36,36
+Asia,Indonesia,Friends,824,Religious Sites,4.308641975308642,81,81
+Asia,Indonesia,Friends,841,Water Parks,4.629213483146067,89,89
+Asia,Indonesia,Friends,877,Beaches,4.0,8,8
+Asia,Indonesia,Friends,888,National Parks,4.650602409638554,83,83
+Asia,Indonesia,Friends,897,Waterfalls,3.857142857142857,14,14
+Asia,Indonesia,Friends,913,Beaches,4.166666666666667,18,18
+Asia,Indonesia,Friends,920,Neighborhoods,4.2,5,5
+Asia,Indonesia,Friends,928,Spas,4.0,1,1
+Asia,Indonesia,Friends,937,Points of Interest & Landmarks,3.75,12,12
+Asia,Indonesia,Friends,947,Volcanos,4.724137931034483,29,29
+Asia,Indonesia,Friends,949,Speciality Museums,4.363636363636363,11,11
+Asia,Indonesia,Friends,975,Nature & Wildlife Areas,4.291666666666667,24,24
+Asia,Indonesia,Solo,1133,Caverns & Caves,5.0,1,1
+Asia,Indonesia,Solo,1137,National Parks,3.75,2,2
+Asia,Indonesia,Solo,1166,Flea & Street Markets,3.9899999999999998,20,20
+Asia,Indonesia,Solo,1171,Volcanos,4.3238095238095235,7,7
+Asia,Indonesia,Solo,1220,Ballets,4.65,5,5
+Asia,Indonesia,Solo,1225,Ancient Ruins,4.366666666666666,5,5
+Asia,Indonesia,Solo,1238,Ancient Ruins,4.0,1,1
+Asia,Indonesia,Solo,1278,History Museums,4.142857142857143,7,7
+Asia,Indonesia,Solo,1280,Points of Interest & Landmarks,4.666666666666667,3,3
+Asia,Indonesia,Solo,1297,Historic Sites,3.9285714285714284,6,6
+Asia,Indonesia,Solo,369,Beaches,4.054054054054054,37,37
+Asia,Indonesia,Solo,481,Beaches,4.666666666666667,9,9
+Asia,Indonesia,Solo,640,Nature & Wildlife Areas,4.323913043478261,69,69
+Asia,Indonesia,Solo,650,Beaches,4.25,42,42
+Asia,Indonesia,Solo,673,Beaches,4.333333333333333,15,15
+Asia,Indonesia,Solo,737,Religious Sites,4.722222222222222,18,18
+Asia,Indonesia,Solo,748,Points of Interest & Landmarks,4.0,34,34
+Asia,Indonesia,Solo,749,Waterfalls,3.875,8,8
+Asia,Indonesia,Solo,824,Religious Sites,4.409090909090909,22,22
+Asia,Indonesia,Solo,841,Water Parks,4.428571428571429,14,14
+Asia,Indonesia,Solo,877,Beaches,3.0,1,1
+Asia,Indonesia,Solo,888,National Parks,4.857142857142857,14,14
+Asia,Indonesia,Solo,897,Waterfalls,4.666666666666667,3,3
+Asia,Indonesia,Solo,920,Neighborhoods,4.75,4,4
+Asia,Indonesia,Solo,928,Spas,4.428571428571429,7,7
+Asia,Indonesia,Solo,937,Points of Interest & Landmarks,3.5555555555555554,9,9
+Asia,Indonesia,Solo,947,Volcanos,4.75,4,4
+Asia,Indonesia,Solo,949,Speciality Museums,2.0,2,2
+Asia,Indonesia,Solo,975,Nature & Wildlife Areas,3.0,1,1
+Asia,Iran,Couples,369,Beaches,4.5,2,2
+Asia,Iran,Couples,481,Beaches,4.666666666666667,3,3
+Asia,Iran,Couples,640,Nature & Wildlife Areas,4.5,4,4
+Asia,Iran,Couples,650,Beaches,4.0,1,1
+Asia,Iran,Couples,737,Religious Sites,4.0,1,1
+Asia,Iran,Couples,748,Points of Interest & Landmarks,4.5,2,2
+Asia,Iran,Couples,749,Waterfalls,4.333333333333333,3,3
+Asia,Iran,Couples,824,Religious Sites,5.0,2,2
+Asia,Iran,Couples,841,Water Parks,4.55,10,10
+Asia,Iran,Family,369,Beaches,2.0,1,1
+Asia,Iran,Family,481,Beaches,4.0,1,1
+Asia,Iran,Family,640,Nature & Wildlife Areas,4.0,3,3
+Asia,Iran,Family,748,Points of Interest & Landmarks,5.0,2,2
+Asia,Iran,Family,841,Water Parks,4.5,6,6
+Asia,Iran,Friends,640,Nature & Wildlife Areas,5.0,1,1
+Asia,Iran,Friends,748,Points of Interest & Landmarks,5.0,1,1
+Asia,Iran,Friends,824,Religious Sites,4.666666666666667,3,3
+Asia,Iran,Friends,841,Water Parks,5.0,1,1
+Asia,Iran,Solo,369,Beaches,3.0,2,2
+Asia,Iran,Solo,481,Beaches,5.0,1,1
+Asia,Iran,Solo,640,Nature & Wildlife Areas,4.5,2,2
+Asia,Iran,Solo,737,Religious Sites,5.0,3,3
+Asia,Iran,Solo,841,Water Parks,4.0,1,1
+Asia,Iraq,Family,748,Points of Interest & Landmarks,4.0,1,1
+Asia,Iraq,Family,824,Religious Sites,5.0,1,1
+Asia,Iraq,Family,841,Water Parks,5.0,1,1
+Asia,Israel,Couples,481,Beaches,5.0,1,1
+Asia,Israel,Couples,640,Nature & Wildlife Areas,4.4,5,5
+Asia,Israel,Couples,650,Beaches,3.0,1,1
+Asia,Israel,Couples,749,Waterfalls,4.0,2,2
+Asia,Israel,Couples,824,Religious Sites,4.0,1,1
+Asia,Israel,Family,481,Beaches,2.0,1,1
+Asia,Israel,Family,640,Nature & Wildlife Areas,5.0,2,2
+Asia,Israel,Family,748,Points of Interest & Landmarks,5.0,1,1
+Asia,Israel,Family,824,Religious Sites,3.0,1,1
+Asia,Israel,Family,841,Water Parks,4.0,1,1
+Asia,Israel,Friends,640,Nature & Wildlife Areas,5.0,2,2
+Asia,Israel,Friends,748,Points of Interest & Landmarks,3.0,2,2
+Asia,Israel,Solo,640,Nature & Wildlife Areas,5.0,1,1
+Asia,Israel,Solo,748,Points of Interest & Landmarks,5.0,1,1
+Asia,Japan,Business,1166,Flea & Street Markets,3.6,1,1
+Asia,Japan,Couples,1220,Ballets,3.25,1,1
+Asia,Japan,Couples,1238,Ancient Ruins,5.0,1,1
+Asia,Japan,Couples,369,Beaches,3.857142857142857,7,7
+Asia,Japan,Couples,481,Beaches,4.5,2,2
+Asia,Japan,Couples,640,Nature & Wildlife Areas,4.533333333333333,15,15
+Asia,Japan,Couples,650,Beaches,3.9,5,5
+Asia,Japan,Couples,673,Beaches,3.75,4,4
+Asia,Japan,Couples,737,Religious Sites,4.0,9,9
+Asia,Japan,Couples,748,Points of Interest & Landmarks,3.888888888888889,9,9
+Asia,Japan,Couples,749,Waterfalls,3.0,1,1
+Asia,Japan,Couples,824,Religious Sites,4.2,10,10
+Asia,Japan,Couples,841,Water Parks,4.6,5,5
+Asia,Japan,Couples,888,National Parks,5.0,1,1
+Asia,Japan,Couples,937,Points of Interest & Landmarks,5.0,1,1
+Asia,Japan,Couples,947,Volcanos,5.0,1,1
+Asia,Japan,Family,1225,Ancient Ruins,2.0,1,1
+Asia,Japan,Family,369,Beaches,3.6,5,5
+Asia,Japan,Family,481,Beaches,4.333333333333333,3,3
+Asia,Japan,Family,640,Nature & Wildlife Areas,4.113636363636363,22,22
+Asia,Japan,Family,650,Beaches,4.6,5,5
+Asia,Japan,Family,673,Beaches,4.0,3,3
+Asia,Japan,Family,737,Religious Sites,4.5,6,6
+Asia,Japan,Family,748,Points of Interest & Landmarks,4.3,10,10
+Asia,Japan,Family,749,Waterfalls,3.0,4,4
+Asia,Japan,Family,824,Religious Sites,4.5,2,2
+Asia,Japan,Family,841,Water Parks,4.6,10,10
+Asia,Japan,Friends,1137,National Parks,5.0,1,1
+Asia,Japan,Friends,1171,Volcanos,3.0,1,1
+Asia,Japan,Friends,369,Beaches,3.0,3,3
+Asia,Japan,Friends,481,Beaches,4.0,1,1
+Asia,Japan,Friends,640,Nature & Wildlife Areas,4.428571428571429,14,14
+Asia,Japan,Friends,650,Beaches,4.0,1,1
+Asia,Japan,Friends,748,Points of Interest & Landmarks,4.5,8,8
+Asia,Japan,Friends,749,Waterfalls,3.8,5,5
+Asia,Japan,Friends,824,Religious Sites,4.6,5,5
+Asia,Japan,Friends,841,Water Parks,5.0,1,1
+Asia,Japan,Solo,1166,Flea & Street Markets,4.0,1,1
+Asia,Japan,Solo,369,Beaches,2.8333333333333335,3,3
+Asia,Japan,Solo,640,Nature & Wildlife Areas,4.4,5,5
+Asia,Japan,Solo,650,Beaches,4.0,4,4
+Asia,Japan,Solo,673,Beaches,5.0,1,1
+Asia,Japan,Solo,737,Religious Sites,3.5,2,2
+Asia,Japan,Solo,748,Points of Interest & Landmarks,4.0,2,2
+Asia,Japan,Solo,749,Waterfalls,4.0,2,2
+Asia,Japan,Solo,824,Religious Sites,4.25,4,4
+Asia,Japan,Solo,841,Water Parks,5.0,1,1
+Asia,Japan,Solo,888,National Parks,5.0,2,2
+Asia,Jordan,Business,481,Beaches,5.0,1,1
+Asia,Jordan,Couples,369,Beaches,3.5,2,2
+Asia,Jordan,Couples,640,Nature & Wildlife Areas,4.75,4,4
+Asia,Jordan,Couples,737,Religious Sites,5.0,1,1
+Asia,Jordan,Couples,748,Points of Interest & Landmarks,3.75,4,4
+Asia,Jordan,Couples,824,Religious Sites,5.0,1,1
+Asia,Jordan,Couples,841,Water Parks,4.0,2,2
+Asia,Jordan,Family,481,Beaches,4.0,1,1
+Asia,Jordan,Family,640,Nature & Wildlife Areas,3.857142857142857,7,7
+Asia,Jordan,Family,737,Religious Sites,5.0,2,2
+Asia,Jordan,Family,749,Waterfalls,4.0,1,1
+Asia,Jordan,Family,841,Water Parks,4.0,1,1
+Asia,Jordan,Friends,1238,Ancient Ruins,5.0,1,1
+Asia,Jordan,Friends,640,Nature & Wildlife Areas,4.75,4,4
+Asia,Jordan,Friends,748,Points of Interest & Landmarks,4.5,2,2
+Asia,Jordan,Friends,749,Waterfalls,5.0,1,1
+Asia,Jordan,Solo,673,Beaches,5.0,1,1
+Asia,Kazakhstan,Couples,640,Nature & Wildlife Areas,4.0,1,1
+Asia,Kazakhstan,Couples,841,Water Parks,5.0,1,1
+Asia,Kazakhstan,Family,841,Water Parks,5.0,1,1
+Asia,Kuwait,Couples,369,Beaches,4.5,4,4
+Asia,Kuwait,Couples,481,Beaches,4.5,2,2
+Asia,Kuwait,Couples,640,Nature & Wildlife Areas,4.2,5,5
+Asia,Kuwait,Couples,673,Beaches,3.0,1,1
+Asia,Kuwait,Couples,737,Religious Sites,4.0,1,1
+Asia,Kuwait,Couples,748,Points of Interest & Landmarks,5.0,3,3
+Asia,Kuwait,Couples,749,Waterfalls,5.0,2,2
+Asia,Kuwait,Couples,841,Water Parks,5.0,3,3
+Asia,Kuwait,Family,481,Beaches,5.0,1,1
+Asia,Kuwait,Family,640,Nature & Wildlife Areas,4.666666666666667,3,3
+Asia,Kuwait,Family,749,Waterfalls,4.0,1,1
+Asia,Kuwait,Family,824,Religious Sites,4.0,1,1
+Asia,Kuwait,Family,841,Water Parks,4.4,5,5
+Asia,Kuwait,Friends,640,Nature & Wildlife Areas,5.0,1,1
+Asia,Kuwait,Friends,748,Points of Interest & Landmarks,4.5,2,2
+Asia,Kuwait,Friends,749,Waterfalls,3.5,2,2
+Asia,Kuwait,Solo,640,Nature & Wildlife Areas,3.0,1,1
+Asia,Kuwait,Solo,748,Points of Interest & Landmarks,3.5,2,2
+Asia,Kyrgyzstan,Friends,841,Water Parks,5.0,1,1
+Asia,Laos,Couples,824,Religious Sites,3.0,2,2
+Asia,Laos,Family,748,Points of Interest & Landmarks,4.0,1,1
+Asia,Laos,Family,824,Religious Sites,3.0,1,1
+Asia,Laos,Solo,650,Beaches,4.0,1,1
+Asia,Lebanon,Couples,369,Beaches,4.0,1,1
+Asia,Lebanon,Couples,481,Beaches,4.0,2,2
+Asia,Lebanon,Couples,640,Nature & Wildlife Areas,4.333333333333333,6,6
+Asia,Lebanon,Couples,673,Beaches,1.0,1,1
+Asia,Lebanon,Couples,748,Points of Interest & Landmarks,4.0,2,2
+Asia,Lebanon,Couples,749,Waterfalls,5.0,3,3
+Asia,Lebanon,Couples,824,Religious Sites,5.0,3,3
+Asia,Lebanon,Couples,841,Water Parks,4.5,4,4
+Asia,Lebanon,Family,640,Nature & Wildlife Areas,4.666666666666667,3,3
+Asia,Lebanon,Family,748,Points of Interest & Landmarks,4.5,2,2
+Asia,Lebanon,Family,749,Waterfalls,3.0,1,1
+Asia,Lebanon,Family,841,Water Parks,5.0,1,1
+Asia,Lebanon,Friends,640,Nature & Wildlife Areas,4.5,4,4
+Asia,Lebanon,Friends,673,Beaches,4.0,1,1
+Asia,Lebanon,Friends,737,Religious Sites,3.0,1,1
+Asia,Lebanon,Friends,749,Waterfalls,4.0,1,1
+Asia,Lebanon,Friends,824,Religious Sites,4.0,1,1
+Asia,Libya,Couples,369,Beaches,5.0,1,1
+Asia,Malaysia,Business,1171,Volcanos,4.733333333333333,3,3
+Asia,Malaysia,Business,1278,History Museums,2.0,1,1
+Asia,Malaysia,Business,369,Beaches,1.0,1,1
+Asia,Malaysia,Business,481,Beaches,4.333333333333333,3,3
+Asia,Malaysia,Business,737,Religious Sites,4.75,4,4
+Asia,Malaysia,Business,748,Points of Interest & Landmarks,4.0,2,2
+Asia,Malaysia,Business,824,Religious Sites,4.25,4,4
+Asia,Malaysia,Couples,1133,Caverns & Caves,4.0,2,2
+Asia,Malaysia,Couples,1166,Flea & Street Markets,4.159722222222222,12,12
+Asia,Malaysia,Couples,1171,Volcanos,3.916666666666667,11,11
+Asia,Malaysia,Couples,1225,Ancient Ruins,3.0,2,2
+Asia,Malaysia,Couples,1238,Ancient Ruins,4.875,4,4
+Asia,Malaysia,Couples,1278,History Museums,4.416666666666667,4,4
+Asia,Malaysia,Couples,1280,Points of Interest & Landmarks,4.222222222222222,9,9
+Asia,Malaysia,Couples,1297,Historic Sites,2.611111111111111,9,9
+Asia,Malaysia,Couples,369,Beaches,3.4814814814814814,27,27
+Asia,Malaysia,Couples,481,Beaches,4.173913043478261,23,23
+Asia,Malaysia,Couples,640,Nature & Wildlife Areas,3.738095238095238,42,42
+Asia,Malaysia,Couples,650,Beaches,3.8181818181818183,11,11
+Asia,Malaysia,Couples,673,Beaches,3.9827586206896552,29,29
+Asia,Malaysia,Couples,737,Religious Sites,4.32,50,50
+Asia,Malaysia,Couples,748,Points of Interest & Landmarks,4.086206896551724,58,58
+Asia,Malaysia,Couples,749,Waterfalls,3.625,8,8
+Asia,Malaysia,Couples,824,Religious Sites,4.337837837837838,74,74
+Asia,Malaysia,Couples,841,Water Parks,4.617647058823529,17,17
+Asia,Malaysia,Couples,888,National Parks,4.666666666666667,3,3
+Asia,Malaysia,Couples,897,Waterfalls,3.0,1,1
+Asia,Malaysia,Couples,913,Beaches,5.0,1,1
+Asia,Malaysia,Couples,920,Neighborhoods,4.5,2,2
+Asia,Malaysia,Couples,937,Points of Interest & Landmarks,2.0,1,1
+Asia,Malaysia,Couples,975,Nature & Wildlife Areas,1.0,1,1
+Asia,Malaysia,Family,1133,Caverns & Caves,4.5,2,2
+Asia,Malaysia,Family,1137,National Parks,2.75,1,1
+Asia,Malaysia,Family,1166,Flea & Street Markets,4.2772108843537415,7,7
+Asia,Malaysia,Family,1171,Volcanos,4.1538775510204085,15,15
+Asia,Malaysia,Family,1220,Ballets,4.333333333333333,3,3
+Asia,Malaysia,Family,1225,Ancient Ruins,4.0,2,2
+Asia,Malaysia,Family,1238,Ancient Ruins,4.875,2,2
+Asia,Malaysia,Family,1278,History Museums,3.8269230769230766,2,2
+Asia,Malaysia,Family,1297,Historic Sites,3.5,4,4
+Asia,Malaysia,Family,369,Beaches,3.409090909090909,22,22
+Asia,Malaysia,Family,481,Beaches,4.0625,24,24
+Asia,Malaysia,Family,640,Nature & Wildlife Areas,4.216216216216216,37,37
+Asia,Malaysia,Family,650,Beaches,3.75,12,12
+Asia,Malaysia,Family,673,Beaches,3.227272727272727,11,11
+Asia,Malaysia,Family,737,Religious Sites,4.431818181818182,44,44
+Asia,Malaysia,Family,748,Points of Interest & Landmarks,3.978723404255319,47,47
+Asia,Malaysia,Family,749,Waterfalls,3.875,8,8
+Asia,Malaysia,Family,824,Religious Sites,4.4,65,65
+Asia,Malaysia,Family,841,Water Parks,4.5,28,28
+Asia,Malaysia,Family,877,Beaches,5.0,1,1
+Asia,Malaysia,Family,888,National Parks,4.5,6,6
+Asia,Malaysia,Family,897,Waterfalls,4.0,1,1
+Asia,Malaysia,Family,949,Speciality Museums,4.0,1,1
+Asia,Malaysia,Friends,1133,Caverns & Caves,4.333333333333333,3,3
+Asia,Malaysia,Friends,1137,National Parks,4.0,3,3
+Asia,Malaysia,Friends,1166,Flea & Street Markets,3.9,5,5
+Asia,Malaysia,Friends,1171,Volcanos,4.404678362573099,19,19
+Asia,Malaysia,Friends,1220,Ballets,4.1875,4,4
+Asia,Malaysia,Friends,1225,Ancient Ruins,4.25,4,4
+Asia,Malaysia,Friends,1278,History Museums,4.458333333333333,6,6
+Asia,Malaysia,Friends,1280,Points of Interest & Landmarks,3.3333333333333335,3,3
+Asia,Malaysia,Friends,1297,Historic Sites,3.466666666666667,9,9
+Asia,Malaysia,Friends,369,Beaches,3.2083333333333335,24,24
+Asia,Malaysia,Friends,481,Beaches,3.6666666666666665,3,3
+Asia,Malaysia,Friends,640,Nature & Wildlife Areas,3.775,20,20
+Asia,Malaysia,Friends,650,Beaches,4.125,8,8
+Asia,Malaysia,Friends,673,Beaches,4.052631578947368,19,19
+Asia,Malaysia,Friends,737,Religious Sites,4.25,48,48
+Asia,Malaysia,Friends,748,Points of Interest & Landmarks,3.7375,40,40
+Asia,Malaysia,Friends,749,Waterfalls,3.4545454545454546,11,11
+Asia,Malaysia,Friends,824,Religious Sites,4.282608695652174,46,46
+Asia,Malaysia,Friends,841,Water Parks,4.875,8,8
+Asia,Malaysia,Friends,888,National Parks,4.363636363636363,11,11
+Asia,Malaysia,Friends,897,Waterfalls,4.0,2,2
+Asia,Malaysia,Friends,920,Neighborhoods,4.0,1,1
+Asia,Malaysia,Friends,947,Volcanos,4.5,6,6
+Asia,Malaysia,Friends,949,Speciality Museums,4.5,2,2
+Asia,Malaysia,Friends,975,Nature & Wildlife Areas,4.5,2,2
+Asia,Malaysia,Solo,1133,Caverns & Caves,4.5,2,2
+Asia,Malaysia,Solo,1166,Flea & Street Markets,3.9242424242424243,3,3
+Asia,Malaysia,Solo,1171,Volcanos,4.472222222222222,3,3
+Asia,Malaysia,Solo,1220,Ballets,4.0,1,1
+Asia,Malaysia,Solo,1238,Ancient Ruins,2.9333333333333336,2,2
+Asia,Malaysia,Solo,1278,History Museums,4.545454545454545,5,5
+Asia,Malaysia,Solo,1280,Points of Interest & Landmarks,3.4,5,5
+Asia,Malaysia,Solo,1297,Historic Sites,3.125,2,2
+Asia,Malaysia,Solo,369,Beaches,3.1,10,10
+Asia,Malaysia,Solo,481,Beaches,4.333333333333333,3,3
+Asia,Malaysia,Solo,640,Nature & Wildlife Areas,3.761904761904762,21,21
+Asia,Malaysia,Solo,650,Beaches,4.0,4,4
+Asia,Malaysia,Solo,673,Beaches,2.5,2,2
+Asia,Malaysia,Solo,737,Religious Sites,4.375,8,8
+Asia,Malaysia,Solo,748,Points of Interest & Landmarks,3.8,15,15
+Asia,Malaysia,Solo,749,Waterfalls,3.0,2,2
+Asia,Malaysia,Solo,824,Religious Sites,4.3125,16,16
+Asia,Malaysia,Solo,841,Water Parks,5.0,1,1
+Asia,Malaysia,Solo,888,National Parks,4.8,5,5
+Asia,Malaysia,Solo,937,Points of Interest & Landmarks,3.0,1,1
+Asia,Maldives,Couples,481,Beaches,4.0,1,1
+Asia,Maldives,Couples,640,Nature & Wildlife Areas,5.0,1,1
+Asia,Maldives,Couples,650,Beaches,2.5,1,1
+Asia,Maldives,Couples,737,Religious Sites,5.0,1,1
+Asia,Maldives,Couples,749,Waterfalls,5.0,1,1
+Asia,Maldives,Family,369,Beaches,3.0,1,1
+Asia,Maldives,Family,640,Nature & Wildlife Areas,3.0,1,1
+Asia,Maldives,Family,748,Points of Interest & Landmarks,4.0,1,1
+Asia,Maldives,Family,749,Waterfalls,3.0,1,1
+Asia,Maldives,Friends,640,Nature & Wildlife Areas,5.0,3,3
+Asia,Maldives,Friends,737,Religious Sites,5.0,1,1
+Asia,Maldives,Friends,748,Points of Interest & Landmarks,4.0,2,2
+Asia,Maldives,Friends,824,Religious Sites,5.0,1,1
+Asia,Maldives,Friends,841,Water Parks,5.0,1,1
+Asia,Maldives,Solo,640,Nature & Wildlife Areas,5.0,1,1
+Asia,Maldives,Solo,737,Religious Sites,5.0,1,1
+Asia,Maldives,Solo,748,Points of Interest & Landmarks,4.0,1,1
+Asia,Maldives,Solo,749,Waterfalls,5.0,1,1
+Asia,Mongolia,Couples,369,Beaches,4.5,1,1
+Asia,Mongolia,Couples,640,Nature & Wildlife Areas,5.0,1,1
+Asia,Mongolia,Couples,748,Points of Interest & Landmarks,5.0,1,1
+Asia,Mongolia,Family,369,Beaches,2.0,1,1
+Asia,Mongolia,Family,673,Beaches,4.0,1,1
+Asia,Mongolia,Family,749,Waterfalls,5.0,1,1
+Asia,Mongolia,Family,841,Water Parks,5.0,1,1
+Asia,Mongolia,Friends,841,Water Parks,5.0,1,1
+Asia,Myanmar,Couples,369,Beaches,3.0,1,1
+Asia,Myanmar,Couples,481,Beaches,5.0,1,1
+Asia,Myanmar,Couples,640,Nature & Wildlife Areas,3.5,2,2
+Asia,Myanmar,Couples,748,Points of Interest & Landmarks,4.0,2,2
+Asia,Myanmar,Couples,749,Waterfalls,3.5,2,2
+Asia,Myanmar,Family,824,Religious Sites,5.0,1,1
+Asia,Myanmar,Family,841,Water Parks,4.0,1,1
+Asia,Myanmar,Friends,737,Religious Sites,4.0,2,2
+Asia,Myanmar,Friends,824,Religious Sites,4.0,1,1
+Asia,Nepal,Couples,369,Beaches,4.5,2,2
+Asia,Nepal,Couples,481,Beaches,4.5,2,2
+Asia,Nepal,Couples,640,Nature & Wildlife Areas,5.0,1,1
+Asia,Nepal,Couples,650,Beaches,5.0,1,1
+Asia,Nepal,Couples,748,Points of Interest & Landmarks,4.0,1,1
+Asia,Nepal,Couples,841,Water Parks,5.0,2,2
+Asia,Nepal,Family,673,Beaches,5.0,1,1
+Asia,Nepal,Family,737,Religious Sites,4.5,2,2
+Asia,Nepal,Family,824,Religious Sites,3.166666666666667,2,2
+Asia,Nepal,Family,841,Water Parks,4.5,2,2
+Asia,Nepal,Friends,369,Beaches,5.0,1,1
+Asia,Nepal,Friends,737,Religious Sites,3.0,1,1
+Asia,Nepal,Friends,748,Points of Interest & Landmarks,4.0,1,1
+Asia,Nepal,Friends,947,Volcanos,5.0,1,1
+Asia,Nepal,Solo,1297,Historic Sites,5.0,1,1
+Asia,Nepal,Solo,369,Beaches,5.0,1,1
+Asia,Nepal,Solo,640,Nature & Wildlife Areas,4.0,1,1
+Asia,Nepal,Solo,841,Water Parks,5.0,1,1
+Asia,Oman,Couples,369,Beaches,4.0,1,1
+Asia,Oman,Couples,640,Nature & Wildlife Areas,3.9583333333333335,6,6
+Asia,Oman,Couples,673,Beaches,5.0,2,2
+Asia,Oman,Couples,737,Religious Sites,1.0,1,1
+Asia,Oman,Couples,748,Points of Interest & Landmarks,5.0,2,2
+Asia,Oman,Couples,749,Waterfalls,3.0,1,1
+Asia,Oman,Family,640,Nature & Wildlife Areas,5.0,2,2
+Asia,Oman,Family,673,Beaches,5.0,1,1
+Asia,Oman,Family,748,Points of Interest & Landmarks,5.0,2,2
+Asia,Oman,Family,824,Religious Sites,5.0,1,1
+Asia,Oman,Family,841,Water Parks,5.0,2,2
+Asia,Oman,Friends,640,Nature & Wildlife Areas,4.25,4,4
+Asia,Oman,Friends,737,Religious Sites,3.5,2,2
+Asia,Oman,Friends,748,Points of Interest & Landmarks,4.0,1,1
+Asia,Oman,Friends,824,Religious Sites,4.0,1,1
+Asia,Oman,Solo,481,Beaches,5.0,1,1
+Asia,Oman,Solo,650,Beaches,4.0,1,1
+Asia,Oman,Solo,824,Religious Sites,4.0,1,1
+Asia,Pakistan,Couples,369,Beaches,2.0,3,3
+Asia,Pakistan,Couples,481,Beaches,5.0,1,1
+Asia,Pakistan,Couples,640,Nature & Wildlife Areas,4.666666666666667,3,3
+Asia,Pakistan,Couples,737,Religious Sites,4.5,2,2
+Asia,Pakistan,Couples,749,Waterfalls,3.0,1,1
+Asia,Pakistan,Couples,824,Religious Sites,5.0,1,1
+Asia,Pakistan,Couples,841,Water Parks,5.0,1,1
+Asia,Pakistan,Family,369,Beaches,3.0,1,1
+Asia,Pakistan,Family,481,Beaches,4.0,1,1
+Asia,Pakistan,Family,640,Nature & Wildlife Areas,3.5,2,2
+Asia,Pakistan,Family,748,Points of Interest & Landmarks,5.0,1,1
+Asia,Pakistan,Family,841,Water Parks,4.75,4,4
+Asia,Pakistan,Friends,369,Beaches,3.3333333333333335,3,3
+Asia,Pakistan,Friends,640,Nature & Wildlife Areas,4.5,2,2
+Asia,Pakistan,Friends,737,Religious Sites,2.0,1,1
+Asia,Pakistan,Friends,748,Points of Interest & Landmarks,4.0,1,1
+Asia,Pakistan,Friends,841,Water Parks,4.0,1,1
+Asia,Pakistan,Solo,369,Beaches,5.0,1,1
+Asia,Palestine,Couples,369,Beaches,3.0,1,1
+Asia,Palestine,Couples,640,Nature & Wildlife Areas,4.0,1,1
+Asia,Palestine,Friends,369,Beaches,5.0,1,1
+Asia,Palestine,Solo,650,Beaches,5.0,1,1
+Asia,Palestine,Solo,748,Points of Interest & Landmarks,5.0,1,1
+Asia,Palestine,Solo,749,Waterfalls,4.0,1,1
+Asia,Palestine,Solo,824,Religious Sites,5.0,1,1
+Asia,Philippines,Business,640,Nature & Wildlife Areas,4.0,2,2
+Asia,Philippines,Business,737,Religious Sites,4.0,1,1
+Asia,Philippines,Business,748,Points of Interest & Landmarks,2.0,1,1
+Asia,Philippines,Business,824,Religious Sites,4.0,1,1
+Asia,Philippines,Couples,1166,Flea & Street Markets,4.375,1,1
+Asia,Philippines,Couples,1171,Volcanos,4.166666666666667,3,3
+Asia,Philippines,Couples,1220,Ballets,5.0,1,1
+Asia,Philippines,Couples,1297,Historic Sites,3.0,1,1
+Asia,Philippines,Couples,369,Beaches,3.2857142857142856,7,7
+Asia,Philippines,Couples,481,Beaches,4.4,5,5
+Asia,Philippines,Couples,640,Nature & Wildlife Areas,4.055555555555555,36,36
+Asia,Philippines,Couples,650,Beaches,4.166666666666667,6,6
+Asia,Philippines,Couples,673,Beaches,3.5555555555555554,9,9
+Asia,Philippines,Couples,737,Religious Sites,4.181818181818182,11,11
+Asia,Philippines,Couples,748,Points of Interest & Landmarks,3.7708333333333335,24,24
+Asia,Philippines,Couples,749,Waterfalls,3.1666666666666665,6,6
+Asia,Philippines,Couples,824,Religious Sites,4.5,16,16
+Asia,Philippines,Couples,841,Water Parks,4.75,8,8
+Asia,Philippines,Couples,913,Beaches,5.0,1,1
+Asia,Philippines,Family,1166,Flea & Street Markets,2.25,1,1
+Asia,Philippines,Family,1171,Volcanos,2.0,1,1
+Asia,Philippines,Family,369,Beaches,3.75,4,4
+Asia,Philippines,Family,481,Beaches,3.6666666666666665,6,6
+Asia,Philippines,Family,640,Nature & Wildlife Areas,4.25,16,16
+Asia,Philippines,Family,650,Beaches,3.3333333333333335,3,3
+Asia,Philippines,Family,673,Beaches,3.875,8,8
+Asia,Philippines,Family,737,Religious Sites,4.076923076923077,13,13
+Asia,Philippines,Family,748,Points of Interest & Landmarks,3.8181818181818183,11,11
+Asia,Philippines,Family,749,Waterfalls,3.75,4,4
+Asia,Philippines,Family,824,Religious Sites,4.25,8,8
+Asia,Philippines,Family,841,Water Parks,4.636363636363637,11,11
+Asia,Philippines,Friends,1297,Historic Sites,3.0,1,1
+Asia,Philippines,Friends,369,Beaches,3.2142857142857144,7,7
+Asia,Philippines,Friends,481,Beaches,3.8333333333333335,6,6
+Asia,Philippines,Friends,640,Nature & Wildlife Areas,4.36,25,25
+Asia,Philippines,Friends,650,Beaches,3.7,5,5
+Asia,Philippines,Friends,673,Beaches,3.3333333333333335,6,6
+Asia,Philippines,Friends,737,Religious Sites,3.8,10,10
+Asia,Philippines,Friends,748,Points of Interest & Landmarks,3.825,20,20
+Asia,Philippines,Friends,749,Waterfalls,3.875,8,8
+Asia,Philippines,Friends,824,Religious Sites,4.238095238095238,21,21
+Asia,Philippines,Friends,841,Water Parks,4.666666666666667,6,6
+Asia,Philippines,Friends,888,National Parks,5.0,1,1
+Asia,Philippines,Friends,897,Waterfalls,3.0,1,1
+Asia,Philippines,Solo,1166,Flea & Street Markets,4.166666666666667,3,3
+Asia,Philippines,Solo,1278,History Museums,2.5,1,1
+Asia,Philippines,Solo,369,Beaches,1.0,1,1
+Asia,Philippines,Solo,481,Beaches,4.0,1,1
+Asia,Philippines,Solo,640,Nature & Wildlife Areas,4.428571428571429,7,7
+Asia,Philippines,Solo,650,Beaches,3.5,2,2
+Asia,Philippines,Solo,673,Beaches,4.5,2,2
+Asia,Philippines,Solo,737,Religious Sites,4.4,5,5
+Asia,Philippines,Solo,748,Points of Interest & Landmarks,4.0,3,3
+Asia,Philippines,Solo,749,Waterfalls,5.0,1,1
+Asia,Philippines,Solo,824,Religious Sites,4.0,12,12
+Asia,Philippines,Solo,888,National Parks,5.0,1,1
+Asia,Qatar,Business,369,Beaches,1.0,1,1
+Asia,Qatar,Business,481,Beaches,4.0,2,2
+Asia,Qatar,Couples,1166,Flea & Street Markets,5.0,1,1
+Asia,Qatar,Couples,369,Beaches,4.5,2,2
+Asia,Qatar,Couples,481,Beaches,3.6666666666666665,3,3
+Asia,Qatar,Couples,640,Nature & Wildlife Areas,4.466666666666667,15,15
+Asia,Qatar,Couples,673,Beaches,4.0,3,3
+Asia,Qatar,Couples,737,Religious Sites,5.0,1,1
+Asia,Qatar,Couples,748,Points of Interest & Landmarks,3.6666666666666665,3,3
+Asia,Qatar,Couples,749,Waterfalls,4.5,2,2
+Asia,Qatar,Couples,824,Religious Sites,4.666666666666667,3,3
+Asia,Qatar,Couples,841,Water Parks,4.166666666666667,6,6
+Asia,Qatar,Family,369,Beaches,3.6,5,5
+Asia,Qatar,Family,640,Nature & Wildlife Areas,4.5625,16,16
+Asia,Qatar,Family,650,Beaches,2.0,1,1
+Asia,Qatar,Family,673,Beaches,4.5,4,4
+Asia,Qatar,Family,737,Religious Sites,4.0,1,1
+Asia,Qatar,Family,748,Points of Interest & Landmarks,4.4,5,5
+Asia,Qatar,Family,749,Waterfalls,4.0,1,1
+Asia,Qatar,Family,824,Religious Sites,4.0,4,4
+Asia,Qatar,Family,841,Water Parks,4.6,5,5
+Asia,Qatar,Friends,369,Beaches,3.0,1,1
+Asia,Qatar,Friends,640,Nature & Wildlife Areas,5.0,3,3
+Asia,Qatar,Friends,650,Beaches,3.0,2,2
+Asia,Qatar,Friends,737,Religious Sites,5.0,1,1
+Asia,Qatar,Friends,748,Points of Interest & Landmarks,4.5,4,4
+Asia,Qatar,Friends,824,Religious Sites,4.5,2,2
+Asia,Qatar,Friends,841,Water Parks,4.5,2,2
+Asia,Qatar,Solo,369,Beaches,3.0,1,1
+Asia,Qatar,Solo,481,Beaches,5.0,1,1
+Asia,Qatar,Solo,640,Nature & Wildlife Areas,4.0,5,5
+Asia,Qatar,Solo,737,Religious Sites,4.5,2,2
+Asia,Qatar,Solo,748,Points of Interest & Landmarks,4.0,1,1
+Asia,Qatar,Solo,841,Water Parks,4.0,1,1
+Asia,Saudi Arabia,Couples,369,Beaches,5.0,2,2
+Asia,Saudi Arabia,Couples,481,Beaches,5.0,3,3
+Asia,Saudi Arabia,Couples,640,Nature & Wildlife Areas,4.454545454545454,11,11
+Asia,Saudi Arabia,Couples,673,Beaches,5.0,2,2
+Asia,Saudi Arabia,Couples,737,Religious Sites,4.75,4,4
+Asia,Saudi Arabia,Couples,748,Points of Interest & Landmarks,4.5,4,4
+Asia,Saudi Arabia,Couples,749,Waterfalls,4.0,2,2
+Asia,Saudi Arabia,Couples,824,Religious Sites,3.6666666666666665,3,3
+Asia,Saudi Arabia,Couples,841,Water Parks,4.75,4,4
+Asia,Saudi Arabia,Couples,897,Waterfalls,4.0,1,1
+Asia,Saudi Arabia,Family,369,Beaches,4.0,3,3
+Asia,Saudi Arabia,Family,481,Beaches,3.4,5,5
+Asia,Saudi Arabia,Family,640,Nature & Wildlife Areas,4.071428571428571,8,8
+Asia,Saudi Arabia,Family,650,Beaches,5.0,3,3
+Asia,Saudi Arabia,Family,673,Beaches,4.333333333333333,3,3
+Asia,Saudi Arabia,Family,737,Religious Sites,4.333333333333333,3,3
+Asia,Saudi Arabia,Family,748,Points of Interest & Landmarks,4.5,2,2
+Asia,Saudi Arabia,Family,749,Waterfalls,3.5,2,2
+Asia,Saudi Arabia,Family,824,Religious Sites,5.0,4,4
+Asia,Saudi Arabia,Family,841,Water Parks,4.6,5,5
+Asia,Saudi Arabia,Family,888,National Parks,4.0,1,1
+Asia,Saudi Arabia,Friends,369,Beaches,4.25,4,4
+Asia,Saudi Arabia,Friends,481,Beaches,5.0,1,1
+Asia,Saudi Arabia,Friends,640,Nature & Wildlife Areas,4.5,6,6
+Asia,Saudi Arabia,Friends,650,Beaches,4.0,1,1
+Asia,Saudi Arabia,Friends,673,Beaches,4.0,1,1
+Asia,Saudi Arabia,Friends,737,Religious Sites,4.0,4,4
+Asia,Saudi Arabia,Friends,748,Points of Interest & Landmarks,4.5,2,2
+Asia,Saudi Arabia,Friends,749,Waterfalls,4.0,1,1
+Asia,Saudi Arabia,Friends,824,Religious Sites,4.0,2,2
+Asia,Saudi Arabia,Friends,841,Water Parks,4.5,8,8
+Asia,Saudi Arabia,Friends,888,National Parks,4.0,1,1
+Asia,Saudi Arabia,Solo,1171,Volcanos,4.625,1,1
+Asia,Saudi Arabia,Solo,369,Beaches,5.0,1,1
+Asia,Saudi Arabia,Solo,481,Beaches,5.0,1,1
+Asia,Saudi Arabia,Solo,640,Nature & Wildlife Areas,4.0,4,4
+Asia,Saudi Arabia,Solo,748,Points of Interest & Landmarks,4.0,1,1
+Asia,Saudi Arabia,Solo,824,Religious Sites,4.5,2,2
+Asia,Saudi Arabia,Solo,841,Water Parks,5.0,1,1
+Asia,Singapore,Business,1166,Flea & Street Markets,4.111111111111111,3,3
+Asia,Singapore,Business,1171,Volcanos,4.220000000000001,5,5
+Asia,Singapore,Business,1220,Ballets,5.0,1,1
+Asia,Singapore,Business,1238,Ancient Ruins,5.0,1,1
+Asia,Singapore,Business,1278,History Museums,4.5,2,2
+Asia,Singapore,Business,1280,Points of Interest & Landmarks,4.5,2,2
+Asia,Singapore,Business,1297,Historic Sites,4.5,1,1
+Asia,Singapore,Business,369,Beaches,4.0,1,1
+Asia,Singapore,Business,481,Beaches,4.666666666666667,3,3
+Asia,Singapore,Business,673,Beaches,3.0,1,1
+Asia,Singapore,Business,748,Points of Interest & Landmarks,4.0,1,1
+Asia,Singapore,Business,841,Water Parks,4.0,1,1
+Asia,Singapore,Couples,1133,Caverns & Caves,4.714285714285714,7,7
+Asia,Singapore,Couples,1137,National Parks,2.0,1,1
+Asia,Singapore,Couples,1166,Flea & Street Markets,3.5462962962962963,18,18
+Asia,Singapore,Couples,1171,Volcanos,4.180637254901961,34,34
+Asia,Singapore,Couples,1220,Ballets,4.083333333333333,12,12
+Asia,Singapore,Couples,1225,Ancient Ruins,4.0,6,6
+Asia,Singapore,Couples,1238,Ancient Ruins,4.347222222222222,12,12
+Asia,Singapore,Couples,1278,History Museums,4.39,10,10
+Asia,Singapore,Couples,1280,Points of Interest & Landmarks,3.7,10,10
+Asia,Singapore,Couples,1297,Historic Sites,3.1447368421052633,19,19
+Asia,Singapore,Couples,369,Beaches,2.948717948717949,39,39
+Asia,Singapore,Couples,481,Beaches,4.15625,32,32
+Asia,Singapore,Couples,640,Nature & Wildlife Areas,4.021739130434782,115,115
+Asia,Singapore,Couples,650,Beaches,3.7115384615384617,26,26
+Asia,Singapore,Couples,673,Beaches,4.0,62,62
+Asia,Singapore,Couples,737,Religious Sites,4.179245283018868,53,53
+Asia,Singapore,Couples,748,Points of Interest & Landmarks,3.9554455445544554,101,101
+Asia,Singapore,Couples,749,Waterfalls,3.914285714285714,35,35
+Asia,Singapore,Couples,824,Religious Sites,4.175257731958763,97,97
+Asia,Singapore,Couples,841,Water Parks,4.56,50,50
+Asia,Singapore,Couples,888,National Parks,5.0,2,2
+Asia,Singapore,Couples,920,Neighborhoods,5.0,1,1
+Asia,Singapore,Couples,937,Points of Interest & Landmarks,4.0,1,1
+Asia,Singapore,Couples,947,Volcanos,5.0,1,1
+Asia,Singapore,Family,1133,Caverns & Caves,4.5,4,4
+Asia,Singapore,Family,1137,National Parks,4.5,2,2
+Asia,Singapore,Family,1166,Flea & Street Markets,3.676470588235294,17,17
+Asia,Singapore,Family,1171,Volcanos,4.275162337662338,30,30
+Asia,Singapore,Family,1220,Ballets,4.75,4,4
+Asia,Singapore,Family,1225,Ancient Ruins,4.428571428571429,7,7
+Asia,Singapore,Family,1238,Ancient Ruins,4.5,4,4
+Asia,Singapore,Family,1278,History Museums,4.461538461538462,13,13
+Asia,Singapore,Family,1280,Points of Interest & Landmarks,4.0,7,7
+Asia,Singapore,Family,1297,Historic Sites,3.559259259259259,18,18
+Asia,Singapore,Family,369,Beaches,3.617021276595745,47,47
+Asia,Singapore,Family,481,Beaches,4.2368421052631575,38,38
+Asia,Singapore,Family,640,Nature & Wildlife Areas,3.8366336633663365,101,101
+Asia,Singapore,Family,650,Beaches,3.8225806451612905,31,31
+Asia,Singapore,Family,673,Beaches,3.941860465116279,43,43
+Asia,Singapore,Family,737,Religious Sites,4.198630136986301,73,73
+Asia,Singapore,Family,748,Points of Interest & Landmarks,3.75,92,92
+Asia,Singapore,Family,749,Waterfalls,3.869565217391304,23,23
+Asia,Singapore,Family,824,Religious Sites,4.247311827956989,93,93
+Asia,Singapore,Family,841,Water Parks,4.630841121495327,107,107
+Asia,Singapore,Family,888,National Parks,4.0,4,4
+Asia,Singapore,Family,897,Waterfalls,3.0,1,1
+Asia,Singapore,Family,928,Spas,4.0,1,1
+Asia,Singapore,Friends,1133,Caverns & Caves,3.5,5,5
+Asia,Singapore,Friends,1137,National Parks,3.8095238095238098,7,7
+Asia,Singapore,Friends,1166,Flea & Street Markets,3.5744444444444445,15,15
+Asia,Singapore,Friends,1171,Volcanos,4.162060041407868,46,46
+Asia,Singapore,Friends,1220,Ballets,4.795454545454546,11,11
+Asia,Singapore,Friends,1225,Ancient Ruins,4.0,8,8
+Asia,Singapore,Friends,1238,Ancient Ruins,3.808080808080808,9,9
+Asia,Singapore,Friends,1278,History Museums,4.25,30,30
+Asia,Singapore,Friends,1280,Points of Interest & Landmarks,3.671875,16,16
+Asia,Singapore,Friends,1297,Historic Sites,3.25,16,16
+Asia,Singapore,Friends,369,Beaches,3.48,25,25
+Asia,Singapore,Friends,481,Beaches,3.4285714285714284,7,7
+Asia,Singapore,Friends,640,Nature & Wildlife Areas,4.03921568627451,51,51
+Asia,Singapore,Friends,650,Beaches,3.5833333333333335,12,12
+Asia,Singapore,Friends,673,Beaches,3.6153846153846154,26,26
+Asia,Singapore,Friends,737,Religious Sites,4.110169491525424,59,59
+Asia,Singapore,Friends,748,Points of Interest & Landmarks,4.065573770491803,61,61
+Asia,Singapore,Friends,749,Waterfalls,3.95,20,20
+Asia,Singapore,Friends,824,Religious Sites,4.224137931034483,58,58
+Asia,Singapore,Friends,841,Water Parks,4.622641509433962,53,53
+Asia,Singapore,Friends,888,National Parks,4.705882352941177,17,17
+Asia,Singapore,Friends,897,Waterfalls,5.0,1,1
+Asia,Singapore,Friends,920,Neighborhoods,4.5,2,2
+Asia,Singapore,Friends,928,Spas,5.0,3,3
+Asia,Singapore,Friends,947,Volcanos,5.0,6,6
+Asia,Singapore,Solo,1133,Caverns & Caves,4.0,1,1
+Asia,Singapore,Solo,1166,Flea & Street Markets,4.251515151515151,11,11
+Asia,Singapore,Solo,1171,Volcanos,4.484126984126984,14,14
+Asia,Singapore,Solo,1220,Ballets,5.0,1,1
+Asia,Singapore,Solo,1225,Ancient Ruins,5.0,1,1
+Asia,Singapore,Solo,1238,Ancient Ruins,4.75,4,4
+Asia,Singapore,Solo,1278,History Museums,3.2291666666666665,4,4
+Asia,Singapore,Solo,1280,Points of Interest & Landmarks,3.725,6,6
+Asia,Singapore,Solo,1297,Historic Sites,4.4375,8,8
+Asia,Singapore,Solo,369,Beaches,2.857142857142857,14,14
+Asia,Singapore,Solo,481,Beaches,5.0,2,2
+Asia,Singapore,Solo,640,Nature & Wildlife Areas,3.375,20,20
+Asia,Singapore,Solo,650,Beaches,4.0,3,3
+Asia,Singapore,Solo,673,Beaches,4.333333333333333,9,9
+Asia,Singapore,Solo,737,Religious Sites,4.2727272727272725,11,11
+Asia,Singapore,Solo,748,Points of Interest & Landmarks,4.013888888888888,24,24
+Asia,Singapore,Solo,749,Waterfalls,4.428571428571429,7,7
+Asia,Singapore,Solo,824,Religious Sites,4.6,5,5
+Asia,Singapore,Solo,841,Water Parks,5.0,2,2
+Asia,Singapore,Solo,888,National Parks,5.0,4,4
+Asia,Singapore,Solo,928,Spas,5.0,2,2
+Asia,South Korea,Couples,1166,Flea & Street Markets,3.6,1,1
+Asia,South Korea,Couples,481,Beaches,4.4,5,5
+Asia,South Korea,Couples,640,Nature & Wildlife Areas,4.392857142857143,14,14
+Asia,South Korea,Couples,650,Beaches,4.625,4,4
+Asia,South Korea,Couples,673,Beaches,4.4,5,5
+Asia,South Korea,Couples,737,Religious Sites,3.3333333333333335,3,3
+Asia,South Korea,Couples,748,Points of Interest & Landmarks,3.9,10,10
+Asia,South Korea,Couples,824,Religious Sites,4.0,1,1
+Asia,South Korea,Couples,841,Water Parks,4.5,2,2
+Asia,South Korea,Couples,947,Volcanos,5.0,1,1
+Asia,South Korea,Family,369,Beaches,3.5,2,2
+Asia,South Korea,Family,481,Beaches,4.0,3,3
+Asia,South Korea,Family,640,Nature & Wildlife Areas,4.444444444444445,9,9
+Asia,South Korea,Family,673,Beaches,4.0,1,1
+Asia,South Korea,Family,737,Religious Sites,4.0,4,4
+Asia,South Korea,Family,748,Points of Interest & Landmarks,3.25,4,4
+Asia,South Korea,Family,749,Waterfalls,5.0,1,1
+Asia,South Korea,Family,824,Religious Sites,3.0,1,1
+Asia,South Korea,Family,841,Water Parks,4.666666666666667,3,3
+Asia,South Korea,Friends,640,Nature & Wildlife Areas,4.25,4,4
+Asia,South Korea,Friends,650,Beaches,4.0,1,1
+Asia,South Korea,Friends,673,Beaches,4.0,1,1
+Asia,South Korea,Friends,737,Religious Sites,4.0,2,2
+Asia,South Korea,Friends,748,Points of Interest & Landmarks,4.0,1,1
+Asia,South Korea,Friends,824,Religious Sites,4.5,2,2
+Asia,South Korea,Friends,841,Water Parks,4.0,4,4
+Asia,South Korea,Solo,1171,Volcanos,5.0,1,1
+Asia,South Korea,Solo,481,Beaches,3.5,2,2
+Asia,South Korea,Solo,640,Nature & Wildlife Areas,3.6875,8,8
+Asia,South Korea,Solo,650,Beaches,5.0,1,1
+Asia,South Korea,Solo,673,Beaches,4.5,2,2
+Asia,South Korea,Solo,737,Religious Sites,4.666666666666667,3,3
+Asia,South Korea,Solo,748,Points of Interest & Landmarks,4.0,2,2
+Asia,South Korea,Solo,749,Waterfalls,3.0,1,1
+Asia,South Korea,Solo,824,Religious Sites,3.0,1,1
+Asia,South Korea,Solo,841,Water Parks,4.0,1,1
+Asia,Sri Lanka,Business,481,Beaches,4.666666666666667,3,3
+Asia,Sri Lanka,Business,650,Beaches,4.0,1,1
+Asia,Sri Lanka,Couples,369,Beaches,3.75,8,8
+Asia,Sri Lanka,Couples,481,Beaches,5.0,3,3
+Asia,Sri Lanka,Couples,640,Nature & Wildlife Areas,4.375,8,8
+Asia,Sri Lanka,Couples,650,Beaches,4.5,2,2
+Asia,Sri Lanka,Couples,673,Beaches,4.5,2,2
+Asia,Sri Lanka,Couples,737,Religious Sites,4.666666666666667,3,3
+Asia,Sri Lanka,Couples,748,Points of Interest & Landmarks,4.166666666666667,6,6
+Asia,Sri Lanka,Couples,749,Waterfalls,4.5,2,2
+Asia,Sri Lanka,Couples,824,Religious Sites,5.0,2,2
+Asia,Sri Lanka,Couples,841,Water Parks,5.0,9,9
+Asia,Sri Lanka,Couples,888,National Parks,5.0,1,1
+Asia,Sri Lanka,Family,369,Beaches,1.0,1,1
+Asia,Sri Lanka,Family,481,Beaches,4.0,1,1
+Asia,Sri Lanka,Family,640,Nature & Wildlife Areas,2.0,2,2
+Asia,Sri Lanka,Family,748,Points of Interest & Landmarks,3.8333333333333335,3,3
+Asia,Sri Lanka,Family,749,Waterfalls,4.0,1,1
+Asia,Sri Lanka,Family,824,Religious Sites,4.5,2,2
+Asia,Sri Lanka,Family,841,Water Parks,4.285714285714286,7,7
+Asia,Sri Lanka,Friends,369,Beaches,3.6,5,5
+Asia,Sri Lanka,Friends,481,Beaches,4.0,1,1
+Asia,Sri Lanka,Friends,640,Nature & Wildlife Areas,4.2,5,5
+Asia,Sri Lanka,Friends,673,Beaches,5.0,1,1
+Asia,Sri Lanka,Friends,737,Religious Sites,5.0,1,1
+Asia,Sri Lanka,Friends,748,Points of Interest & Landmarks,4.5,2,2
+Asia,Sri Lanka,Friends,749,Waterfalls,4.666666666666667,3,3
+Asia,Sri Lanka,Friends,824,Religious Sites,5.0,3,3
+Asia,Sri Lanka,Friends,841,Water Parks,4.8,5,5
+Asia,Sri Lanka,Solo,737,Religious Sites,4.5,2,2
+Asia,Sri Lanka,Solo,748,Points of Interest & Landmarks,5.0,1,1
+Asia,Sri Lanka,Solo,841,Water Parks,5.0,1,1
+Asia,Taiwan,Business,650,Beaches,3.0,1,1
+Asia,Taiwan,Couples,1220,Ballets,3.3333333333333335,1,1
+Asia,Taiwan,Couples,369,Beaches,2.0,1,1
+Asia,Taiwan,Couples,481,Beaches,4.75,4,4
+Asia,Taiwan,Couples,640,Nature & Wildlife Areas,4.111111111111111,9,9
+Asia,Taiwan,Couples,650,Beaches,5.0,1,1
+Asia,Taiwan,Couples,673,Beaches,4.666666666666667,3,3
+Asia,Taiwan,Couples,737,Religious Sites,4.5,2,2
+Asia,Taiwan,Couples,748,Points of Interest & Landmarks,4.2,5,5
+Asia,Taiwan,Couples,824,Religious Sites,4.0,3,3
+Asia,Taiwan,Couples,841,Water Parks,4.0,1,1
+Asia,Taiwan,Family,369,Beaches,2.5,2,2
+Asia,Taiwan,Family,481,Beaches,4.0,1,1
+Asia,Taiwan,Family,640,Nature & Wildlife Areas,5.0,1,1
+Asia,Taiwan,Family,650,Beaches,5.0,3,3
+Asia,Taiwan,Family,673,Beaches,5.0,1,1
+Asia,Taiwan,Family,737,Religious Sites,4.0,1,1
+Asia,Taiwan,Family,748,Points of Interest & Landmarks,3.3333333333333335,3,3
+Asia,Taiwan,Family,824,Religious Sites,1.0,1,1
+Asia,Taiwan,Family,841,Water Parks,4.5,2,2
+Asia,Taiwan,Friends,1297,Historic Sites,3.5,1,1
+Asia,Taiwan,Friends,369,Beaches,2.6666666666666665,3,3
+Asia,Taiwan,Friends,481,Beaches,5.0,2,2
+Asia,Taiwan,Friends,640,Nature & Wildlife Areas,4.5,4,4
+Asia,Taiwan,Friends,650,Beaches,5.0,1,1
+Asia,Taiwan,Friends,737,Religious Sites,4.0,2,2
+Asia,Taiwan,Friends,748,Points of Interest & Landmarks,3.0,1,1
+Asia,Taiwan,Friends,824,Religious Sites,3.5,2,2
+Asia,Taiwan,Friends,841,Water Parks,5.0,1,1
+Asia,Taiwan,Friends,888,National Parks,5.0,1,1
+Asia,Taiwan,Friends,937,Points of Interest & Landmarks,5.0,1,1
+Asia,Taiwan,Solo,1171,Volcanos,4.0,1,1
+Asia,Taiwan,Solo,369,Beaches,5.0,2,2
+Asia,Taiwan,Solo,640,Nature & Wildlife Areas,3.75,4,4
+Asia,Taiwan,Solo,737,Religious Sites,5.0,1,1
+Asia,Taiwan,Solo,748,Points of Interest & Landmarks,3.0,1,1
+Asia,Taiwan,Solo,749,Waterfalls,5.0,1,1
+Asia,Taiwan,Solo,824,Religious Sites,5.0,1,1
+Asia,Thailand,Business,369,Beaches,2.0,1,1
+Asia,Thailand,Business,481,Beaches,4.666666666666667,3,3
+Asia,Thailand,Business,650,Beaches,3.0,1,1
+Asia,Thailand,Business,888,National Parks,4.0,1,1
+Asia,Thailand,Couples,1166,Flea & Street Markets,3.388888888888889,3,3
+Asia,Thailand,Couples,1238,Ancient Ruins,4.5,1,1
+Asia,Thailand,Couples,369,Beaches,3.2857142857142856,7,7
+Asia,Thailand,Couples,481,Beaches,4.583333333333333,12,12
+Asia,Thailand,Couples,640,Nature & Wildlife Areas,4.15,50,50
+Asia,Thailand,Couples,650,Beaches,3.7,10,10
+Asia,Thailand,Couples,673,Beaches,3.375,12,12
+Asia,Thailand,Couples,737,Religious Sites,3.9285714285714284,14,14
+Asia,Thailand,Couples,748,Points of Interest & Landmarks,3.4411764705882355,34,34
+Asia,Thailand,Couples,749,Waterfalls,4.0,7,7
+Asia,Thailand,Couples,824,Religious Sites,4.0,11,11
+Asia,Thailand,Couples,841,Water Parks,4.142857142857143,7,7
+Asia,Thailand,Couples,888,National Parks,5.0,1,1
+Asia,Thailand,Couples,937,Points of Interest & Landmarks,4.0,1,1
+Asia,Thailand,Family,1166,Flea & Street Markets,3.0,1,1
+Asia,Thailand,Family,369,Beaches,4.0,5,5
+Asia,Thailand,Family,481,Beaches,4.4,5,5
+Asia,Thailand,Family,640,Nature & Wildlife Areas,4.181818181818182,11,11
+Asia,Thailand,Family,650,Beaches,4.0,4,4
+Asia,Thailand,Family,673,Beaches,3.5,2,2
+Asia,Thailand,Family,737,Religious Sites,4.2,5,5
+Asia,Thailand,Family,748,Points of Interest & Landmarks,3.7,10,10
+Asia,Thailand,Family,749,Waterfalls,4.0,1,1
+Asia,Thailand,Family,824,Religious Sites,4.0,13,13
+Asia,Thailand,Family,841,Water Parks,4.416666666666667,12,12
+Asia,Thailand,Family,888,National Parks,5.0,2,2
+Asia,Thailand,Friends,1297,Historic Sites,2.833333333333333,2,2
+Asia,Thailand,Friends,369,Beaches,2.5555555555555554,9,9
+Asia,Thailand,Friends,640,Nature & Wildlife Areas,4.266666666666667,15,15
+Asia,Thailand,Friends,650,Beaches,3.6666666666666665,3,3
+Asia,Thailand,Friends,673,Beaches,4.333333333333333,3,3
+Asia,Thailand,Friends,737,Religious Sites,4.428571428571429,7,7
+Asia,Thailand,Friends,748,Points of Interest & Landmarks,4.0,18,18
+Asia,Thailand,Friends,749,Waterfalls,4.375,8,8
+Asia,Thailand,Friends,824,Religious Sites,3.7142857142857144,14,14
+Asia,Thailand,Friends,841,Water Parks,4.2,5,5
+Asia,Thailand,Friends,888,National Parks,5.0,4,4
+Asia,Thailand,Friends,947,Volcanos,4.0,1,1
+Asia,Thailand,Solo,1171,Volcanos,4.0,1,1
+Asia,Thailand,Solo,1297,Historic Sites,3.166666666666667,2,2
+Asia,Thailand,Solo,369,Beaches,2.6666666666666665,6,6
+Asia,Thailand,Solo,481,Beaches,5.0,1,1
+Asia,Thailand,Solo,640,Nature & Wildlife Areas,4.333333333333333,18,18
+Asia,Thailand,Solo,650,Beaches,3.5,4,4
+Asia,Thailand,Solo,673,Beaches,3.625,4,4
+Asia,Thailand,Solo,737,Religious Sites,4.333333333333333,9,9
+Asia,Thailand,Solo,748,Points of Interest & Landmarks,4.222222222222222,9,9
+Asia,Thailand,Solo,749,Waterfalls,5.0,1,1
+Asia,Thailand,Solo,824,Religious Sites,4.333333333333333,6,6
+Asia,Turkey,Business,888,National Parks,4.0,1,1
+Asia,Turkey,Couples,369,Beaches,3.0,2,2
+Asia,Turkey,Couples,481,Beaches,3.5555555555555554,9,9
+Asia,Turkey,Couples,640,Nature & Wildlife Areas,4.666666666666667,24,24
+Asia,Turkey,Couples,650,Beaches,3.0,2,2
+Asia,Turkey,Couples,673,Beaches,4.0,5,5
+Asia,Turkey,Couples,737,Religious Sites,4.166666666666667,6,6
+Asia,Turkey,Couples,748,Points of Interest & Landmarks,4.2631578947368425,19,19
+Asia,Turkey,Couples,749,Waterfalls,4.5,6,6
+Asia,Turkey,Couples,824,Religious Sites,4.75,4,4
+Asia,Turkey,Couples,841,Water Parks,4.75,4,4
+Asia,Turkey,Family,481,Beaches,4.0,1,1
+Asia,Turkey,Family,640,Nature & Wildlife Areas,4.666666666666667,6,6
+Asia,Turkey,Family,650,Beaches,4.0,1,1
+Asia,Turkey,Family,737,Religious Sites,4.666666666666667,3,3
+Asia,Turkey,Family,748,Points of Interest & Landmarks,4.5,4,4
+Asia,Turkey,Family,824,Religious Sites,4.0,1,1
+Asia,Turkey,Family,841,Water Parks,5.0,2,2
+Asia,Turkey,Friends,369,Beaches,4.0,3,3
+Asia,Turkey,Friends,640,Nature & Wildlife Areas,4.5,4,4
+Asia,Turkey,Friends,650,Beaches,4.0,1,1
+Asia,Turkey,Friends,737,Religious Sites,5.0,3,3
+Asia,Turkey,Friends,748,Points of Interest & Landmarks,4.0,4,4
+Asia,Turkey,Friends,749,Waterfalls,4.5,2,2
+Asia,Turkey,Friends,824,Religious Sites,4.333333333333333,3,3
+Asia,Turkey,Solo,640,Nature & Wildlife Areas,4.666666666666667,3,3
+Asia,Turkey,Solo,650,Beaches,2.0,1,1
+Asia,Turkey,Solo,673,Beaches,4.0,2,2
+Asia,Turkey,Solo,928,Spas,5.0,1,1
+Asia,United Arab Emirates,Business,481,Beaches,5.0,1,1
+Asia,United Arab Emirates,Business,737,Religious Sites,3.0,1,1
+Asia,United Arab Emirates,Business,824,Religious Sites,5.0,1,1
+Asia,United Arab Emirates,Business,937,Points of Interest & Landmarks,3.0,1,1
+Asia,United Arab Emirates,Couples,1171,Volcanos,5.0,1,1
+Asia,United Arab Emirates,Couples,1220,Ballets,4.0,1,1
+Asia,United Arab Emirates,Couples,1297,Historic Sites,4.0,1,1
+Asia,United Arab Emirates,Couples,369,Beaches,3.8461538461538463,13,13
+Asia,United Arab Emirates,Couples,481,Beaches,3.7777777777777777,9,9
+Asia,United Arab Emirates,Couples,640,Nature & Wildlife Areas,4.231884057971015,69,69
+Asia,United Arab Emirates,Couples,650,Beaches,3.6,5,5
+Asia,United Arab Emirates,Couples,673,Beaches,4.0,9,9
+Asia,United Arab Emirates,Couples,737,Religious Sites,4.25,20,20
+Asia,United Arab Emirates,Couples,748,Points of Interest & Landmarks,4.393939393939394,33,33
+Asia,United Arab Emirates,Couples,749,Waterfalls,4.0,12,12
+Asia,United Arab Emirates,Couples,824,Religious Sites,4.333333333333333,15,15
+Asia,United Arab Emirates,Couples,841,Water Parks,4.428571428571429,7,7
+Asia,United Arab Emirates,Family,369,Beaches,3.8333333333333335,6,6
+Asia,United Arab Emirates,Family,481,Beaches,3.8181818181818183,11,11
+Asia,United Arab Emirates,Family,640,Nature & Wildlife Areas,4.390243902439025,41,41
+Asia,United Arab Emirates,Family,650,Beaches,3.4,5,5
+Asia,United Arab Emirates,Family,673,Beaches,4.0,11,11
+Asia,United Arab Emirates,Family,737,Religious Sites,4.6,10,10
+Asia,United Arab Emirates,Family,748,Points of Interest & Landmarks,4.1875,16,16
+Asia,United Arab Emirates,Family,749,Waterfalls,3.909090909090909,11,11
+Asia,United Arab Emirates,Family,824,Religious Sites,3.857142857142857,14,14
+Asia,United Arab Emirates,Family,841,Water Parks,4.571428571428571,14,14
+Asia,United Arab Emirates,Friends,369,Beaches,3.4,10,10
+Asia,United Arab Emirates,Friends,481,Beaches,4.166666666666667,6,6
+Asia,United Arab Emirates,Friends,640,Nature & Wildlife Areas,4.363636363636363,33,33
+Asia,United Arab Emirates,Friends,650,Beaches,3.0,1,1
+Asia,United Arab Emirates,Friends,673,Beaches,3.5714285714285716,7,7
+Asia,United Arab Emirates,Friends,737,Religious Sites,3.75,4,4
+Asia,United Arab Emirates,Friends,748,Points of Interest & Landmarks,4.294117647058823,17,17
+Asia,United Arab Emirates,Friends,749,Waterfalls,3.8,10,10
+Asia,United Arab Emirates,Friends,824,Religious Sites,4.8,5,5
+Asia,United Arab Emirates,Friends,841,Water Parks,4.5,2,2
+Asia,United Arab Emirates,Solo,1171,Volcanos,3.0,1,1
+Asia,United Arab Emirates,Solo,369,Beaches,4.0,6,6
+Asia,United Arab Emirates,Solo,481,Beaches,4.0,1,1
+Asia,United Arab Emirates,Solo,640,Nature & Wildlife Areas,4.153846153846154,13,13
+Asia,United Arab Emirates,Solo,650,Beaches,4.0,1,1
+Asia,United Arab Emirates,Solo,673,Beaches,3.4,5,5
+Asia,United Arab Emirates,Solo,737,Religious Sites,4.25,8,8
+Asia,United Arab Emirates,Solo,748,Points of Interest & Landmarks,4.875,8,8
+Asia,United Arab Emirates,Solo,749,Waterfalls,3.6,5,5
+Asia,United Arab Emirates,Solo,824,Religious Sites,4.142857142857143,7,7
+Asia,United Arab Emirates,Solo,841,Water Parks,4.0,2,2
+Asia,United Arab Emirates,Solo,888,National Parks,4.0,1,1
+Asia,United Arab Emirates,Solo,928,Spas,5.0,1,1
+Asia,Uzbekistan,Family,481,Beaches,5.0,1,1
+Asia,Vietnam,Business,640,Nature & Wildlife Areas,5.0,1,1
+Asia,Vietnam,Couples,1166,Flea & Street Markets,3.0,1,1
+Asia,Vietnam,Couples,1238,Ancient Ruins,4.333333333333333,1,1
+Asia,Vietnam,Couples,1278,History Museums,4.0,1,1
+Asia,Vietnam,Couples,369,Beaches,3.75,4,4
+Asia,Vietnam,Couples,481,Beaches,5.0,1,1
+Asia,Vietnam,Couples,640,Nature & Wildlife Areas,4.7,5,5
+Asia,Vietnam,Couples,650,Beaches,4.0,6,6
+Asia,Vietnam,Couples,673,Beaches,3.6,5,5
+Asia,Vietnam,Couples,737,Religious Sites,4.2,5,5
+Asia,Vietnam,Couples,748,Points of Interest & Landmarks,3.5,4,4
+Asia,Vietnam,Couples,749,Waterfalls,3.5,2,2
+Asia,Vietnam,Couples,824,Religious Sites,5.0,3,3
+Asia,Vietnam,Couples,841,Water Parks,4.875,4,4
+Asia,Vietnam,Family,369,Beaches,3.5,2,2
+Asia,Vietnam,Family,640,Nature & Wildlife Areas,4.4375,8,8
+Asia,Vietnam,Family,650,Beaches,4.0,2,2
+Asia,Vietnam,Family,673,Beaches,4.0,4,4
+Asia,Vietnam,Family,737,Religious Sites,5.0,1,1
+Asia,Vietnam,Family,748,Points of Interest & Landmarks,3.5,2,2
+Asia,Vietnam,Family,824,Religious Sites,5.0,2,2
+Asia,Vietnam,Family,841,Water Parks,3.8333333333333335,6,6
+Asia,Vietnam,Friends,1166,Flea & Street Markets,4.5,2,2
+Asia,Vietnam,Friends,369,Beaches,3.6666666666666665,3,3
+Asia,Vietnam,Friends,481,Beaches,5.0,1,1
+Asia,Vietnam,Friends,640,Nature & Wildlife Areas,4.384615384615385,13,13
+Asia,Vietnam,Friends,650,Beaches,3.0,1,1
+Asia,Vietnam,Friends,673,Beaches,4.0,2,2
+Asia,Vietnam,Friends,737,Religious Sites,3.5714285714285716,7,7
+Asia,Vietnam,Friends,748,Points of Interest & Landmarks,4.277777777777778,6,6
+Asia,Vietnam,Friends,749,Waterfalls,4.0,1,1
+Asia,Vietnam,Friends,824,Religious Sites,4.25,4,4
+Asia,Vietnam,Friends,841,Water Parks,4.571428571428571,7,7
+Asia,Vietnam,Friends,888,National Parks,5.0,2,2
+Asia,Vietnam,Friends,975,Nature & Wildlife Areas,5.0,1,1
+Asia,Vietnam,Solo,1166,Flea & Street Markets,3.0,1,1
+Asia,Vietnam,Solo,369,Beaches,4.0,1,1
+Asia,Vietnam,Solo,640,Nature & Wildlife Areas,4.5,6,6
+Asia,Vietnam,Solo,650,Beaches,4.0,1,1
+Asia,Vietnam,Solo,737,Religious Sites,5.0,1,1
+Asia,Vietnam,Solo,748,Points of Interest & Landmarks,5.0,1,1
+Asia,Vietnam,Solo,749,Waterfalls,2.0,1,1
+Asia,Vietnam,Solo,824,Religious Sites,4.0,2,2
+Asia,Yemen,Couples,640,Nature & Wildlife Areas,4.0,1,1
+Asia,Yemen,Couples,749,Waterfalls,4.0,1,1
+Asia,Yemen,Family,841,Water Parks,4.5,2,2
+Asia,Yemen,Solo,640,Nature & Wildlife Areas,5.0,1,1
+Australia & Oceania,Australia,Business,1171,Volcanos,5.0,1,1
+Australia & Oceania,Australia,Business,1238,Ancient Ruins,3.75,1,1
+Australia & Oceania,Australia,Business,1278,History Museums,5.0,1,1
+Australia & Oceania,Australia,Business,369,Beaches,3.0,2,2
+Australia & Oceania,Australia,Business,481,Beaches,4.571428571428571,7,7
+Australia & Oceania,Australia,Business,640,Nature & Wildlife Areas,4.333333333333333,3,3
+Australia & Oceania,Australia,Business,650,Beaches,4.6,5,5
+Australia & Oceania,Australia,Business,673,Beaches,3.75,4,4
+Australia & Oceania,Australia,Business,737,Religious Sites,4.0,1,1
+Australia & Oceania,Australia,Business,748,Points of Interest & Landmarks,4.166666666666667,3,3
+Australia & Oceania,Australia,Business,824,Religious Sites,4.6,5,5
+Australia & Oceania,Australia,Business,841,Water Parks,4.75,4,4
+Australia & Oceania,Australia,Couples,1166,Flea & Street Markets,4.12,5,5
+Australia & Oceania,Australia,Couples,1171,Volcanos,4.352380952380952,7,7
+Australia & Oceania,Australia,Couples,1238,Ancient Ruins,4.833333333333334,2,2
+Australia & Oceania,Australia,Couples,1278,History Museums,4.055555555555555,3,3
+Australia & Oceania,Australia,Couples,1280,Points of Interest & Landmarks,4.25,2,2
+Australia & Oceania,Australia,Couples,1297,Historic Sites,3.1904761904761907,7,7
+Australia & Oceania,Australia,Couples,369,Beaches,3.3164160401002505,266,266
+Australia & Oceania,Australia,Couples,481,Beaches,4.296153846153846,260,260
+Australia & Oceania,Australia,Couples,640,Nature & Wildlife Areas,4.2095002992220225,1114,1114
+Australia & Oceania,Australia,Couples,650,Beaches,4.045888399412628,454,454
+Australia & Oceania,Australia,Couples,673,Beaches,3.6733038348082596,452,452
+Australia & Oceania,Australia,Couples,737,Religious Sites,4.191145833333334,320,320
+Australia & Oceania,Australia,Couples,748,Points of Interest & Landmarks,4.208080808080808,495,495
+Australia & Oceania,Australia,Couples,749,Waterfalls,3.860189573459716,211,211
+Australia & Oceania,Australia,Couples,824,Religious Sites,4.114864864864865,296,296
+Australia & Oceania,Australia,Couples,841,Water Parks,4.671737660581473,493,493
+Australia & Oceania,Australia,Couples,888,National Parks,5.0,4,4
+Australia & Oceania,Australia,Couples,897,Waterfalls,3.0,1,1
+Australia & Oceania,Australia,Couples,913,Beaches,5.0,1,1
+Australia & Oceania,Australia,Couples,920,Neighborhoods,4.5,4,4
+Australia & Oceania,Australia,Couples,928,Spas,5.0,1,1
+Australia & Oceania,Australia,Couples,937,Points of Interest & Landmarks,4.0,1,1
+Australia & Oceania,Australia,Couples,949,Speciality Museums,5.0,1,1
+Australia & Oceania,Australia,Family,1133,Caverns & Caves,4.0,2,2
+Australia & Oceania,Australia,Family,1166,Flea & Street Markets,4.5,2,2
+Australia & Oceania,Australia,Family,1171,Volcanos,4.32,5,5
+Australia & Oceania,Australia,Family,1220,Ballets,4.5,1,1
+Australia & Oceania,Australia,Family,1238,Ancient Ruins,4.666666666666667,1,1
+Australia & Oceania,Australia,Family,1278,History Museums,4.666666666666667,1,1
+Australia & Oceania,Australia,Family,1280,Points of Interest & Landmarks,4.0,1,1
+Australia & Oceania,Australia,Family,1297,Historic Sites,3.3333333333333335,1,1
+Australia & Oceania,Australia,Family,369,Beaches,3.404639175257732,194,194
+Australia & Oceania,Australia,Family,481,Beaches,4.1401098901098905,182,182
+Australia & Oceania,Australia,Family,640,Nature & Wildlife Areas,4.1725717439293595,906,906
+Australia & Oceania,Australia,Family,650,Beaches,4.091228070175439,285,285
+Australia & Oceania,Australia,Family,673,Beaches,3.5677083333333335,192,192
+Australia & Oceania,Australia,Family,737,Religious Sites,4.0,195,195
+Australia & Oceania,Australia,Family,748,Points of Interest & Landmarks,4.173733804475854,283,283
+Australia & Oceania,Australia,Family,749,Waterfalls,3.881294964028777,139,139
+Australia & Oceania,Australia,Family,824,Religious Sites,4.117753623188405,184,184
+Australia & Oceania,Australia,Family,841,Water Parks,4.658456221198157,2170,2170
+Australia & Oceania,Australia,Family,888,National Parks,5.0,4,4
+Australia & Oceania,Australia,Family,897,Waterfalls,3.0,1,1
+Australia & Oceania,Australia,Family,937,Points of Interest & Landmarks,4.0,2,2
+Australia & Oceania,Australia,Family,975,Nature & Wildlife Areas,4.0,1,1
+Australia & Oceania,Australia,Friends,1166,Flea & Street Markets,3.94,5,5
+Australia & Oceania,Australia,Friends,1171,Volcanos,3.55,4,4
+Australia & Oceania,Australia,Friends,1220,Ballets,4.5,1,1
+Australia & Oceania,Australia,Friends,1278,History Museums,4.666666666666667,1,1
+Australia & Oceania,Australia,Friends,1280,Points of Interest & Landmarks,5.0,1,1
+Australia & Oceania,Australia,Friends,1297,Historic Sites,3.5625,4,4
+Australia & Oceania,Australia,Friends,369,Beaches,3.639303482587065,134,134
+Australia & Oceania,Australia,Friends,481,Beaches,4.234848484848484,66,66
+Australia & Oceania,Australia,Friends,640,Nature & Wildlife Areas,4.163758865248227,470,470
+Australia & Oceania,Australia,Friends,650,Beaches,4.178217821782178,202,202
+Australia & Oceania,Australia,Friends,673,Beaches,3.948717948717949,195,195
+Australia & Oceania,Australia,Friends,737,Religious Sites,4.362804878048781,164,164
+Australia & Oceania,Australia,Friends,748,Points of Interest & Landmarks,4.202211690363349,211,211
+Australia & Oceania,Australia,Friends,749,Waterfalls,4.018518518518518,108,108
+Australia & Oceania,Australia,Friends,824,Religious Sites,4.310077519379845,129,129
+Australia & Oceania,Australia,Friends,841,Water Parks,4.5890350877192985,380,380
+Australia & Oceania,Australia,Friends,877,Beaches,5.0,1,1
+Australia & Oceania,Australia,Friends,888,National Parks,4.5,4,4
+Australia & Oceania,Australia,Friends,937,Points of Interest & Landmarks,4.0,1,1
+Australia & Oceania,Australia,Solo,1166,Flea & Street Markets,3.4375,4,4
+Australia & Oceania,Australia,Solo,1171,Volcanos,3.9066666666666663,5,5
+Australia & Oceania,Australia,Solo,1220,Ballets,4.75,2,2
+Australia & Oceania,Australia,Solo,1238,Ancient Ruins,5.0,1,1
+Australia & Oceania,Australia,Solo,1280,Points of Interest & Landmarks,5.0,1,1
+Australia & Oceania,Australia,Solo,1297,Historic Sites,3.3333333333333335,1,1
+Australia & Oceania,Australia,Solo,369,Beaches,3.3104575163398695,51,51
+Australia & Oceania,Australia,Solo,481,Beaches,4.15,20,20
+Australia & Oceania,Australia,Solo,640,Nature & Wildlife Areas,4.236111111111112,192,192
+Australia & Oceania,Australia,Solo,650,Beaches,3.945175438596491,76,76
+Australia & Oceania,Australia,Solo,673,Beaches,3.5454545454545454,55,55
+Australia & Oceania,Australia,Solo,737,Religious Sites,4.153153153153153,37,37
+Australia & Oceania,Australia,Solo,748,Points of Interest & Landmarks,4.358695652173913,92,92
+Australia & Oceania,Australia,Solo,749,Waterfalls,4.125,24,24
+Australia & Oceania,Australia,Solo,824,Religious Sites,4.032258064516129,31,31
+Australia & Oceania,Australia,Solo,841,Water Parks,4.678571428571429,35,35
+Australia & Oceania,Australia,Solo,888,National Parks,4.666666666666667,3,3
+Australia & Oceania,Australia,Solo,897,Waterfalls,4.0,1,1
+Australia & Oceania,Australia,Solo,920,Neighborhoods,4.0,3,3
+Australia & Oceania,Australia,Solo,937,Points of Interest & Landmarks,2.75,4,4
+Australia & Oceania,Australia,Solo,947,Volcanos,5.0,1,1
+Australia & Oceania,Australia,Solo,949,Speciality Museums,4.0,1,1
+Australia & Oceania,Fiji,Couples,369,Beaches,3.0,1,1
+Australia & Oceania,Fiji,Couples,640,Nature & Wildlife Areas,5.0,1,1
+Australia & Oceania,Fiji,Couples,650,Beaches,5.0,1,1
+Australia & Oceania,Fiji,Couples,673,Beaches,4.0,1,1
+Australia & Oceania,Fiji,Couples,748,Points of Interest & Landmarks,4.0,1,1
+Australia & Oceania,Fiji,Couples,749,Waterfalls,4.0,1,1
+Australia & Oceania,Fiji,Family,673,Beaches,2.0,1,1
+Australia & Oceania,Fiji,Friends,481,Beaches,4.0,1,1
+Australia & Oceania,Fiji,Friends,748,Points of Interest & Landmarks,2.0,1,1
+Australia & Oceania,Fiji,Friends,824,Religious Sites,4.0,1,1
+Australia & Oceania,Fiji,Solo,748,Points of Interest & Landmarks,3.0,1,1
+Australia & Oceania,French Polynesia,Couples,673,Beaches,4.0,1,1
+Australia & Oceania,French Polynesia,Couples,824,Religious Sites,1.0,1,1
+Australia & Oceania,French Polynesia,Friends,748,Points of Interest & Landmarks,5.0,1,1
+Australia & Oceania,French Polynesia,Solo,369,Beaches,1.0,1,1
+Australia & Oceania,French Polynesia,Solo,640,Nature & Wildlife Areas,5.0,1,1
+Australia & Oceania,Mariana Islands,Couples,369,Beaches,4.0,1,1
+Australia & Oceania,Mariana Islands,Couples,640,Nature & Wildlife Areas,4.333333333333333,3,3
+Australia & Oceania,Mariana Islands,Couples,650,Beaches,3.0,1,1
+Australia & Oceania,Mariana Islands,Couples,673,Beaches,5.0,1,1
+Australia & Oceania,Mariana Islands,Couples,737,Religious Sites,5.0,2,2
+Australia & Oceania,Mariana Islands,Family,640,Nature & Wildlife Areas,4.5,2,2
+Australia & Oceania,Mariana Islands,Family,737,Religious Sites,4.0,1,1
+Australia & Oceania,Mariana Islands,Family,841,Water Parks,5.0,1,1
+Australia & Oceania,Mariana Islands,Friends,640,Nature & Wildlife Areas,4.75,2,2
+Australia & Oceania,Mariana Islands,Friends,650,Beaches,4.0,1,1
+Australia & Oceania,Mariana Islands,Friends,748,Points of Interest & Landmarks,4.5,2,2
+Australia & Oceania,Marshall Islands,Couples,640,Nature & Wildlife Areas,5.0,1,1
+Australia & Oceania,Marshall Islands,Family,640,Nature & Wildlife Areas,5.0,1,1
+Australia & Oceania,New Caledonia,Couples,748,Points of Interest & Landmarks,1.0,1,1
+Australia & Oceania,New Caledonia,Family,841,Water Parks,5.0,1,1
+Australia & Oceania,New Zealand,Business,369,Beaches,3.0,2,2
+Australia & Oceania,New Zealand,Business,481,Beaches,4.5,2,2
+Australia & Oceania,New Zealand,Business,640,Nature & Wildlife Areas,3.0,1,1
+Australia & Oceania,New Zealand,Business,673,Beaches,5.0,1,1
+Australia & Oceania,New Zealand,Business,824,Religious Sites,5.0,1,1
+Australia & Oceania,New Zealand,Business,841,Water Parks,4.0,1,1
+Australia & Oceania,New Zealand,Couples,1166,Flea & Street Markets,3.0,1,1
+Australia & Oceania,New Zealand,Couples,1297,Historic Sites,2.7142857142857144,2,2
+Australia & Oceania,New Zealand,Couples,369,Beaches,2.966666666666667,30,30
+Australia & Oceania,New Zealand,Couples,481,Beaches,4.3,15,15
+Australia & Oceania,New Zealand,Couples,640,Nature & Wildlife Areas,4.211557788944724,199,199
+Australia & Oceania,New Zealand,Couples,650,Beaches,4.177777777777778,45,45
+Australia & Oceania,New Zealand,Couples,673,Beaches,3.740740740740741,54,54
+Australia & Oceania,New Zealand,Couples,737,Religious Sites,3.871794871794872,39,39
+Australia & Oceania,New Zealand,Couples,748,Points of Interest & Landmarks,3.8666666666666667,60,60
+Australia & Oceania,New Zealand,Couples,749,Waterfalls,3.693548387096774,31,31
+Australia & Oceania,New Zealand,Couples,824,Religious Sites,3.966666666666667,30,30
+Australia & Oceania,New Zealand,Couples,841,Water Parks,4.730555555555555,60,60
+Australia & Oceania,New Zealand,Family,369,Beaches,3.1944444444444446,18,18
+Australia & Oceania,New Zealand,Family,481,Beaches,3.9545454545454546,11,11
+Australia & Oceania,New Zealand,Family,640,Nature & Wildlife Areas,4.322314049586777,121,121
+Australia & Oceania,New Zealand,Family,650,Beaches,3.857142857142857,28,28
+Australia & Oceania,New Zealand,Family,673,Beaches,3.896551724137931,29,29
+Australia & Oceania,New Zealand,Family,737,Religious Sites,4.035714285714286,28,28
+Australia & Oceania,New Zealand,Family,748,Points of Interest & Landmarks,3.9285714285714284,28,28
+Australia & Oceania,New Zealand,Family,749,Waterfalls,3.3333333333333335,6,6
+Australia & Oceania,New Zealand,Family,824,Religious Sites,3.642857142857143,14,14
+Australia & Oceania,New Zealand,Family,841,Water Parks,4.722565543071161,178,178
+Australia & Oceania,New Zealand,Family,877,Beaches,4.0,1,1
+Australia & Oceania,New Zealand,Family,920,Neighborhoods,4.0,1,1
+Australia & Oceania,New Zealand,Friends,369,Beaches,3.230769230769231,13,13
+Australia & Oceania,New Zealand,Friends,481,Beaches,4.166666666666667,6,6
+Australia & Oceania,New Zealand,Friends,640,Nature & Wildlife Areas,4.378571428571429,70,70
+Australia & Oceania,New Zealand,Friends,650,Beaches,4.0,8,8
+Australia & Oceania,New Zealand,Friends,673,Beaches,3.7,20,20
+Australia & Oceania,New Zealand,Friends,737,Religious Sites,4.388888888888889,18,18
+Australia & Oceania,New Zealand,Friends,748,Points of Interest & Landmarks,4.171875,32,32
+Australia & Oceania,New Zealand,Friends,749,Waterfalls,3.4545454545454546,11,11
+Australia & Oceania,New Zealand,Friends,824,Religious Sites,4.315789473684211,19,19
+Australia & Oceania,New Zealand,Friends,841,Water Parks,4.571428571428571,35,35
+Australia & Oceania,New Zealand,Solo,369,Beaches,3.5,8,8
+Australia & Oceania,New Zealand,Solo,481,Beaches,4.4,5,5
+Australia & Oceania,New Zealand,Solo,640,Nature & Wildlife Areas,3.6875,16,16
+Australia & Oceania,New Zealand,Solo,650,Beaches,3.5,5,5
+Australia & Oceania,New Zealand,Solo,673,Beaches,3.5,2,2
+Australia & Oceania,New Zealand,Solo,737,Religious Sites,3.0,1,1
+Australia & Oceania,New Zealand,Solo,748,Points of Interest & Landmarks,4.076923076923077,13,13
+Australia & Oceania,New Zealand,Solo,749,Waterfalls,4.5,2,2
+Australia & Oceania,New Zealand,Solo,824,Religious Sites,4.2,5,5
+Australia & Oceania,New Zealand,Solo,841,Water Parks,4.75,4,4
+Australia & Oceania,New Zealand,Solo,888,National Parks,1.0,1,1
+Australia & Oceania,Papua New Guinea,Couples,640,Nature & Wildlife Areas,5.0,2,2
+Australia & Oceania,Papua New Guinea,Family,841,Water Parks,5.0,2,2
+Australia & Oceania,Papua New Guinea,Friends,640,Nature & Wildlife Areas,4.0,1,1
+Australia & Oceania,Tonga,Solo,640,Nature & Wildlife Areas,5.0,1,1
+Australia & Oceania,Vanuatu,Family,640,Nature & Wildlife Areas,5.0,1,1
+Australia & Oceania,Vanuatu,Friends,640,Nature & Wildlife Areas,2.0,1,1
+Australia & Oceania,Vanuatu,Solo,481,Beaches,5.0,1,1
+Europe,Albania,Couples,640,Nature & Wildlife Areas,5.0,1,1
+Europe,Albania,Couples,749,Waterfalls,3.0,1,1
+Europe,Albania,Family,640,Nature & Wildlife Areas,4.0,1,1
+Europe,Albania,Family,841,Water Parks,5.0,1,1
+Europe,Albania,Solo,748,Points of Interest & Landmarks,5.0,1,1
+Europe,Austria,Couples,1166,Flea & Street Markets,5.0,1,1
+Europe,Austria,Couples,1297,Historic Sites,4.0,2,2
+Europe,Austria,Couples,369,Beaches,5.0,1,1
+Europe,Austria,Couples,481,Beaches,4.666666666666667,3,3
+Europe,Austria,Couples,640,Nature & Wildlife Areas,4.53125,16,16
+Europe,Austria,Couples,650,Beaches,4.0,2,2
+Europe,Austria,Couples,673,Beaches,3.25,4,4
+Europe,Austria,Couples,737,Religious Sites,3.0,1,1
+Europe,Austria,Couples,748,Points of Interest & Landmarks,4.0,7,7
+Europe,Austria,Couples,749,Waterfalls,5.0,1,1
+Europe,Austria,Couples,824,Religious Sites,4.0,3,3
+Europe,Austria,Couples,841,Water Parks,5.0,3,3
+Europe,Austria,Family,640,Nature & Wildlife Areas,4.75,4,4
+Europe,Austria,Family,650,Beaches,2.0,1,1
+Europe,Austria,Family,673,Beaches,4.0,1,1
+Europe,Austria,Family,748,Points of Interest & Landmarks,4.0,1,1
+Europe,Austria,Family,749,Waterfalls,5.0,1,1
+Europe,Austria,Family,824,Religious Sites,5.0,1,1
+Europe,Austria,Family,841,Water Parks,4.25,4,4
+Europe,Austria,Friends,1166,Flea & Street Markets,3.3333333333333335,1,1
+Europe,Austria,Friends,640,Nature & Wildlife Areas,4.0,3,3
+Europe,Austria,Friends,673,Beaches,4.0,1,1
+Europe,Austria,Friends,737,Religious Sites,4.0,1,1
+Europe,Austria,Friends,748,Points of Interest & Landmarks,4.0,2,2
+Europe,Austria,Solo,481,Beaches,5.0,1,1
+Europe,Austria,Solo,640,Nature & Wildlife Areas,5.0,4,4
+Europe,Austria,Solo,650,Beaches,4.0,2,2
+Europe,Austria,Solo,737,Religious Sites,3.0,2,2
+Europe,Austria,Solo,748,Points of Interest & Landmarks,5.0,1,1
+Europe,Austria,Solo,824,Religious Sites,2.0,1,1
+Europe,Azerbaijan,Couples,673,Beaches,5.0,1,1
+Europe,Azerbaijan,Family,640,Nature & Wildlife Areas,4.0,1,1
+Europe,Azerbaijan,Solo,640,Nature & Wildlife Areas,5.0,1,1
+Europe,Belarus,Couples,369,Beaches,5.0,1,1
+Europe,Belarus,Friends,640,Nature & Wildlife Areas,5.0,1,1
+Europe,Belarus,Friends,650,Beaches,5.0,1,1
+Europe,Belarus,Friends,841,Water Parks,5.0,1,1
+Europe,Belgium,Business,749,Waterfalls,4.0,1,1
+Europe,Belgium,Couples,1166,Flea & Street Markets,4.5,1,1
+Europe,Belgium,Couples,1171,Volcanos,2.8,1,1
+Europe,Belgium,Couples,1225,Ancient Ruins,3.0,1,1
+Europe,Belgium,Couples,1238,Ancient Ruins,4.055555555555555,2,2
+Europe,Belgium,Couples,1297,Historic Sites,3.4,5,5
+Europe,Belgium,Couples,369,Beaches,3.25,4,4
+Europe,Belgium,Couples,481,Beaches,4.0,1,1
+Europe,Belgium,Couples,640,Nature & Wildlife Areas,3.951219512195122,41,41
+Europe,Belgium,Couples,650,Beaches,4.6,5,5
+Europe,Belgium,Couples,673,Beaches,4.166666666666667,6,6
+Europe,Belgium,Couples,737,Religious Sites,4.153846153846154,13,13
+Europe,Belgium,Couples,748,Points of Interest & Landmarks,3.888888888888889,27,27
+Europe,Belgium,Couples,749,Waterfalls,3.3333333333333335,9,9
+Europe,Belgium,Couples,824,Religious Sites,4.0,11,11
+Europe,Belgium,Couples,841,Water Parks,4.25,4,4
+Europe,Belgium,Couples,877,Beaches,4.0,1,1
+Europe,Belgium,Couples,888,National Parks,5.0,2,2
+Europe,Belgium,Couples,913,Beaches,4.0,1,1
+Europe,Belgium,Couples,920,Neighborhoods,5.0,1,1
+Europe,Belgium,Couples,937,Points of Interest & Landmarks,4.0,1,1
+Europe,Belgium,Couples,947,Volcanos,5.0,1,1
+Europe,Belgium,Family,1238,Ancient Ruins,3.6666666666666665,1,1
+Europe,Belgium,Family,1280,Points of Interest & Landmarks,4.0,1,1
+Europe,Belgium,Family,369,Beaches,2.5,2,2
+Europe,Belgium,Family,481,Beaches,4.0,4,4
+Europe,Belgium,Family,640,Nature & Wildlife Areas,4.136363636363637,22,22
+Europe,Belgium,Family,650,Beaches,4.0,1,1
+Europe,Belgium,Family,737,Religious Sites,3.6666666666666665,3,3
+Europe,Belgium,Family,748,Points of Interest & Landmarks,4.428571428571429,7,7
+Europe,Belgium,Family,749,Waterfalls,4.0,1,1
+Europe,Belgium,Family,824,Religious Sites,4.0,3,3
+Europe,Belgium,Family,841,Water Parks,4.666666666666667,3,3
+Europe,Belgium,Friends,1166,Flea & Street Markets,1.0,1,1
+Europe,Belgium,Friends,1238,Ancient Ruins,3.6666666666666665,1,1
+Europe,Belgium,Friends,369,Beaches,4.75,2,2
+Europe,Belgium,Friends,481,Beaches,3.3333333333333335,3,3
+Europe,Belgium,Friends,640,Nature & Wildlife Areas,4.0,16,16
+Europe,Belgium,Friends,650,Beaches,3.5714285714285716,7,7
+Europe,Belgium,Friends,673,Beaches,4.333333333333333,3,3
+Europe,Belgium,Friends,737,Religious Sites,3.5,5,5
+Europe,Belgium,Friends,748,Points of Interest & Landmarks,3.6666666666666665,6,6
+Europe,Belgium,Friends,749,Waterfalls,4.0,1,1
+Europe,Belgium,Friends,824,Religious Sites,3.5,2,2
+Europe,Belgium,Friends,841,Water Parks,5.0,1,1
+Europe,Belgium,Friends,888,National Parks,4.5,2,2
+Europe,Belgium,Friends,897,Waterfalls,4.0,1,1
+Europe,Belgium,Friends,928,Spas,5.0,1,1
+Europe,Belgium,Solo,1297,Historic Sites,2.0,1,1
+Europe,Belgium,Solo,369,Beaches,1.5,2,2
+Europe,Belgium,Solo,640,Nature & Wildlife Areas,4.090909090909091,11,11
+Europe,Belgium,Solo,650,Beaches,4.0,3,3
+Europe,Belgium,Solo,737,Religious Sites,4.0,2,2
+Europe,Belgium,Solo,748,Points of Interest & Landmarks,4.125,4,4
+Europe,Belgium,Solo,749,Waterfalls,4.0,3,3
+Europe,Belgium,Solo,824,Religious Sites,4.0,1,1
+Europe,Belgium,Solo,841,Water Parks,4.0,1,1
+Europe,Bosnia and Herzegovina,Business,737,Religious Sites,5.0,1,1
+Europe,Bosnia and Herzegovina,Couples,640,Nature & Wildlife Areas,5.0,2,2
+Europe,Bosnia and Herzegovina,Couples,650,Beaches,2.0,1,1
+Europe,Bosnia and Herzegovina,Couples,737,Religious Sites,5.0,1,1
+Europe,Bosnia and Herzegovina,Couples,748,Points of Interest & Landmarks,5.0,1,1
+Europe,Bosnia and Herzegovina,Couples,824,Religious Sites,5.0,1,1
+Europe,Bulgaria,Couples,1297,Historic Sites,5.0,1,1
+Europe,Bulgaria,Couples,369,Beaches,2.0,1,1
+Europe,Bulgaria,Couples,481,Beaches,4.166666666666667,6,6
+Europe,Bulgaria,Couples,640,Nature & Wildlife Areas,4.8,5,5
+Europe,Bulgaria,Couples,650,Beaches,2.6666666666666665,3,3
+Europe,Bulgaria,Couples,673,Beaches,4.333333333333333,3,3
+Europe,Bulgaria,Couples,737,Religious Sites,3.75,4,4
+Europe,Bulgaria,Couples,748,Points of Interest & Landmarks,4.5,8,8
+Europe,Bulgaria,Couples,749,Waterfalls,4.5,2,2
+Europe,Bulgaria,Couples,824,Religious Sites,4.25,4,4
+Europe,Bulgaria,Family,481,Beaches,4.0,1,1
+Europe,Bulgaria,Family,640,Nature & Wildlife Areas,4.4,5,5
+Europe,Bulgaria,Family,650,Beaches,3.0,1,1
+Europe,Bulgaria,Family,737,Religious Sites,4.0,1,1
+Europe,Bulgaria,Family,748,Points of Interest & Landmarks,4.5,4,4
+Europe,Bulgaria,Family,749,Waterfalls,3.3333333333333335,3,3
+Europe,Bulgaria,Friends,369,Beaches,2.0,1,1
+Europe,Bulgaria,Friends,481,Beaches,4.0,1,1
+Europe,Bulgaria,Friends,640,Nature & Wildlife Areas,4.5,4,4
+Europe,Bulgaria,Friends,673,Beaches,5.0,1,1
+Europe,Bulgaria,Friends,737,Religious Sites,3.5,2,2
+Europe,Bulgaria,Solo,640,Nature & Wildlife Areas,5.0,2,2
+Europe,Croatia,Couples,1166,Flea & Street Markets,4.0,1,1
+Europe,Croatia,Couples,369,Beaches,3.0,3,3
+Europe,Croatia,Couples,481,Beaches,4.5,2,2
+Europe,Croatia,Couples,640,Nature & Wildlife Areas,4.75,8,8
+Europe,Croatia,Couples,673,Beaches,5.0,1,1
+Europe,Croatia,Couples,737,Religious Sites,4.0,1,1
+Europe,Croatia,Couples,748,Points of Interest & Landmarks,5.0,4,4
+Europe,Croatia,Couples,749,Waterfalls,1.0,1,1
+Europe,Croatia,Couples,824,Religious Sites,4.0,1,1
+Europe,Croatia,Couples,841,Water Parks,5.0,1,1
+Europe,Croatia,Family,481,Beaches,4.5,2,2
+Europe,Croatia,Family,640,Nature & Wildlife Areas,3.5,2,2
+Europe,Croatia,Family,650,Beaches,5.0,1,1
+Europe,Croatia,Family,748,Points of Interest & Landmarks,5.0,1,1
+Europe,Croatia,Family,749,Waterfalls,3.5,2,2
+Europe,Croatia,Family,824,Religious Sites,5.0,1,1
+Europe,Croatia,Friends,1238,Ancient Ruins,5.0,1,1
+Europe,Croatia,Friends,369,Beaches,5.0,1,1
+Europe,Croatia,Friends,481,Beaches,4.0,1,1
+Europe,Croatia,Friends,640,Nature & Wildlife Areas,5.0,2,2
+Europe,Croatia,Friends,650,Beaches,4.0,1,1
+Europe,Croatia,Friends,737,Religious Sites,4.0,1,1
+Europe,Croatia,Friends,748,Points of Interest & Landmarks,5.0,4,4
+Europe,Croatia,Friends,749,Waterfalls,5.0,1,1
+Europe,Croatia,Friends,824,Religious Sites,5.0,1,1
+Europe,Croatia,Solo,640,Nature & Wildlife Areas,5.0,1,1
+Europe,Cyprus,Family,748,Points of Interest & Landmarks,5.0,1,1
+Europe,Czech Republic,Couples,1166,Flea & Street Markets,3.1,2,2
+Europe,Czech Republic,Couples,369,Beaches,1.5,4,4
+Europe,Czech Republic,Couples,481,Beaches,5.0,2,2
+Europe,Czech Republic,Couples,640,Nature & Wildlife Areas,4.181818181818182,22,22
+Europe,Czech Republic,Couples,650,Beaches,3.75,4,4
+Europe,Czech Republic,Couples,673,Beaches,3.0,1,1
+Europe,Czech Republic,Couples,737,Religious Sites,4.111111111111111,9,9
+Europe,Czech Republic,Couples,748,Points of Interest & Landmarks,4.041666666666667,8,8
+Europe,Czech Republic,Couples,749,Waterfalls,3.8,5,5
+Europe,Czech Republic,Couples,824,Religious Sites,3.3333333333333335,9,9
+Europe,Czech Republic,Couples,841,Water Parks,5.0,1,1
+Europe,Czech Republic,Couples,975,Nature & Wildlife Areas,5.0,1,1
+Europe,Czech Republic,Family,369,Beaches,4.0,1,1
+Europe,Czech Republic,Family,481,Beaches,5.0,3,3
+Europe,Czech Republic,Family,640,Nature & Wildlife Areas,4.5,6,6
+Europe,Czech Republic,Family,737,Religious Sites,5.0,3,3
+Europe,Czech Republic,Family,748,Points of Interest & Landmarks,4.5,4,4
+Europe,Czech Republic,Family,749,Waterfalls,2.0,2,2
+Europe,Czech Republic,Family,824,Religious Sites,3.0,1,1
+Europe,Czech Republic,Friends,369,Beaches,2.0,3,3
+Europe,Czech Republic,Friends,640,Nature & Wildlife Areas,4.5,4,4
+Europe,Czech Republic,Friends,650,Beaches,3.5,2,2
+Europe,Czech Republic,Friends,737,Religious Sites,3.6666666666666665,3,3
+Europe,Czech Republic,Friends,748,Points of Interest & Landmarks,4.0,6,6
+Europe,Czech Republic,Friends,749,Waterfalls,4.0,1,1
+Europe,Czech Republic,Friends,824,Religious Sites,4.666666666666667,3,3
+Europe,Czech Republic,Friends,888,National Parks,5.0,1,1
+Europe,Czech Republic,Solo,369,Beaches,4.0,1,1
+Europe,Czech Republic,Solo,640,Nature & Wildlife Areas,4.5,2,2
+Europe,Czech Republic,Solo,673,Beaches,3.0,1,1
+Europe,Czech Republic,Solo,749,Waterfalls,3.0,1,1
+Europe,Denmark,Business,737,Religious Sites,4.0,1,1
+Europe,Denmark,Business,824,Religious Sites,4.0,1,1
+Europe,Denmark,Couples,1297,Historic Sites,3.0,1,1
+Europe,Denmark,Couples,369,Beaches,5.0,1,1
+Europe,Denmark,Couples,481,Beaches,4.5,2,2
+Europe,Denmark,Couples,640,Nature & Wildlife Areas,4.32,25,25
+Europe,Denmark,Couples,650,Beaches,3.375,8,8
+Europe,Denmark,Couples,673,Beaches,4.0,2,2
+Europe,Denmark,Couples,737,Religious Sites,3.3333333333333335,6,6
+Europe,Denmark,Couples,748,Points of Interest & Landmarks,3.4074074074074074,18,18
+Europe,Denmark,Couples,749,Waterfalls,3.0,4,4
+Europe,Denmark,Couples,824,Religious Sites,4.25,4,4
+Europe,Denmark,Couples,841,Water Parks,4.5,4,4
+Europe,Denmark,Family,1166,Flea & Street Markets,4.0,1,1
+Europe,Denmark,Family,1220,Ballets,4.333333333333333,1,1
+Europe,Denmark,Family,369,Beaches,2.8,5,5
+Europe,Denmark,Family,481,Beaches,2.6666666666666665,3,3
+Europe,Denmark,Family,640,Nature & Wildlife Areas,4.014814814814815,27,27
+Europe,Denmark,Family,650,Beaches,4.0,7,7
+Europe,Denmark,Family,673,Beaches,3.4,5,5
+Europe,Denmark,Family,737,Religious Sites,3.75,4,4
+Europe,Denmark,Family,748,Points of Interest & Landmarks,3.875,10,10
+Europe,Denmark,Family,749,Waterfalls,3.8,5,5
+Europe,Denmark,Family,824,Religious Sites,4.0,2,2
+Europe,Denmark,Family,841,Water Parks,4.1,10,10
+Europe,Denmark,Friends,1171,Volcanos,3.5,2,2
+Europe,Denmark,Friends,369,Beaches,2.0,1,1
+Europe,Denmark,Friends,640,Nature & Wildlife Areas,4.555555555555555,9,9
+Europe,Denmark,Friends,650,Beaches,2.5,2,2
+Europe,Denmark,Friends,737,Religious Sites,5.0,1,1
+Europe,Denmark,Friends,748,Points of Interest & Landmarks,4.285714285714286,7,7
+Europe,Denmark,Friends,749,Waterfalls,3.25,4,4
+Europe,Denmark,Friends,824,Religious Sites,3.0,4,4
+Europe,Denmark,Friends,841,Water Parks,5.0,1,1
+Europe,Denmark,Solo,1238,Ancient Ruins,3.5,1,1
+Europe,Denmark,Solo,640,Nature & Wildlife Areas,3.761904761904762,7,7
+Europe,Denmark,Solo,650,Beaches,4.0,1,1
+Europe,Denmark,Solo,673,Beaches,1.5,2,2
+Europe,Denmark,Solo,737,Religious Sites,4.5,2,2
+Europe,Denmark,Solo,748,Points of Interest & Landmarks,4.2,5,5
+Europe,Denmark,Solo,749,Waterfalls,4.0,2,2
+Europe,Denmark,Solo,824,Religious Sites,4.333333333333333,3,3
+Europe,Estonia,Couples,369,Beaches,4.0,3,3
+Europe,Estonia,Couples,640,Nature & Wildlife Areas,4.571428571428571,14,14
+Europe,Estonia,Couples,650,Beaches,3.5,2,2
+Europe,Estonia,Couples,673,Beaches,4.0,2,2
+Europe,Estonia,Couples,748,Points of Interest & Landmarks,4.75,4,4
+Europe,Estonia,Couples,749,Waterfalls,4.0,2,2
+Europe,Estonia,Couples,824,Religious Sites,4.5,4,4
+Europe,Estonia,Couples,841,Water Parks,5.0,2,2
+Europe,Estonia,Family,369,Beaches,2.5,2,2
+Europe,Estonia,Family,481,Beaches,5.0,1,1
+Europe,Estonia,Family,640,Nature & Wildlife Areas,5.0,1,1
+Europe,Estonia,Family,650,Beaches,4.0,2,2
+Europe,Estonia,Family,737,Religious Sites,4.0,2,2
+Europe,Estonia,Family,748,Points of Interest & Landmarks,4.0,1,1
+Europe,Estonia,Family,824,Religious Sites,5.0,1,1
+Europe,Estonia,Family,841,Water Parks,4.75,4,4
+Europe,Estonia,Friends,640,Nature & Wildlife Areas,5.0,2,2
+Europe,Estonia,Friends,737,Religious Sites,5.0,1,1
+Europe,Estonia,Friends,748,Points of Interest & Landmarks,5.0,3,3
+Europe,Estonia,Friends,749,Waterfalls,5.0,1,1
+Europe,Estonia,Friends,824,Religious Sites,5.0,1,1
+Europe,Estonia,Solo,640,Nature & Wildlife Areas,5.0,1,1
+Europe,Estonia,Solo,748,Points of Interest & Landmarks,5.0,1,1
+Europe,Europe,Couples,748,Points of Interest & Landmarks,4.0,2,2
+Europe,Europe,Family,640,Nature & Wildlife Areas,4.0,1,1
+Europe,Europe,Family,748,Points of Interest & Landmarks,5.0,1,1
+Europe,Europe,Friends,824,Religious Sites,4.0,1,1
+Europe,Europe,Solo,640,Nature & Wildlife Areas,3.0,1,1
+Europe,Europe,Solo,748,Points of Interest & Landmarks,3.0,1,1
+Europe,Europe,Solo,824,Religious Sites,4.0,1,1
+Europe,Finland,Couples,369,Beaches,2.3333333333333335,3,3
+Europe,Finland,Couples,640,Nature & Wildlife Areas,4.037037037037037,27,27
+Europe,Finland,Couples,650,Beaches,4.1,10,10
+Europe,Finland,Couples,673,Beaches,3.2,5,5
+Europe,Finland,Couples,737,Religious Sites,3.75,8,8
+Europe,Finland,Couples,748,Points of Interest & Landmarks,3.875,8,8
+Europe,Finland,Couples,749,Waterfalls,3.5714285714285716,7,7
+Europe,Finland,Couples,824,Religious Sites,4.5,8,8
+Europe,Finland,Family,369,Beaches,3.0,1,1
+Europe,Finland,Family,481,Beaches,4.333333333333333,3,3
+Europe,Finland,Family,640,Nature & Wildlife Areas,3.727272727272727,11,11
+Europe,Finland,Family,650,Beaches,4.2,5,5
+Europe,Finland,Family,673,Beaches,3.5,2,2
+Europe,Finland,Family,737,Religious Sites,3.0,1,1
+Europe,Finland,Family,748,Points of Interest & Landmarks,4.166666666666667,6,6
+Europe,Finland,Family,749,Waterfalls,3.0,2,2
+Europe,Finland,Family,824,Religious Sites,4.0,1,1
+Europe,Finland,Family,841,Water Parks,4.0,2,2
+Europe,Finland,Friends,369,Beaches,4.5,2,2
+Europe,Finland,Friends,640,Nature & Wildlife Areas,4.214285714285714,14,14
+Europe,Finland,Friends,737,Religious Sites,4.0,1,1
+Europe,Finland,Friends,748,Points of Interest & Landmarks,4.0,6,6
+Europe,Finland,Friends,749,Waterfalls,3.3333333333333335,3,3
+Europe,Finland,Friends,824,Religious Sites,5.0,2,2
+Europe,Finland,Friends,841,Water Parks,3.0,2,2
+Europe,Finland,Solo,369,Beaches,4.0,1,1
+Europe,Finland,Solo,481,Beaches,4.0,1,1
+Europe,Finland,Solo,640,Nature & Wildlife Areas,4.2,5,5
+Europe,Finland,Solo,673,Beaches,3.0,1,1
+Europe,Finland,Solo,748,Points of Interest & Landmarks,5.0,2,2
+Europe,Finland,Solo,749,Waterfalls,5.0,1,1
+Europe,France,Business,481,Beaches,5.0,1,1
+Europe,France,Couples,1238,Ancient Ruins,3.5,2,2
+Europe,France,Couples,1297,Historic Sites,3.666666666666667,2,2
+Europe,France,Couples,369,Beaches,2.611111111111111,6,6
+Europe,France,Couples,481,Beaches,4.0,8,8
+Europe,France,Couples,640,Nature & Wildlife Areas,4.256944444444445,72,72
+Europe,France,Couples,650,Beaches,4.0,3,3
+Europe,France,Couples,673,Beaches,4.666666666666667,3,3
+Europe,France,Couples,737,Religious Sites,3.6666666666666665,15,15
+Europe,France,Couples,748,Points of Interest & Landmarks,4.026315789473684,38,38
+Europe,France,Couples,749,Waterfalls,3.2,10,10
+Europe,France,Couples,824,Religious Sites,4.333333333333333,9,9
+Europe,France,Couples,841,Water Parks,5.0,3,3
+Europe,France,Couples,888,National Parks,5.0,1,1
+Europe,France,Couples,897,Waterfalls,5.0,1,1
+Europe,France,Couples,947,Volcanos,5.0,1,1
+Europe,France,Family,1166,Flea & Street Markets,3.6666666666666665,1,1
+Europe,France,Family,1171,Volcanos,2.5,1,1
+Europe,France,Family,369,Beaches,3.0,2,2
+Europe,France,Family,640,Nature & Wildlife Areas,3.91875,40,40
+Europe,France,Family,650,Beaches,3.142857142857143,7,7
+Europe,France,Family,673,Beaches,4.0,4,4
+Europe,France,Family,737,Religious Sites,4.428571428571429,7,7
+Europe,France,Family,748,Points of Interest & Landmarks,4.078947368421052,19,19
+Europe,France,Family,749,Waterfalls,4.5,2,2
+Europe,France,Family,824,Religious Sites,4.333333333333333,3,3
+Europe,France,Family,841,Water Parks,4.75,8,8
+Europe,France,Family,949,Speciality Museums,5.0,1,1
+Europe,France,Friends,1166,Flea & Street Markets,2.0,1,1
+Europe,France,Friends,1297,Historic Sites,5.0,1,1
+Europe,France,Friends,369,Beaches,3.0,2,2
+Europe,France,Friends,481,Beaches,4.5,2,2
+Europe,France,Friends,640,Nature & Wildlife Areas,4.0,28,28
+Europe,France,Friends,650,Beaches,4.0,3,3
+Europe,France,Friends,673,Beaches,5.0,1,1
+Europe,France,Friends,737,Religious Sites,3.6666666666666665,3,3
+Europe,France,Friends,748,Points of Interest & Landmarks,4.6923076923076925,13,13
+Europe,France,Friends,749,Waterfalls,4.5,4,4
+Europe,France,Friends,824,Religious Sites,4.5,4,4
+Europe,France,Friends,841,Water Parks,4.333333333333333,6,6
+Europe,France,Friends,888,National Parks,5.0,1,1
+Europe,France,Friends,897,Waterfalls,5.0,1,1
+Europe,France,Solo,1166,Flea & Street Markets,4.0,1,1
+Europe,France,Solo,369,Beaches,3.0,1,1
+Europe,France,Solo,640,Nature & Wildlife Areas,3.5714285714285716,7,7
+Europe,France,Solo,650,Beaches,3.8,5,5
+Europe,France,Solo,673,Beaches,4.714285714285714,7,7
+Europe,France,Solo,737,Religious Sites,4.0,2,2
+Europe,France,Solo,748,Points of Interest & Landmarks,4.166666666666667,6,6
+Europe,France,Solo,749,Waterfalls,4.0,2,2
+Europe,France,Solo,824,Religious Sites,3.0,2,2
+Europe,France,Solo,841,Water Parks,5.0,1,1
+Europe,France,Solo,877,Beaches,5.0,1,1
+Europe,Georgia,Business,1166,Flea & Street Markets,3.0,1,1
+Europe,Georgia,Business,1171,Volcanos,4.5,2,2
+Europe,Georgia,Business,1220,Ballets,5.0,1,1
+Europe,Georgia,Business,1278,History Museums,5.0,1,1
+Europe,Georgia,Business,481,Beaches,5.0,1,1
+Europe,Georgia,Business,640,Nature & Wildlife Areas,5.0,1,1
+Europe,Georgia,Business,748,Points of Interest & Landmarks,4.0,1,1
+Europe,Georgia,Couples,1133,Caverns & Caves,4.0,1,1
+Europe,Georgia,Couples,1166,Flea & Street Markets,3.138888888888889,9,9
+Europe,Georgia,Couples,1171,Volcanos,4.029166666666667,8,8
+Europe,Georgia,Couples,1220,Ballets,4.5,6,6
+Europe,Georgia,Couples,1225,Ancient Ruins,2.0,1,1
+Europe,Georgia,Couples,1238,Ancient Ruins,4.091666666666667,4,4
+Europe,Georgia,Couples,1278,History Museums,3.994444444444445,9,9
+Europe,Georgia,Couples,1280,Points of Interest & Landmarks,3.25,4,4
+Europe,Georgia,Couples,1297,Historic Sites,3.0,7,7
+Europe,Georgia,Couples,369,Beaches,3.0,1,1
+Europe,Georgia,Couples,481,Beaches,4.5,2,2
+Europe,Georgia,Couples,640,Nature & Wildlife Areas,4.411764705882353,17,17
+Europe,Georgia,Couples,650,Beaches,3.5,4,4
+Europe,Georgia,Couples,673,Beaches,4.5,2,2
+Europe,Georgia,Couples,737,Religious Sites,4.5,4,4
+Europe,Georgia,Couples,748,Points of Interest & Landmarks,4.214285714285714,7,7
+Europe,Georgia,Couples,749,Waterfalls,4.0,1,1
+Europe,Georgia,Couples,824,Religious Sites,4.0,2,2
+Europe,Georgia,Family,1133,Caverns & Caves,4.666666666666667,3,3
+Europe,Georgia,Family,1166,Flea & Street Markets,3.2083333333333335,8,8
+Europe,Georgia,Family,1171,Volcanos,3.835714285714286,8,8
+Europe,Georgia,Family,1220,Ballets,4.4,5,5
+Europe,Georgia,Family,1225,Ancient Ruins,2.8333333333333335,3,3
+Europe,Georgia,Family,1238,Ancient Ruins,4.444444444444444,3,3
+Europe,Georgia,Family,1278,History Museums,4.011904761904762,14,14
+Europe,Georgia,Family,1280,Points of Interest & Landmarks,4.0,2,2
+Europe,Georgia,Family,1297,Historic Sites,2.9,5,5
+Europe,Georgia,Family,369,Beaches,3.0,1,1
+Europe,Georgia,Family,481,Beaches,4.0,1,1
+Europe,Georgia,Family,640,Nature & Wildlife Areas,5.0,4,4
+Europe,Georgia,Family,650,Beaches,5.0,1,1
+Europe,Georgia,Family,748,Points of Interest & Landmarks,4.0,2,2
+Europe,Georgia,Family,749,Waterfalls,5.0,1,1
+Europe,Georgia,Family,841,Water Parks,3.5,1,1
+Europe,Georgia,Friends,1133,Caverns & Caves,5.0,1,1
+Europe,Georgia,Friends,1137,National Parks,3.1111111111111107,3,3
+Europe,Georgia,Friends,1166,Flea & Street Markets,3.75,4,4
+Europe,Georgia,Friends,1171,Volcanos,4.157097288676236,19,19
+Europe,Georgia,Friends,1220,Ballets,4.0,2,2
+Europe,Georgia,Friends,1225,Ancient Ruins,2.3333333333333335,3,3
+Europe,Georgia,Friends,1238,Ancient Ruins,5.0,1,1
+Europe,Georgia,Friends,1278,History Museums,4.658333333333333,8,8
+Europe,Georgia,Friends,1280,Points of Interest & Landmarks,4.333333333333333,3,3
+Europe,Georgia,Friends,1297,Historic Sites,3.25,8,8
+Europe,Georgia,Friends,369,Beaches,4.0,2,2
+Europe,Georgia,Friends,481,Beaches,1.0,1,1
+Europe,Georgia,Friends,640,Nature & Wildlife Areas,4.625,8,8
+Europe,Georgia,Friends,650,Beaches,4.0,1,1
+Europe,Georgia,Friends,737,Religious Sites,4.5,2,2
+Europe,Georgia,Friends,748,Points of Interest & Landmarks,4.5,2,2
+Europe,Georgia,Friends,749,Waterfalls,4.0,1,1
+Europe,Georgia,Friends,824,Religious Sites,4.0,1,1
+Europe,Georgia,Solo,1133,Caverns & Caves,5.0,1,1
+Europe,Georgia,Solo,1166,Flea & Street Markets,3.555555555555556,7,7
+Europe,Georgia,Solo,1171,Volcanos,3.75,9,9
+Europe,Georgia,Solo,1220,Ballets,4.5,2,2
+Europe,Georgia,Solo,1225,Ancient Ruins,4.0,2,2
+Europe,Georgia,Solo,1238,Ancient Ruins,4.5,4,4
+Europe,Georgia,Solo,1278,History Museums,4.666666666666667,3,3
+Europe,Georgia,Solo,1297,Historic Sites,3.7857142857142856,7,7
+Europe,Georgia,Solo,481,Beaches,3.0,1,1
+Europe,Georgia,Solo,640,Nature & Wildlife Areas,4.166666666666667,3,3
+Europe,Georgia,Solo,673,Beaches,4.0,1,1
+Europe,Georgia,Solo,748,Points of Interest & Landmarks,4.0,2,2
+Europe,Georgia,Solo,749,Waterfalls,4.0,1,1
+Europe,Germany,Business,640,Nature & Wildlife Areas,4.0,1,1
+Europe,Germany,Couples,1133,Caverns & Caves,5.0,1,1
+Europe,Germany,Couples,1171,Volcanos,3.6,1,1
+Europe,Germany,Couples,1297,Historic Sites,3.3333333333333335,3,3
+Europe,Germany,Couples,369,Beaches,3.5,12,12
+Europe,Germany,Couples,481,Beaches,4.5,12,12
+Europe,Germany,Couples,640,Nature & Wildlife Areas,4.205882352941177,85,85
+Europe,Germany,Couples,650,Beaches,3.4375,16,16
+Europe,Germany,Couples,673,Beaches,3.7142857142857144,14,14
+Europe,Germany,Couples,737,Religious Sites,3.736842105263158,19,19
+Europe,Germany,Couples,748,Points of Interest & Landmarks,4.276595744680851,47,47
+Europe,Germany,Couples,749,Waterfalls,3.9375,16,16
+Europe,Germany,Couples,824,Religious Sites,3.9,20,20
+Europe,Germany,Couples,841,Water Parks,4.5,5,5
+Europe,Germany,Couples,888,National Parks,4.5,2,2
+Europe,Germany,Family,369,Beaches,3.5,2,2
+Europe,Germany,Family,481,Beaches,5.0,3,3
+Europe,Germany,Family,640,Nature & Wildlife Areas,4.185185185185185,27,27
+Europe,Germany,Family,650,Beaches,5.0,1,1
+Europe,Germany,Family,673,Beaches,2.5,2,2
+Europe,Germany,Family,737,Religious Sites,4.666666666666667,9,9
+Europe,Germany,Family,748,Points of Interest & Landmarks,4.1,20,20
+Europe,Germany,Family,749,Waterfalls,4.0,6,6
+Europe,Germany,Family,824,Religious Sites,3.6,5,5
+Europe,Germany,Family,841,Water Parks,4.666666666666667,9,9
+Europe,Germany,Family,888,National Parks,3.5,2,2
+Europe,Germany,Friends,1171,Volcanos,4.333333333333334,2,2
+Europe,Germany,Friends,1280,Points of Interest & Landmarks,3.0,1,1
+Europe,Germany,Friends,1297,Historic Sites,3.0,1,1
+Europe,Germany,Friends,369,Beaches,2.25,4,4
+Europe,Germany,Friends,481,Beaches,4.5,4,4
+Europe,Germany,Friends,640,Nature & Wildlife Areas,3.891891891891892,37,37
+Europe,Germany,Friends,650,Beaches,3.8,5,5
+Europe,Germany,Friends,673,Beaches,3.1666666666666665,6,6
+Europe,Germany,Friends,737,Religious Sites,4.142857142857143,7,7
+Europe,Germany,Friends,748,Points of Interest & Landmarks,4.541666666666667,24,24
+Europe,Germany,Friends,749,Waterfalls,4.4,5,5
+Europe,Germany,Friends,824,Religious Sites,3.6,5,5
+Europe,Germany,Friends,841,Water Parks,4.571428571428571,7,7
+Europe,Germany,Friends,888,National Parks,5.0,1,1
+Europe,Germany,Solo,1171,Volcanos,4.375,2,2
+Europe,Germany,Solo,1297,Historic Sites,4.0,1,1
+Europe,Germany,Solo,369,Beaches,2.0,2,2
+Europe,Germany,Solo,640,Nature & Wildlife Areas,4.0,16,16
+Europe,Germany,Solo,650,Beaches,3.5,2,2
+Europe,Germany,Solo,673,Beaches,4.5,2,2
+Europe,Germany,Solo,737,Religious Sites,3.5,2,2
+Europe,Germany,Solo,748,Points of Interest & Landmarks,4.571428571428571,7,7
+Europe,Germany,Solo,920,Neighborhoods,5.0,1,1
+Europe,Greece,Business,640,Nature & Wildlife Areas,5.0,1,1
+Europe,Greece,Business,737,Religious Sites,4.0,1,1
+Europe,Greece,Business,748,Points of Interest & Landmarks,5.0,1,1
+Europe,Greece,Business,749,Waterfalls,5.0,1,1
+Europe,Greece,Couples,369,Beaches,2.5,2,2
+Europe,Greece,Couples,481,Beaches,3.75,4,4
+Europe,Greece,Couples,640,Nature & Wildlife Areas,4.517241379310345,29,29
+Europe,Greece,Couples,650,Beaches,3.5,2,2
+Europe,Greece,Couples,673,Beaches,5.0,2,2
+Europe,Greece,Couples,737,Religious Sites,4.333333333333333,6,6
+Europe,Greece,Couples,748,Points of Interest & Landmarks,4.5,10,10
+Europe,Greece,Couples,749,Waterfalls,4.4,5,5
+Europe,Greece,Couples,824,Religious Sites,4.625,8,8
+Europe,Greece,Family,369,Beaches,3.0,1,1
+Europe,Greece,Family,640,Nature & Wildlife Areas,4.5,4,4
+Europe,Greece,Family,673,Beaches,5.0,1,1
+Europe,Greece,Family,737,Religious Sites,4.0,4,4
+Europe,Greece,Family,748,Points of Interest & Landmarks,4.666666666666667,3,3
+Europe,Greece,Family,749,Waterfalls,3.5,2,2
+Europe,Greece,Family,824,Religious Sites,4.5,2,2
+Europe,Greece,Friends,640,Nature & Wildlife Areas,4.428571428571429,7,7
+Europe,Greece,Friends,650,Beaches,4.0,1,1
+Europe,Greece,Friends,673,Beaches,1.0,1,1
+Europe,Greece,Friends,737,Religious Sites,5.0,1,1
+Europe,Greece,Friends,748,Points of Interest & Landmarks,4.0,3,3
+Europe,Greece,Friends,749,Waterfalls,4.0,1,1
+Europe,Greece,Solo,369,Beaches,2.0,1,1
+Europe,Greece,Solo,640,Nature & Wildlife Areas,5.0,1,1
+Europe,Greece,Solo,650,Beaches,4.0,1,1
+Europe,Greece,Solo,673,Beaches,4.0,2,2
+Europe,Greece,Solo,737,Religious Sites,3.0,1,1
+Europe,Greece,Solo,749,Waterfalls,3.0,1,1
+Europe,Hungary,Couples,369,Beaches,3.0,4,4
+Europe,Hungary,Couples,481,Beaches,3.5,4,4
+Europe,Hungary,Couples,640,Nature & Wildlife Areas,4.722222222222222,18,18
+Europe,Hungary,Couples,650,Beaches,4.666666666666667,3,3
+Europe,Hungary,Couples,673,Beaches,5.0,1,1
+Europe,Hungary,Couples,737,Religious Sites,4.5,2,2
+Europe,Hungary,Couples,748,Points of Interest & Landmarks,4.428571428571429,7,7
+Europe,Hungary,Couples,749,Waterfalls,3.5,2,2
+Europe,Hungary,Couples,824,Religious Sites,4.0,3,3
+Europe,Hungary,Family,1238,Ancient Ruins,4.0,1,1
+Europe,Hungary,Family,369,Beaches,4.0,2,2
+Europe,Hungary,Family,481,Beaches,4.5,2,2
+Europe,Hungary,Family,640,Nature & Wildlife Areas,4.0,1,1
+Europe,Hungary,Family,737,Religious Sites,5.0,1,1
+Europe,Hungary,Family,748,Points of Interest & Landmarks,4.0,2,2
+Europe,Hungary,Family,841,Water Parks,5.0,1,1
+Europe,Hungary,Friends,481,Beaches,5.0,1,1
+Europe,Hungary,Friends,640,Nature & Wildlife Areas,4.833333333333333,6,6
+Europe,Hungary,Friends,650,Beaches,5.0,1,1
+Europe,Hungary,Friends,737,Religious Sites,5.0,1,1
+Europe,Hungary,Friends,748,Points of Interest & Landmarks,4.333333333333333,3,3
+Europe,Hungary,Friends,824,Religious Sites,4.5,2,2
+Europe,Hungary,Solo,640,Nature & Wildlife Areas,5.0,1,1
+Europe,Hungary,Solo,650,Beaches,4.0,1,1
+Europe,Hungary,Solo,737,Religious Sites,4.0,1,1
+Europe,Hungary,Solo,824,Religious Sites,5.0,1,1
+Europe,Hungary,Solo,841,Water Parks,5.0,1,1
+Europe,Iceland,Business,640,Nature & Wildlife Areas,5.0,1,1
+Europe,Iceland,Couples,369,Beaches,5.0,1,1
+Europe,Iceland,Couples,640,Nature & Wildlife Areas,4.625,8,8
+Europe,Iceland,Couples,650,Beaches,4.0,1,1
+Europe,Iceland,Couples,748,Points of Interest & Landmarks,5.0,1,1
+Europe,Iceland,Couples,841,Water Parks,4.0,2,2
+Europe,Iceland,Family,1238,Ancient Ruins,5.0,1,1
+Europe,Iceland,Family,748,Points of Interest & Landmarks,2.0,1,1
+Europe,Iceland,Family,841,Water Parks,5.0,1,1
+Europe,Iceland,Friends,369,Beaches,3.0,2,2
+Europe,Iceland,Friends,640,Nature & Wildlife Areas,4.6,5,5
+Europe,Iceland,Friends,749,Waterfalls,4.0,1,1
+Europe,Iceland,Solo,369,Beaches,3.0,1,1
+Europe,Iceland,Solo,650,Beaches,3.0,1,1
+Europe,Iceland,Solo,824,Religious Sites,5.0,1,1
+Europe,Ireland,Couples,1280,Points of Interest & Landmarks,3.0,1,1
+Europe,Ireland,Couples,369,Beaches,3.2,5,5
+Europe,Ireland,Couples,481,Beaches,4.5,4,4
+Europe,Ireland,Couples,640,Nature & Wildlife Areas,4.478070175438596,38,38
+Europe,Ireland,Couples,650,Beaches,3.1666666666666665,12,12
+Europe,Ireland,Couples,673,Beaches,3.857142857142857,14,14
+Europe,Ireland,Couples,737,Religious Sites,4.166666666666667,6,6
+Europe,Ireland,Couples,748,Points of Interest & Landmarks,4.0,13,13
+Europe,Ireland,Couples,749,Waterfalls,4.2,5,5
+Europe,Ireland,Couples,824,Religious Sites,3.3333333333333335,3,3
+Europe,Ireland,Couples,841,Water Parks,4.636363636363637,11,11
+Europe,Ireland,Family,369,Beaches,2.5,2,2
+Europe,Ireland,Family,481,Beaches,3.6666666666666665,3,3
+Europe,Ireland,Family,640,Nature & Wildlife Areas,4.181818181818182,11,11
+Europe,Ireland,Family,650,Beaches,3.0,6,6
+Europe,Ireland,Family,673,Beaches,3.5,2,2
+Europe,Ireland,Family,737,Religious Sites,5.0,1,1
+Europe,Ireland,Family,748,Points of Interest & Landmarks,4.5,4,4
+Europe,Ireland,Family,749,Waterfalls,4.0,3,3
+Europe,Ireland,Family,824,Religious Sites,5.0,2,2
+Europe,Ireland,Family,841,Water Parks,4.857142857142857,14,14
+Europe,Ireland,Friends,369,Beaches,3.5,2,2
+Europe,Ireland,Friends,481,Beaches,5.0,1,1
+Europe,Ireland,Friends,640,Nature & Wildlife Areas,4.0,10,10
+Europe,Ireland,Friends,673,Beaches,2.8,5,5
+Europe,Ireland,Friends,737,Religious Sites,3.8,5,5
+Europe,Ireland,Friends,748,Points of Interest & Landmarks,4.4,5,5
+Europe,Ireland,Friends,749,Waterfalls,4.0,2,2
+Europe,Ireland,Friends,824,Religious Sites,4.5,2,2
+Europe,Ireland,Friends,841,Water Parks,4.833333333333333,6,6
+Europe,Ireland,Friends,888,National Parks,5.0,2,2
+Europe,Ireland,Solo,640,Nature & Wildlife Areas,3.3333333333333335,3,3
+Europe,Ireland,Solo,673,Beaches,5.0,1,1
+Europe,Ireland,Solo,748,Points of Interest & Landmarks,5.0,1,1
+Europe,Ireland,Solo,749,Waterfalls,4.0,2,2
+Europe,Ireland,Solo,841,Water Parks,4.0,1,1
+Europe,Italy,Business,1297,Historic Sites,4.5,1,1
+Europe,Italy,Business,481,Beaches,3.0,1,1
+Europe,Italy,Business,640,Nature & Wildlife Areas,4.0,1,1
+Europe,Italy,Business,824,Religious Sites,5.0,1,1
+Europe,Italy,Couples,1280,Points of Interest & Landmarks,4.0,1,1
+Europe,Italy,Couples,369,Beaches,3.3333333333333335,9,9
+Europe,Italy,Couples,481,Beaches,3.6,5,5
+Europe,Italy,Couples,640,Nature & Wildlife Areas,4.309027777777778,48,48
+Europe,Italy,Couples,650,Beaches,3.4285714285714284,7,7
+Europe,Italy,Couples,673,Beaches,3.6,5,5
+Europe,Italy,Couples,737,Religious Sites,3.4,5,5
+Europe,Italy,Couples,748,Points of Interest & Landmarks,4.357142857142857,14,14
+Europe,Italy,Couples,749,Waterfalls,3.625,8,8
+Europe,Italy,Couples,824,Religious Sites,3.875,16,16
+Europe,Italy,Couples,841,Water Parks,5.0,1,1
+Europe,Italy,Couples,947,Volcanos,4.0,1,1
+Europe,Italy,Family,369,Beaches,1.5,2,2
+Europe,Italy,Family,481,Beaches,4.0,5,5
+Europe,Italy,Family,640,Nature & Wildlife Areas,3.933333333333333,15,15
+Europe,Italy,Family,650,Beaches,3.0,4,4
+Europe,Italy,Family,673,Beaches,5.0,1,1
+Europe,Italy,Family,737,Religious Sites,3.0,1,1
+Europe,Italy,Family,748,Points of Interest & Landmarks,4.333333333333333,6,6
+Europe,Italy,Family,749,Waterfalls,5.0,1,1
+Europe,Italy,Family,824,Religious Sites,4.142857142857143,7,7
+Europe,Italy,Family,841,Water Parks,5.0,6,6
+Europe,Italy,Friends,369,Beaches,3.6,5,5
+Europe,Italy,Friends,640,Nature & Wildlife Areas,4.15625,16,16
+Europe,Italy,Friends,650,Beaches,3.75,4,4
+Europe,Italy,Friends,673,Beaches,4.0,2,2
+Europe,Italy,Friends,737,Religious Sites,4.333333333333333,3,3
+Europe,Italy,Friends,748,Points of Interest & Landmarks,4.142857142857143,7,7
+Europe,Italy,Friends,749,Waterfalls,3.6666666666666665,3,3
+Europe,Italy,Friends,824,Religious Sites,4.25,4,4
+Europe,Italy,Friends,841,Water Parks,4.75,4,4
+Europe,Italy,Friends,888,National Parks,4.5,2,2
+Europe,Italy,Solo,1278,History Museums,4.333333333333333,1,1
+Europe,Italy,Solo,481,Beaches,5.0,1,1
+Europe,Italy,Solo,640,Nature & Wildlife Areas,4.222222222222222,9,9
+Europe,Italy,Solo,650,Beaches,4.0,4,4
+Europe,Italy,Solo,737,Religious Sites,4.0,3,3
+Europe,Italy,Solo,748,Points of Interest & Landmarks,4.714285714285714,7,7
+Europe,Italy,Solo,749,Waterfalls,4.0,1,1
+Europe,Italy,Solo,824,Religious Sites,4.0,2,2
+Europe,Italy,Solo,841,Water Parks,4.0,1,1
+Europe,Latvia,Couples,369,Beaches,3.5,2,2
+Europe,Latvia,Couples,481,Beaches,4.5,2,2
+Europe,Latvia,Couples,640,Nature & Wildlife Areas,4.0,4,4
+Europe,Latvia,Couples,650,Beaches,3.0,2,2
+Europe,Latvia,Couples,748,Points of Interest & Landmarks,5.0,2,2
+Europe,Latvia,Couples,749,Waterfalls,4.0,1,1
+Europe,Latvia,Couples,824,Religious Sites,5.0,1,1
+Europe,Latvia,Couples,841,Water Parks,5.0,1,1
+Europe,Latvia,Family,640,Nature & Wildlife Areas,5.0,1,1
+Europe,Latvia,Family,650,Beaches,4.0,1,1
+Europe,Latvia,Family,824,Religious Sites,5.0,1,1
+Europe,Latvia,Family,841,Water Parks,5.0,1,1
+Europe,Latvia,Friends,369,Beaches,4.5,2,2
+Europe,Latvia,Friends,640,Nature & Wildlife Areas,3.8333333333333335,3,3
+Europe,Latvia,Friends,650,Beaches,1.0,1,1
+Europe,Latvia,Friends,737,Religious Sites,3.0,1,1
+Europe,Latvia,Friends,748,Points of Interest & Landmarks,4.0,1,1
+Europe,Latvia,Friends,824,Religious Sites,4.0,1,1
+Europe,Latvia,Friends,841,Water Parks,5.0,1,1
+Europe,Latvia,Solo,369,Beaches,5.0,1,1
+Europe,Latvia,Solo,640,Nature & Wildlife Areas,5.0,1,1
+Europe,Latvia,Solo,650,Beaches,4.0,2,2
+Europe,Latvia,Solo,737,Religious Sites,4.0,1,1
+Europe,Lithuania,Couples,640,Nature & Wildlife Areas,4.5,10,10
+Europe,Lithuania,Couples,650,Beaches,3.5,2,2
+Europe,Lithuania,Couples,673,Beaches,4.0,1,1
+Europe,Lithuania,Couples,737,Religious Sites,5.0,4,4
+Europe,Lithuania,Couples,748,Points of Interest & Landmarks,4.666666666666667,6,6
+Europe,Lithuania,Couples,749,Waterfalls,5.0,1,1
+Europe,Lithuania,Couples,824,Religious Sites,3.5,2,2
+Europe,Lithuania,Family,640,Nature & Wildlife Areas,4.666666666666667,6,6
+Europe,Lithuania,Family,650,Beaches,5.0,1,1
+Europe,Lithuania,Family,748,Points of Interest & Landmarks,1.0,1,1
+Europe,Lithuania,Family,749,Waterfalls,4.0,2,2
+Europe,Lithuania,Friends,1171,Volcanos,4.0,1,1
+Europe,Lithuania,Friends,481,Beaches,4.0,1,1
+Europe,Lithuania,Friends,640,Nature & Wildlife Areas,4.5,2,2
+Europe,Lithuania,Friends,650,Beaches,4.0,1,1
+Europe,Lithuania,Friends,748,Points of Interest & Landmarks,5.0,1,1
+Europe,Lithuania,Friends,824,Religious Sites,5.0,1,1
+Europe,Lithuania,Solo,369,Beaches,2.0,1,1
+Europe,Lithuania,Solo,481,Beaches,4.0,1,1
+Europe,Luxembourg,Couples,369,Beaches,1.0,1,1
+Europe,Luxembourg,Couples,640,Nature & Wildlife Areas,4.833333333333333,3,3
+Europe,Luxembourg,Couples,737,Religious Sites,5.0,1,1
+Europe,Luxembourg,Couples,748,Points of Interest & Landmarks,4.333333333333333,6,6
+Europe,Luxembourg,Couples,749,Waterfalls,3.0,1,1
+Europe,Luxembourg,Couples,841,Water Parks,4.5,2,2
+Europe,Luxembourg,Family,481,Beaches,4.0,1,1
+Europe,Luxembourg,Family,640,Nature & Wildlife Areas,5.0,2,2
+Europe,Luxembourg,Family,824,Religious Sites,4.0,1,1
+Europe,Luxembourg,Friends,640,Nature & Wildlife Areas,4.0,1,1
+Europe,Luxembourg,Friends,748,Points of Interest & Landmarks,3.0,1,1
+Europe,Luxembourg,Friends,824,Religious Sites,4.0,1,1
+Europe,Luxembourg,Solo,369,Beaches,5.0,1,1
+Europe,Malta,Business,481,Beaches,5.0,1,1
+Europe,Malta,Couples,1220,Ballets,3.0,1,1
+Europe,Malta,Couples,369,Beaches,4.0,1,1
+Europe,Malta,Couples,481,Beaches,5.0,1,1
+Europe,Malta,Couples,640,Nature & Wildlife Areas,4.222222222222222,9,9
+Europe,Malta,Couples,650,Beaches,5.0,1,1
+Europe,Malta,Couples,748,Points of Interest & Landmarks,4.666666666666667,3,3
+Europe,Malta,Couples,749,Waterfalls,4.0,1,1
+Europe,Malta,Couples,824,Religious Sites,4.0,1,1
+Europe,Malta,Couples,841,Water Parks,5.0,2,2
+Europe,Malta,Family,481,Beaches,5.0,1,1
+Europe,Malta,Family,640,Nature & Wildlife Areas,3.6666666666666665,3,3
+Europe,Malta,Family,650,Beaches,3.0,1,1
+Europe,Malta,Family,673,Beaches,3.5,2,2
+Europe,Malta,Family,748,Points of Interest & Landmarks,4.5,2,2
+Europe,Malta,Family,841,Water Parks,5.0,3,3
+Europe,Malta,Friends,1133,Caverns & Caves,5.0,1,1
+Europe,Malta,Friends,640,Nature & Wildlife Areas,4.0,3,3
+Europe,Malta,Friends,673,Beaches,5.0,1,1
+Europe,Malta,Solo,1297,Historic Sites,5.0,1,1
+Europe,Malta,Solo,640,Nature & Wildlife Areas,5.0,1,1
+Europe,Moldova,Couples,640,Nature & Wildlife Areas,4.666666666666667,3,3
+Europe,Moldova,Couples,748,Points of Interest & Landmarks,5.0,1,1
+Europe,Moldova,Couples,749,Waterfalls,5.0,1,1
+Europe,Moldova,Solo,369,Beaches,3.0,1,1
+Europe,Monaco,Couples,650,Beaches,4.0,1,1
+Europe,Monaco,Couples,673,Beaches,1.0,1,1
+Europe,Montenegro,Couples,481,Beaches,4.0,1,1
+Europe,Montenegro,Couples,640,Nature & Wildlife Areas,4.0,1,1
+Europe,Montenegro,Couples,673,Beaches,4.0,1,1
+Europe,Montenegro,Couples,748,Points of Interest & Landmarks,5.0,1,1
+Europe,Netherlands,Business,640,Nature & Wildlife Areas,4.5,2,2
+Europe,Netherlands,Business,650,Beaches,5.0,1,1
+Europe,Netherlands,Business,841,Water Parks,4.0,1,1
+Europe,Netherlands,Couples,1133,Caverns & Caves,4.0,1,1
+Europe,Netherlands,Couples,1166,Flea & Street Markets,3.3333333333333335,7,7
+Europe,Netherlands,Couples,1171,Volcanos,3.75,4,4
+Europe,Netherlands,Couples,1220,Ballets,3.25,1,1
+Europe,Netherlands,Couples,1225,Ancient Ruins,3.0,2,2
+Europe,Netherlands,Couples,1238,Ancient Ruins,3.75,2,2
+Europe,Netherlands,Couples,1280,Points of Interest & Landmarks,3.5,2,2
+Europe,Netherlands,Couples,1297,Historic Sites,3.357142857142857,7,7
+Europe,Netherlands,Couples,369,Beaches,2.739130434782609,23,23
+Europe,Netherlands,Couples,481,Beaches,3.75,4,4
+Europe,Netherlands,Couples,640,Nature & Wildlife Areas,4.0997375328083985,127,127
+Europe,Netherlands,Couples,650,Beaches,3.6341463414634148,41,41
+Europe,Netherlands,Couples,673,Beaches,3.9375,16,16
+Europe,Netherlands,Couples,737,Religious Sites,3.9375,32,32
+Europe,Netherlands,Couples,748,Points of Interest & Landmarks,3.930735930735931,77,77
+Europe,Netherlands,Couples,749,Waterfalls,3.5,18,18
+Europe,Netherlands,Couples,824,Religious Sites,3.6153846153846154,26,26
+Europe,Netherlands,Couples,841,Water Parks,4.833333333333333,12,12
+Europe,Netherlands,Couples,877,Beaches,4.0,1,1
+Europe,Netherlands,Couples,888,National Parks,4.125,8,8
+Europe,Netherlands,Couples,897,Waterfalls,3.0,1,1
+Europe,Netherlands,Couples,920,Neighborhoods,5.0,1,1
+Europe,Netherlands,Couples,928,Spas,5.0,2,2
+Europe,Netherlands,Couples,937,Points of Interest & Landmarks,2.0,1,1
+Europe,Netherlands,Couples,947,Volcanos,4.0,1,1
+Europe,Netherlands,Couples,949,Speciality Museums,3.0,1,1
+Europe,Netherlands,Couples,975,Nature & Wildlife Areas,4.0,1,1
+Europe,Netherlands,Family,1171,Volcanos,4.4,4,4
+Europe,Netherlands,Family,1238,Ancient Ruins,5.0,2,2
+Europe,Netherlands,Family,1297,Historic Sites,3.0,2,2
+Europe,Netherlands,Family,369,Beaches,3.5,4,4
+Europe,Netherlands,Family,481,Beaches,4.6,5,5
+Europe,Netherlands,Family,640,Nature & Wildlife Areas,3.7674418604651163,43,43
+Europe,Netherlands,Family,650,Beaches,3.7058823529411766,17,17
+Europe,Netherlands,Family,673,Beaches,3.5714285714285716,7,7
+Europe,Netherlands,Family,737,Religious Sites,3.4285714285714284,7,7
+Europe,Netherlands,Family,748,Points of Interest & Landmarks,4.0,23,23
+Europe,Netherlands,Family,749,Waterfalls,3.1666666666666665,12,12
+Europe,Netherlands,Family,824,Religious Sites,3.6,5,5
+Europe,Netherlands,Family,841,Water Parks,4.791666666666667,24,24
+Europe,Netherlands,Family,888,National Parks,2.8,5,5
+Europe,Netherlands,Family,897,Waterfalls,5.0,1,1
+Europe,Netherlands,Family,947,Volcanos,5.0,1,1
+Europe,Netherlands,Friends,1166,Flea & Street Markets,3.888888888888889,3,3
+Europe,Netherlands,Friends,1171,Volcanos,4.666666666666667,1,1
+Europe,Netherlands,Friends,1220,Ballets,4.0,1,1
+Europe,Netherlands,Friends,1297,Historic Sites,4.5,3,3
+Europe,Netherlands,Friends,369,Beaches,3.0,6,6
+Europe,Netherlands,Friends,481,Beaches,3.0,1,1
+Europe,Netherlands,Friends,640,Nature & Wildlife Areas,4.222222222222222,27,27
+Europe,Netherlands,Friends,650,Beaches,3.375,8,8
+Europe,Netherlands,Friends,673,Beaches,4.6,5,5
+Europe,Netherlands,Friends,737,Religious Sites,4.166666666666667,6,6
+Europe,Netherlands,Friends,748,Points of Interest & Landmarks,4.470588235294118,17,17
+Europe,Netherlands,Friends,749,Waterfalls,4.166666666666667,6,6
+Europe,Netherlands,Friends,824,Religious Sites,3.5555555555555554,9,9
+Europe,Netherlands,Friends,841,Water Parks,4.733333333333333,15,15
+Europe,Netherlands,Friends,888,National Parks,5.0,1,1
+Europe,Netherlands,Friends,928,Spas,5.0,1,1
+Europe,Netherlands,Friends,947,Volcanos,5.0,1,1
+Europe,Netherlands,Solo,1280,Points of Interest & Landmarks,2.0,1,1
+Europe,Netherlands,Solo,1297,Historic Sites,1.0,1,1
+Europe,Netherlands,Solo,369,Beaches,3.6666666666666665,3,3
+Europe,Netherlands,Solo,640,Nature & Wildlife Areas,3.8333333333333335,24,24
+Europe,Netherlands,Solo,650,Beaches,3.6666666666666665,9,9
+Europe,Netherlands,Solo,673,Beaches,3.5,8,8
+Europe,Netherlands,Solo,737,Religious Sites,3.6,5,5
+Europe,Netherlands,Solo,748,Points of Interest & Landmarks,4.083333333333333,12,12
+Europe,Netherlands,Solo,749,Waterfalls,3.6666666666666665,3,3
+Europe,Netherlands,Solo,824,Religious Sites,3.0,1,1
+Europe,Netherlands,Solo,841,Water Parks,4.0,1,1
+Europe,Netherlands,Solo,877,Beaches,5.0,1,1
+Europe,Netherlands,Solo,888,National Parks,4.0,1,1
+Europe,Netherlands,Solo,920,Neighborhoods,4.0,2,2
+Europe,Netherlands,Solo,928,Spas,5.0,1,1
+Europe,Norway,Business,481,Beaches,5.0,1,1
+Europe,Norway,Business,824,Religious Sites,5.0,1,1
+Europe,Norway,Couples,369,Beaches,4.0,2,2
+Europe,Norway,Couples,481,Beaches,3.6666666666666665,3,3
+Europe,Norway,Couples,640,Nature & Wildlife Areas,4.214285714285714,28,28
+Europe,Norway,Couples,650,Beaches,3.1666666666666665,6,6
+Europe,Norway,Couples,673,Beaches,3.0,2,2
+Europe,Norway,Couples,737,Religious Sites,3.0,1,1
+Europe,Norway,Couples,748,Points of Interest & Landmarks,3.3333333333333335,9,9
+Europe,Norway,Couples,749,Waterfalls,4.0,2,2
+Europe,Norway,Couples,824,Religious Sites,4.8,5,5
+Europe,Norway,Couples,841,Water Parks,5.0,4,4
+Europe,Norway,Couples,947,Volcanos,5.0,2,2
+Europe,Norway,Family,369,Beaches,1.0,2,2
+Europe,Norway,Family,481,Beaches,4.0,5,5
+Europe,Norway,Family,640,Nature & Wildlife Areas,4.375,8,8
+Europe,Norway,Family,650,Beaches,4.0,3,3
+Europe,Norway,Family,673,Beaches,5.0,1,1
+Europe,Norway,Family,748,Points of Interest & Landmarks,4.0,4,4
+Europe,Norway,Family,749,Waterfalls,3.5,2,2
+Europe,Norway,Family,824,Religious Sites,5.0,1,1
+Europe,Norway,Family,841,Water Parks,3.75,4,4
+Europe,Norway,Friends,369,Beaches,2.5,2,2
+Europe,Norway,Friends,481,Beaches,2.0,2,2
+Europe,Norway,Friends,640,Nature & Wildlife Areas,4.368421052631579,19,19
+Europe,Norway,Friends,650,Beaches,3.5,4,4
+Europe,Norway,Friends,673,Beaches,4.4,5,5
+Europe,Norway,Friends,737,Religious Sites,4.0,1,1
+Europe,Norway,Friends,748,Points of Interest & Landmarks,4.0,4,4
+Europe,Norway,Friends,749,Waterfalls,3.6666666666666665,3,3
+Europe,Norway,Friends,824,Religious Sites,5.0,1,1
+Europe,Norway,Friends,841,Water Parks,5.0,1,1
+Europe,Norway,Solo,369,Beaches,4.5,2,2
+Europe,Norway,Solo,481,Beaches,5.0,1,1
+Europe,Norway,Solo,640,Nature & Wildlife Areas,5.0,2,2
+Europe,Norway,Solo,650,Beaches,3.5,2,2
+Europe,Norway,Solo,673,Beaches,4.0,1,1
+Europe,Norway,Solo,749,Waterfalls,3.0,1,1
+Europe,Norway,Solo,824,Religious Sites,3.0,1,1
+Europe,Poland,Business,1133,Caverns & Caves,5.0,2,2
+Europe,Poland,Business,1166,Flea & Street Markets,4.375,4,4
+Europe,Poland,Business,1225,Ancient Ruins,4.0,1,1
+Europe,Poland,Business,1278,History Museums,4.25,2,2
+Europe,Poland,Couples,1133,Caverns & Caves,5.0,3,3
+Europe,Poland,Couples,1137,National Parks,3.0,2,2
+Europe,Poland,Couples,1166,Flea & Street Markets,3.8787878787878785,11,11
+Europe,Poland,Couples,1171,Volcanos,4.2027777777777775,14,14
+Europe,Poland,Couples,1220,Ballets,4.666666666666667,3,3
+Europe,Poland,Couples,1225,Ancient Ruins,3.4285714285714284,7,7
+Europe,Poland,Couples,1238,Ancient Ruins,3.9166666666666665,4,4
+Europe,Poland,Couples,1278,History Museums,2.9,5,5
+Europe,Poland,Couples,1280,Points of Interest & Landmarks,3.357142857142857,7,7
+Europe,Poland,Couples,1297,Historic Sites,3.4,15,15
+Europe,Poland,Couples,369,Beaches,3.5,4,4
+Europe,Poland,Couples,481,Beaches,4.5,2,2
+Europe,Poland,Couples,640,Nature & Wildlife Areas,4.44,25,25
+Europe,Poland,Couples,650,Beaches,2.0,1,1
+Europe,Poland,Couples,673,Beaches,3.333333333333333,2,2
+Europe,Poland,Couples,737,Religious Sites,4.363636363636363,11,11
+Europe,Poland,Couples,748,Points of Interest & Landmarks,4.142857142857143,14,14
+Europe,Poland,Couples,749,Waterfalls,4.166666666666667,6,6
+Europe,Poland,Couples,824,Religious Sites,4.285714285714286,7,7
+Europe,Poland,Couples,841,Water Parks,4.8,5,5
+Europe,Poland,Family,1133,Caverns & Caves,4.0,2,2
+Europe,Poland,Family,1137,National Parks,3.5,2,2
+Europe,Poland,Family,1166,Flea & Street Markets,3.7333333333333334,10,10
+Europe,Poland,Family,1171,Volcanos,3.9603174603174605,21,21
+Europe,Poland,Family,1225,Ancient Ruins,3.0833333333333335,6,6
+Europe,Poland,Family,1238,Ancient Ruins,4.375,2,2
+Europe,Poland,Family,1278,History Museums,4.458333333333333,12,12
+Europe,Poland,Family,1280,Points of Interest & Landmarks,3.7714285714285714,7,7
+Europe,Poland,Family,1297,Historic Sites,2.95,10,10
+Europe,Poland,Family,369,Beaches,3.0,1,1
+Europe,Poland,Family,481,Beaches,4.5,2,2
+Europe,Poland,Family,640,Nature & Wildlife Areas,4.25,8,8
+Europe,Poland,Family,650,Beaches,3.0,2,2
+Europe,Poland,Family,737,Religious Sites,3.0,2,2
+Europe,Poland,Family,748,Points of Interest & Landmarks,4.4,5,5
+Europe,Poland,Family,749,Waterfalls,3.5,2,2
+Europe,Poland,Family,824,Religious Sites,2.5,2,2
+Europe,Poland,Family,841,Water Parks,5.0,1,1
+Europe,Poland,Family,888,National Parks,5.0,1,1
+Europe,Poland,Friends,1133,Caverns & Caves,4.416666666666667,6,6
+Europe,Poland,Friends,1137,National Parks,3.5833333333333335,6,6
+Europe,Poland,Friends,1166,Flea & Street Markets,3.907777777777778,15,15
+Europe,Poland,Friends,1171,Volcanos,4.295138888888888,24,24
+Europe,Poland,Friends,1220,Ballets,4.5,3,3
+Europe,Poland,Friends,1225,Ancient Ruins,3.0,3,3
+Europe,Poland,Friends,1238,Ancient Ruins,4.25,4,4
+Europe,Poland,Friends,1278,History Museums,4.557777777777778,15,15
+Europe,Poland,Friends,1280,Points of Interest & Landmarks,3.625,6,6
+Europe,Poland,Friends,1297,Historic Sites,3.236111111111111,12,12
+Europe,Poland,Friends,369,Beaches,1.0,1,1
+Europe,Poland,Friends,640,Nature & Wildlife Areas,3.888888888888889,9,9
+Europe,Poland,Friends,650,Beaches,4.0,2,2
+Europe,Poland,Friends,673,Beaches,3.0,1,1
+Europe,Poland,Friends,737,Religious Sites,5.0,2,2
+Europe,Poland,Friends,748,Points of Interest & Landmarks,4.111111111111111,9,9
+Europe,Poland,Friends,749,Waterfalls,4.333333333333333,3,3
+Europe,Poland,Friends,824,Religious Sites,3.5,2,2
+Europe,Poland,Friends,841,Water Parks,4.5,2,2
+Europe,Poland,Friends,975,Nature & Wildlife Areas,4.0,1,1
+Europe,Poland,Solo,1166,Flea & Street Markets,3.7666666666666666,5,5
+Europe,Poland,Solo,1171,Volcanos,4.25,4,4
+Europe,Poland,Solo,1220,Ballets,4.5,1,1
+Europe,Poland,Solo,1225,Ancient Ruins,5.0,1,1
+Europe,Poland,Solo,1238,Ancient Ruins,3.5,2,2
+Europe,Poland,Solo,1278,History Museums,3.857142857142857,7,7
+Europe,Poland,Solo,1280,Points of Interest & Landmarks,3.8333333333333335,3,3
+Europe,Poland,Solo,1297,Historic Sites,3.8,5,5
+Europe,Poland,Solo,640,Nature & Wildlife Areas,4.666666666666667,3,3
+Europe,Poland,Solo,650,Beaches,4.0,1,1
+Europe,Poland,Solo,673,Beaches,3.0,1,1
+Europe,Poland,Solo,737,Religious Sites,5.0,1,1
+Europe,Portugal,Business,1225,Ancient Ruins,3.5,1,1
+Europe,Portugal,Couples,369,Beaches,3.1666666666666665,6,6
+Europe,Portugal,Couples,481,Beaches,4.0,7,7
+Europe,Portugal,Couples,640,Nature & Wildlife Areas,4.4,25,25
+Europe,Portugal,Couples,650,Beaches,3.0,1,1
+Europe,Portugal,Couples,673,Beaches,4.333333333333333,3,3
+Europe,Portugal,Couples,737,Religious Sites,4.0,3,3
+Europe,Portugal,Couples,748,Points of Interest & Landmarks,3.75,12,12
+Europe,Portugal,Couples,749,Waterfalls,3.1,10,10
+Europe,Portugal,Couples,824,Religious Sites,4.0,2,2
+Europe,Portugal,Family,640,Nature & Wildlife Areas,4.4,5,5
+Europe,Portugal,Family,650,Beaches,4.0,1,1
+Europe,Portugal,Family,748,Points of Interest & Landmarks,4.25,2,2
+Europe,Portugal,Family,841,Water Parks,5.0,2,2
+Europe,Portugal,Family,888,National Parks,5.0,1,1
+Europe,Portugal,Friends,369,Beaches,3.0,1,1
+Europe,Portugal,Friends,640,Nature & Wildlife Areas,4.0,9,9
+Europe,Portugal,Friends,650,Beaches,5.0,1,1
+Europe,Portugal,Friends,673,Beaches,2.5,2,2
+Europe,Portugal,Friends,737,Religious Sites,4.333333333333333,3,3
+Europe,Portugal,Friends,748,Points of Interest & Landmarks,4.666666666666667,6,6
+Europe,Portugal,Friends,824,Religious Sites,4.5,6,6
+Europe,Portugal,Solo,1171,Volcanos,4.0,1,1
+Europe,Portugal,Solo,369,Beaches,2.5,2,2
+Europe,Portugal,Solo,481,Beaches,4.0,1,1
+Europe,Portugal,Solo,640,Nature & Wildlife Areas,4.166666666666667,6,6
+Europe,Portugal,Solo,673,Beaches,4.5,2,2
+Europe,Portugal,Solo,737,Religious Sites,4.0,1,1
+Europe,Portugal,Solo,748,Points of Interest & Landmarks,4.6,5,5
+Europe,Portugal,Solo,749,Waterfalls,3.0,1,1
+Europe,Portugal,Solo,824,Religious Sites,3.5,2,2
+Europe,Republic of North Macedonia,Couples,481,Beaches,3.0,1,1
+Europe,Republic of North Macedonia,Couples,640,Nature & Wildlife Areas,5.0,1,1
+Europe,Republic of North Macedonia,Friends,1166,Flea & Street Markets,2.0,1,1
+Europe,Republic of North Macedonia,Friends,369,Beaches,5.0,1,1
+Europe,Republic of North Macedonia,Friends,640,Nature & Wildlife Areas,5.0,2,2
+Europe,Republic of North Macedonia,Friends,673,Beaches,4.0,1,1
+Europe,Republic of North Macedonia,Friends,748,Points of Interest & Landmarks,5.0,1,1
+Europe,Republic of North Macedonia,Friends,749,Waterfalls,5.0,1,1
+Europe,Republic of North Macedonia,Friends,841,Water Parks,4.5,2,2
+Europe,Republic of North Macedonia,Solo,369,Beaches,4.0,1,1
+Europe,Republic of North Macedonia,Solo,650,Beaches,3.0,1,1
+Europe,Republic of North Macedonia,Solo,673,Beaches,5.0,1,1
+Europe,Republic of North Macedonia,Solo,748,Points of Interest & Landmarks,5.0,1,1
+Europe,Republic of North Macedonia,Solo,824,Religious Sites,4.0,1,1
+Europe,Romania,Couples,1238,Ancient Ruins,4.166666666666667,1,1
+Europe,Romania,Couples,369,Beaches,5.0,3,3
+Europe,Romania,Couples,481,Beaches,4.0,9,9
+Europe,Romania,Couples,640,Nature & Wildlife Areas,4.575,40,40
+Europe,Romania,Couples,650,Beaches,4.0,5,5
+Europe,Romania,Couples,673,Beaches,5.0,1,1
+Europe,Romania,Couples,737,Religious Sites,4.7272727272727275,11,11
+Europe,Romania,Couples,748,Points of Interest & Landmarks,4.521739130434782,23,23
+Europe,Romania,Couples,749,Waterfalls,4.25,8,8
+Europe,Romania,Couples,824,Religious Sites,4.4,10,10
+Europe,Romania,Couples,841,Water Parks,3.0,1,1
+Europe,Romania,Family,369,Beaches,2.5,2,2
+Europe,Romania,Family,481,Beaches,4.5,4,4
+Europe,Romania,Family,640,Nature & Wildlife Areas,4.25,8,8
+Europe,Romania,Family,650,Beaches,3.4,5,5
+Europe,Romania,Family,673,Beaches,4.0,2,2
+Europe,Romania,Family,737,Religious Sites,4.333333333333333,3,3
+Europe,Romania,Family,748,Points of Interest & Landmarks,5.0,2,2
+Europe,Romania,Family,824,Religious Sites,4.666666666666667,3,3
+Europe,Romania,Family,841,Water Parks,4.166666666666667,6,6
+Europe,Romania,Friends,481,Beaches,4.0,2,2
+Europe,Romania,Friends,640,Nature & Wildlife Areas,4.555555555555555,9,9
+Europe,Romania,Friends,650,Beaches,3.0,1,1
+Europe,Romania,Friends,737,Religious Sites,4.666666666666667,3,3
+Europe,Romania,Friends,748,Points of Interest & Landmarks,4.5,6,6
+Europe,Romania,Friends,749,Waterfalls,3.8,5,5
+Europe,Romania,Friends,824,Religious Sites,3.0,1,1
+Europe,Romania,Solo,640,Nature & Wildlife Areas,4.0,1,1
+Europe,Romania,Solo,650,Beaches,1.0,1,1
+Europe,Russia,Business,481,Beaches,5.0,1,1
+Europe,Russia,Couples,369,Beaches,3.0,1,1
+Europe,Russia,Couples,481,Beaches,3.5,2,2
+Europe,Russia,Couples,640,Nature & Wildlife Areas,4.4,10,10
+Europe,Russia,Couples,650,Beaches,4.0,2,2
+Europe,Russia,Couples,673,Beaches,4.0,1,1
+Europe,Russia,Couples,737,Religious Sites,3.5,4,4
+Europe,Russia,Couples,748,Points of Interest & Landmarks,4.5,4,4
+Europe,Russia,Couples,749,Waterfalls,3.4,5,5
+Europe,Russia,Couples,824,Religious Sites,4.8,5,5
+Europe,Russia,Couples,841,Water Parks,4.5,2,2
+Europe,Russia,Family,1297,Historic Sites,3.0,1,1
+Europe,Russia,Family,369,Beaches,4.0,2,2
+Europe,Russia,Family,640,Nature & Wildlife Areas,4.25,8,8
+Europe,Russia,Family,650,Beaches,4.0,1,1
+Europe,Russia,Family,673,Beaches,3.5,2,2
+Europe,Russia,Family,737,Religious Sites,4.0,1,1
+Europe,Russia,Family,824,Religious Sites,5.0,1,1
+Europe,Russia,Family,841,Water Parks,3.875,4,4
+Europe,Russia,Friends,369,Beaches,3.0,1,1
+Europe,Russia,Friends,640,Nature & Wildlife Areas,4.714285714285714,7,7
+Europe,Russia,Friends,673,Beaches,4.5,2,2
+Europe,Russia,Friends,737,Religious Sites,5.0,2,2
+Europe,Russia,Friends,748,Points of Interest & Landmarks,1.0,1,1
+Europe,Russia,Friends,824,Religious Sites,4.0,2,2
+Europe,Russia,Friends,841,Water Parks,4.75,4,4
+Europe,Russia,Solo,369,Beaches,5.0,1,1
+Europe,Russia,Solo,640,Nature & Wildlife Areas,5.0,1,1
+Europe,Russia,Solo,650,Beaches,2.0,1,1
+Europe,Russia,Solo,748,Points of Interest & Landmarks,5.0,1,1
+Europe,Serbia,Business,481,Beaches,4.0,1,1
+Europe,Serbia,Couples,369,Beaches,2.3333333333333335,3,3
+Europe,Serbia,Couples,481,Beaches,4.5,2,2
+Europe,Serbia,Couples,640,Nature & Wildlife Areas,4.333333333333333,3,3
+Europe,Serbia,Couples,737,Religious Sites,5.0,1,1
+Europe,Serbia,Couples,748,Points of Interest & Landmarks,5.0,3,3
+Europe,Serbia,Couples,824,Religious Sites,5.0,2,2
+Europe,Serbia,Couples,841,Water Parks,5.0,2,2
+Europe,Serbia,Family,737,Religious Sites,5.0,1,1
+Europe,Serbia,Family,824,Religious Sites,1.0,1,1
+Europe,Serbia,Friends,640,Nature & Wildlife Areas,4.75,4,4
+Europe,Serbia,Friends,650,Beaches,5.0,1,1
+Europe,Serbia,Friends,673,Beaches,3.5,2,2
+Europe,Serbia,Friends,737,Religious Sites,3.0,2,2
+Europe,Serbia,Friends,748,Points of Interest & Landmarks,5.0,4,4
+Europe,Serbia,Friends,749,Waterfalls,5.0,3,3
+Europe,Serbia,Solo,640,Nature & Wildlife Areas,5.0,1,1
+Europe,Slovakia,Couples,1297,Historic Sites,4.5,1,1
+Europe,Slovakia,Couples,369,Beaches,3.3333333333333335,3,3
+Europe,Slovakia,Couples,481,Beaches,5.0,1,1
+Europe,Slovakia,Couples,640,Nature & Wildlife Areas,4.571428571428571,7,7
+Europe,Slovakia,Couples,650,Beaches,2.75,4,4
+Europe,Slovakia,Couples,673,Beaches,5.0,1,1
+Europe,Slovakia,Couples,737,Religious Sites,5.0,1,1
+Europe,Slovakia,Couples,748,Points of Interest & Landmarks,4.666666666666667,6,6
+Europe,Slovakia,Couples,749,Waterfalls,5.0,1,1
+Europe,Slovakia,Couples,824,Religious Sites,5.0,1,1
+Europe,Slovakia,Couples,841,Water Parks,4.5,2,2
+Europe,Slovakia,Family,640,Nature & Wildlife Areas,4.0,1,1
+Europe,Slovakia,Family,737,Religious Sites,3.0,1,1
+Europe,Slovakia,Family,841,Water Parks,5.0,1,1
+Europe,Slovakia,Friends,640,Nature & Wildlife Areas,4.8,5,5
+Europe,Slovakia,Friends,650,Beaches,3.0,3,3
+Europe,Slovakia,Friends,748,Points of Interest & Landmarks,4.5,4,4
+Europe,Slovakia,Friends,749,Waterfalls,4.0,2,2
+Europe,Slovakia,Friends,824,Religious Sites,5.0,1,1
+Europe,Slovakia,Solo,640,Nature & Wildlife Areas,4.0,1,1
+Europe,Slovenia,Business,640,Nature & Wildlife Areas,4.0,1,1
+Europe,Slovenia,Couples,369,Beaches,3.0,1,1
+Europe,Slovenia,Couples,481,Beaches,4.0,3,3
+Europe,Slovenia,Couples,640,Nature & Wildlife Areas,4.2727272727272725,11,11
+Europe,Slovenia,Couples,737,Religious Sites,4.666666666666667,3,3
+Europe,Slovenia,Couples,748,Points of Interest & Landmarks,4.2,10,10
+Europe,Slovenia,Couples,749,Waterfalls,3.8,5,5
+Europe,Slovenia,Couples,824,Religious Sites,3.6666666666666665,3,3
+Europe,Slovenia,Couples,841,Water Parks,5.0,1,1
+Europe,Slovenia,Family,1171,Volcanos,2.0,1,1
+Europe,Slovenia,Family,481,Beaches,1.0,1,1
+Europe,Slovenia,Family,640,Nature & Wildlife Areas,5.0,3,3
+Europe,Slovenia,Family,650,Beaches,2.0,1,1
+Europe,Slovenia,Family,673,Beaches,4.0,1,1
+Europe,Slovenia,Family,737,Religious Sites,5.0,2,2
+Europe,Slovenia,Family,748,Points of Interest & Landmarks,4.0,1,1
+Europe,Slovenia,Friends,1297,Historic Sites,3.166666666666667,2,2
+Europe,Slovenia,Friends,640,Nature & Wildlife Areas,4.666666666666667,3,3
+Europe,Slovenia,Friends,737,Religious Sites,4.0,1,1
+Europe,Slovenia,Friends,748,Points of Interest & Landmarks,4.0,1,1
+Europe,Slovenia,Friends,841,Water Parks,5.0,1,1
+Europe,Slovenia,Solo,737,Religious Sites,5.0,1,1
+Europe,Slovenia,Solo,749,Waterfalls,5.0,1,1
+Europe,Slovenia,Solo,841,Water Parks,4.0,1,1
+Europe,Spain,Business,481,Beaches,4.0,1,1
+Europe,Spain,Couples,1171,Volcanos,4.0,1,1
+Europe,Spain,Couples,1297,Historic Sites,3.125,2,2
+Europe,Spain,Couples,369,Beaches,3.5714285714285716,7,7
+Europe,Spain,Couples,481,Beaches,4.2,5,5
+Europe,Spain,Couples,640,Nature & Wildlife Areas,4.353448275862069,58,58
+Europe,Spain,Couples,650,Beaches,3.75,8,8
+Europe,Spain,Couples,673,Beaches,3.8333333333333335,12,12
+Europe,Spain,Couples,737,Religious Sites,3.727272727272727,11,11
+Europe,Spain,Couples,748,Points of Interest & Landmarks,3.806451612903226,31,31
+Europe,Spain,Couples,749,Waterfalls,3.3333333333333335,6,6
+Europe,Spain,Couples,824,Religious Sites,4.333333333333333,9,9
+Europe,Spain,Couples,841,Water Parks,4.0,2,2
+Europe,Spain,Couples,913,Beaches,1.0,1,1
+Europe,Spain,Couples,947,Volcanos,5.0,1,1
+Europe,Spain,Couples,949,Speciality Museums,3.0,2,2
+Europe,Spain,Family,369,Beaches,2.6666666666666665,3,3
+Europe,Spain,Family,481,Beaches,5.0,2,2
+Europe,Spain,Family,640,Nature & Wildlife Areas,4.0,17,17
+Europe,Spain,Family,650,Beaches,4.0,2,2
+Europe,Spain,Family,673,Beaches,1.5,2,2
+Europe,Spain,Family,737,Religious Sites,4.0,1,1
+Europe,Spain,Family,748,Points of Interest & Landmarks,3.6,5,5
+Europe,Spain,Family,749,Waterfalls,4.0,5,5
+Europe,Spain,Family,824,Religious Sites,3.0,1,1
+Europe,Spain,Family,841,Water Parks,4.75,8,8
+Europe,Spain,Friends,1220,Ballets,5.0,1,1
+Europe,Spain,Friends,369,Beaches,3.0,7,7
+Europe,Spain,Friends,481,Beaches,5.0,1,1
+Europe,Spain,Friends,640,Nature & Wildlife Areas,4.0,21,21
+Europe,Spain,Friends,650,Beaches,3.6666666666666665,3,3
+Europe,Spain,Friends,673,Beaches,4.0,3,3
+Europe,Spain,Friends,737,Religious Sites,3.0,5,5
+Europe,Spain,Friends,748,Points of Interest & Landmarks,4.0,7,7
+Europe,Spain,Friends,824,Religious Sites,5.0,3,3
+Europe,Spain,Friends,841,Water Parks,4.666666666666667,3,3
+Europe,Spain,Friends,888,National Parks,5.0,1,1
+Europe,Spain,Solo,1220,Ballets,5.0,1,1
+Europe,Spain,Solo,640,Nature & Wildlife Areas,3.5,6,6
+Europe,Spain,Solo,650,Beaches,3.0,1,1
+Europe,Spain,Solo,737,Religious Sites,5.0,1,1
+Europe,Spain,Solo,748,Points of Interest & Landmarks,4.0,1,1
+Europe,Spain,Solo,749,Waterfalls,4.5,2,2
+Europe,Spain,Solo,824,Religious Sites,4.0,2,2
+Europe,Sweden,Business,481,Beaches,3.0,1,1
+Europe,Sweden,Couples,1166,Flea & Street Markets,4.0,1,1
+Europe,Sweden,Couples,369,Beaches,3.0,3,3
+Europe,Sweden,Couples,481,Beaches,2.8333333333333335,6,6
+Europe,Sweden,Couples,640,Nature & Wildlife Areas,4.163265306122449,49,49
+Europe,Sweden,Couples,650,Beaches,3.8333333333333335,12,12
+Europe,Sweden,Couples,673,Beaches,3.6,5,5
+Europe,Sweden,Couples,737,Religious Sites,4.25,8,8
+Europe,Sweden,Couples,748,Points of Interest & Landmarks,3.888888888888889,18,18
+Europe,Sweden,Couples,749,Waterfalls,3.5,4,4
+Europe,Sweden,Couples,824,Religious Sites,4.4,5,5
+Europe,Sweden,Couples,841,Water Parks,3.8333333333333335,6,6
+Europe,Sweden,Couples,888,National Parks,4.5,2,2
+Europe,Sweden,Family,1297,Historic Sites,2.0,1,1
+Europe,Sweden,Family,369,Beaches,2.0,2,2
+Europe,Sweden,Family,481,Beaches,3.625,8,8
+Europe,Sweden,Family,640,Nature & Wildlife Areas,3.8214285714285716,14,14
+Europe,Sweden,Family,650,Beaches,3.0,1,1
+Europe,Sweden,Family,673,Beaches,3.2857142857142856,7,7
+Europe,Sweden,Family,737,Religious Sites,4.0,2,2
+Europe,Sweden,Family,748,Points of Interest & Landmarks,3.5555555555555554,9,9
+Europe,Sweden,Family,749,Waterfalls,1.75,4,4
+Europe,Sweden,Family,824,Religious Sites,5.0,1,1
+Europe,Sweden,Family,841,Water Parks,4.142857142857143,7,7
+Europe,Sweden,Friends,369,Beaches,3.75,4,4
+Europe,Sweden,Friends,481,Beaches,4.5,2,2
+Europe,Sweden,Friends,640,Nature & Wildlife Areas,4.357142857142857,14,14
+Europe,Sweden,Friends,650,Beaches,5.0,1,1
+Europe,Sweden,Friends,673,Beaches,1.0,1,1
+Europe,Sweden,Friends,737,Religious Sites,4.333333333333333,6,6
+Europe,Sweden,Friends,748,Points of Interest & Landmarks,3.7142857142857144,7,7
+Europe,Sweden,Friends,749,Waterfalls,3.5,2,2
+Europe,Sweden,Friends,824,Religious Sites,3.3333333333333335,3,3
+Europe,Sweden,Friends,841,Water Parks,5.0,3,3
+Europe,Sweden,Solo,1171,Volcanos,4.333333333333333,1,1
+Europe,Sweden,Solo,369,Beaches,2.8,5,5
+Europe,Sweden,Solo,640,Nature & Wildlife Areas,4.375,8,8
+Europe,Sweden,Solo,650,Beaches,2.0,1,1
+Europe,Sweden,Solo,673,Beaches,4.0,1,1
+Europe,Sweden,Solo,748,Points of Interest & Landmarks,4.0,4,4
+Europe,Sweden,Solo,824,Religious Sites,4.0,1,1
+Europe,Sweden,Solo,841,Water Parks,5.0,1,1
+Europe,Sweden,Solo,937,Points of Interest & Landmarks,3.0,1,1
+Europe,Switzerland,Couples,1166,Flea & Street Markets,3.0,1,1
+Europe,Switzerland,Couples,1297,Historic Sites,5.0,1,1
+Europe,Switzerland,Couples,369,Beaches,2.5,2,2
+Europe,Switzerland,Couples,481,Beaches,3.3333333333333335,3,3
+Europe,Switzerland,Couples,640,Nature & Wildlife Areas,4.457142857142857,35,35
+Europe,Switzerland,Couples,650,Beaches,3.75,4,4
+Europe,Switzerland,Couples,673,Beaches,4.0,8,8
+Europe,Switzerland,Couples,737,Religious Sites,3.75,8,8
+Europe,Switzerland,Couples,748,Points of Interest & Landmarks,4.333333333333333,21,21
+Europe,Switzerland,Couples,749,Waterfalls,3.5,6,6
+Europe,Switzerland,Couples,824,Religious Sites,4.4,5,5
+Europe,Switzerland,Couples,841,Water Parks,3.0,2,2
+Europe,Switzerland,Couples,888,National Parks,5.0,1,1
+Europe,Switzerland,Family,369,Beaches,4.0,1,1
+Europe,Switzerland,Family,481,Beaches,3.75,4,4
+Europe,Switzerland,Family,640,Nature & Wildlife Areas,4.157894736842105,19,19
+Europe,Switzerland,Family,650,Beaches,2.6666666666666665,3,3
+Europe,Switzerland,Family,673,Beaches,4.0,2,2
+Europe,Switzerland,Family,737,Religious Sites,3.0,4,4
+Europe,Switzerland,Family,748,Points of Interest & Landmarks,4.375,8,8
+Europe,Switzerland,Family,749,Waterfalls,5.0,1,1
+Europe,Switzerland,Family,824,Religious Sites,4.5,2,2
+Europe,Switzerland,Family,841,Water Parks,4.62962962962963,9,9
+Europe,Switzerland,Friends,1280,Points of Interest & Landmarks,4.0,1,1
+Europe,Switzerland,Friends,1297,Historic Sites,2.0,1,1
+Europe,Switzerland,Friends,369,Beaches,2.3333333333333335,3,3
+Europe,Switzerland,Friends,481,Beaches,1.0,1,1
+Europe,Switzerland,Friends,640,Nature & Wildlife Areas,3.823529411764706,17,17
+Europe,Switzerland,Friends,650,Beaches,4.0,2,2
+Europe,Switzerland,Friends,673,Beaches,4.0,3,3
+Europe,Switzerland,Friends,737,Religious Sites,4.0,1,1
+Europe,Switzerland,Friends,748,Points of Interest & Landmarks,3.5,10,10
+Europe,Switzerland,Friends,749,Waterfalls,3.0,3,3
+Europe,Switzerland,Friends,824,Religious Sites,3.0,3,3
+Europe,Switzerland,Friends,841,Water Parks,5.0,3,3
+Europe,Switzerland,Solo,1171,Volcanos,4.416666666666667,2,2
+Europe,Switzerland,Solo,1280,Points of Interest & Landmarks,5.0,1,1
+Europe,Switzerland,Solo,369,Beaches,5.0,1,1
+Europe,Switzerland,Solo,640,Nature & Wildlife Areas,3.9,10,10
+Europe,Switzerland,Solo,650,Beaches,4.0,1,1
+Europe,Switzerland,Solo,737,Religious Sites,5.0,1,1
+Europe,Switzerland,Solo,748,Points of Interest & Landmarks,4.222222222222222,9,9
+Europe,Switzerland,Solo,749,Waterfalls,5.0,1,1
+Europe,Switzerland,Solo,824,Religious Sites,4.25,4,4
+Europe,Switzerland,Solo,841,Water Parks,5.0,1,1
+Europe,Ukraine,Couples,640,Nature & Wildlife Areas,4.8,5,5
+Europe,Ukraine,Couples,673,Beaches,4.0,1,1
+Europe,Ukraine,Couples,737,Religious Sites,3.0,1,1
+Europe,Ukraine,Couples,748,Points of Interest & Landmarks,5.0,3,3
+Europe,Ukraine,Couples,749,Waterfalls,4.0,1,1
+Europe,Ukraine,Couples,824,Religious Sites,2.5,1,1
+Europe,Ukraine,Family,640,Nature & Wildlife Areas,4.0,1,1
+Europe,Ukraine,Family,650,Beaches,4.0,1,1
+Europe,Ukraine,Family,748,Points of Interest & Landmarks,5.0,2,2
+Europe,Ukraine,Family,749,Waterfalls,5.0,1,1
+Europe,Ukraine,Family,841,Water Parks,5.0,1,1
+Europe,Ukraine,Solo,481,Beaches,5.0,1,1
+Europe,Ukraine,Solo,640,Nature & Wildlife Areas,4.0,1,1
+Europe,Ukraine,Solo,737,Religious Sites,2.0,1,1
+Europe,United Kingdom,Business,1166,Flea & Street Markets,4.0,2,2
+Europe,United Kingdom,Business,1171,Volcanos,4.5,4,4
+Europe,United Kingdom,Business,1220,Ballets,4.5,5,5
+Europe,United Kingdom,Business,1225,Ancient Ruins,4.0,1,1
+Europe,United Kingdom,Business,1278,History Museums,5.0,1,1
+Europe,United Kingdom,Business,369,Beaches,3.3333333333333335,3,3
+Europe,United Kingdom,Business,481,Beaches,4.5,2,2
+Europe,United Kingdom,Business,640,Nature & Wildlife Areas,4.0,4,4
+Europe,United Kingdom,Business,650,Beaches,3.5,2,2
+Europe,United Kingdom,Business,673,Beaches,5.0,1,1
+Europe,United Kingdom,Business,737,Religious Sites,2.5,2,2
+Europe,United Kingdom,Business,748,Points of Interest & Landmarks,4.0,1,1
+Europe,United Kingdom,Couples,1133,Caverns & Caves,4.25,4,4
+Europe,United Kingdom,Couples,1137,National Parks,3.1666666666666665,3,3
+Europe,United Kingdom,Couples,1166,Flea & Street Markets,3.6358173076923075,16,16
+Europe,United Kingdom,Couples,1171,Volcanos,3.9053030303030307,22,22
+Europe,United Kingdom,Couples,1220,Ballets,4.226190476190476,14,14
+Europe,United Kingdom,Couples,1225,Ancient Ruins,5.0,1,1
+Europe,United Kingdom,Couples,1238,Ancient Ruins,4.55,10,10
+Europe,United Kingdom,Couples,1278,History Museums,4.455555555555555,15,15
+Europe,United Kingdom,Couples,1280,Points of Interest & Landmarks,3.4972222222222222,12,12
+Europe,United Kingdom,Couples,1297,Historic Sites,3.3181818181818183,22,22
+Europe,United Kingdom,Couples,369,Beaches,3.2254901960784315,153,153
+Europe,United Kingdom,Couples,481,Beaches,4.321428571428571,140,140
+Europe,United Kingdom,Couples,640,Nature & Wildlife Areas,4.346528365791702,1181,1181
+Europe,United Kingdom,Couples,650,Beaches,3.86624649859944,238,238
+Europe,United Kingdom,Couples,673,Beaches,3.749314128943759,243,243
+Europe,United Kingdom,Couples,737,Religious Sites,4.112612612612613,148,148
+Europe,United Kingdom,Couples,748,Points of Interest & Landmarks,4.19144893111639,421,421
+Europe,United Kingdom,Couples,749,Waterfalls,3.938775510204082,245,245
+Europe,United Kingdom,Couples,824,Religious Sites,4.121527777777778,144,144
+Europe,United Kingdom,Couples,841,Water Parks,4.7740112994350286,177,177
+Europe,United Kingdom,Couples,888,National Parks,4.25,12,12
+Europe,United Kingdom,Couples,947,Volcanos,3.0,2,2
+Europe,United Kingdom,Couples,975,Nature & Wildlife Areas,5.0,1,1
+Europe,United Kingdom,Family,1133,Caverns & Caves,5.0,1,1
+Europe,United Kingdom,Family,1137,National Parks,4.0,1,1
+Europe,United Kingdom,Family,1166,Flea & Street Markets,3.9615384615384617,13,13
+Europe,United Kingdom,Family,1171,Volcanos,4.354924242424242,28,28
+Europe,United Kingdom,Family,1220,Ballets,4.675,8,8
+Europe,United Kingdom,Family,1225,Ancient Ruins,4.75,4,4
+Europe,United Kingdom,Family,1238,Ancient Ruins,4.351190476190476,8,8
+Europe,United Kingdom,Family,1278,History Museums,4.261904761904762,14,14
+Europe,United Kingdom,Family,1280,Points of Interest & Landmarks,3.8333333333333335,6,6
+Europe,United Kingdom,Family,1297,Historic Sites,3.6031746031746033,21,21
+Europe,United Kingdom,Family,369,Beaches,3.3541666666666665,48,48
+Europe,United Kingdom,Family,481,Beaches,4.435483870967742,62,62
+Europe,United Kingdom,Family,640,Nature & Wildlife Areas,4.268219832735961,279,279
+Europe,United Kingdom,Family,650,Beaches,3.8743961352657004,69,69
+Europe,United Kingdom,Family,673,Beaches,3.824675324675325,77,77
+Europe,United Kingdom,Family,737,Religious Sites,3.9655172413793105,58,58
+Europe,United Kingdom,Family,748,Points of Interest & Landmarks,4.163265306122449,98,98
+Europe,United Kingdom,Family,749,Waterfalls,4.0344827586206895,58,58
+Europe,United Kingdom,Family,824,Religious Sites,4.061728395061729,54,54
+Europe,United Kingdom,Family,841,Water Parks,4.670872274143303,214,214
+Europe,United Kingdom,Family,888,National Parks,4.0,3,3
+Europe,United Kingdom,Family,949,Speciality Museums,5.0,1,1
+Europe,United Kingdom,Friends,1133,Caverns & Caves,5.0,3,3
+Europe,United Kingdom,Friends,1137,National Parks,3.066666666666667,5,5
+Europe,United Kingdom,Friends,1166,Flea & Street Markets,3.9014492753623187,23,23
+Europe,United Kingdom,Friends,1171,Volcanos,4.184523809523809,28,28
+Europe,United Kingdom,Friends,1220,Ballets,4.625,8,8
+Europe,United Kingdom,Friends,1225,Ancient Ruins,4.0,2,2
+Europe,United Kingdom,Friends,1238,Ancient Ruins,4.055555555555555,6,6
+Europe,United Kingdom,Friends,1278,History Museums,4.191666666666666,10,10
+Europe,United Kingdom,Friends,1280,Points of Interest & Landmarks,3.611111111111111,9,9
+Europe,United Kingdom,Friends,1297,Historic Sites,3.290909090909091,11,11
+Europe,United Kingdom,Friends,369,Beaches,3.1578947368421053,57,57
+Europe,United Kingdom,Friends,481,Beaches,4.264705882352941,17,17
+Europe,United Kingdom,Friends,640,Nature & Wildlife Areas,4.361055022715799,283,283
+Europe,United Kingdom,Friends,650,Beaches,4.18,50,50
+Europe,United Kingdom,Friends,673,Beaches,3.784313725490196,51,51
+Europe,United Kingdom,Friends,737,Religious Sites,4.16,50,50
+Europe,United Kingdom,Friends,748,Points of Interest & Landmarks,4.355555555555555,135,135
+Europe,United Kingdom,Friends,749,Waterfalls,3.966666666666667,60,60
+Europe,United Kingdom,Friends,824,Religious Sites,4.089743589743589,39,39
+Europe,United Kingdom,Friends,841,Water Parks,4.620238095238095,84,84
+Europe,United Kingdom,Friends,888,National Parks,5.0,8,8
+Europe,United Kingdom,Friends,920,Neighborhoods,5.0,1,1
+Europe,United Kingdom,Friends,937,Points of Interest & Landmarks,4.0,1,1
+Europe,United Kingdom,Friends,947,Volcanos,5.0,2,2
+Europe,United Kingdom,Friends,975,Nature & Wildlife Areas,5.0,1,1
+Europe,United Kingdom,Solo,1133,Caverns & Caves,4.0,1,1
+Europe,United Kingdom,Solo,1137,National Parks,4.5,1,1
+Europe,United Kingdom,Solo,1166,Flea & Street Markets,3.3833333333333333,12,12
+Europe,United Kingdom,Solo,1171,Volcanos,4.116666666666666,10,10
+Europe,United Kingdom,Solo,1220,Ballets,4.166666666666667,3,3
+Europe,United Kingdom,Solo,1225,Ancient Ruins,4.0,3,3
+Europe,United Kingdom,Solo,1238,Ancient Ruins,4.333333333333333,1,1
+Europe,United Kingdom,Solo,1278,History Museums,4.653061224489796,7,7
+Europe,United Kingdom,Solo,1280,Points of Interest & Landmarks,3.9791666666666665,8,8
+Europe,United Kingdom,Solo,1297,Historic Sites,3.25,2,2
+Europe,United Kingdom,Solo,369,Beaches,3.1538461538461537,26,26
+Europe,United Kingdom,Solo,481,Beaches,4.384615384615385,13,13
+Europe,United Kingdom,Solo,640,Nature & Wildlife Areas,4.408,125,125
+Europe,United Kingdom,Solo,650,Beaches,4.16,25,25
+Europe,United Kingdom,Solo,673,Beaches,3.371794871794872,26,26
+Europe,United Kingdom,Solo,737,Religious Sites,4.105263157894737,19,19
+Europe,United Kingdom,Solo,748,Points of Interest & Landmarks,4.084745762711864,59,59
+Europe,United Kingdom,Solo,749,Waterfalls,3.7777777777777777,18,18
+Europe,United Kingdom,Solo,824,Religious Sites,4.0,23,23
+Europe,United Kingdom,Solo,841,Water Parks,4.666666666666666,7,7
+Europe,United Kingdom,Solo,888,National Parks,5.0,2,2
+Europe,United Kingdom,Solo,897,Waterfalls,4.0,1,1
+Europe,United Kingdom,Solo,920,Neighborhoods,5.0,1,1
+Europe,United Kingdom,Solo,937,Points of Interest & Landmarks,3.0,1,1
+Europe,United Kingdom,Solo,947,Volcanos,5.0,1,1

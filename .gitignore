@@ -1,0 +1,67 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local secrets and Streamlit credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Temporary/editor/OS files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.swp
+*.log
+
+# Manually added attraction photos pending source/licence verification.
+# Keep local files; do not track them until images/manifest.csv is updated.
+images/481.jpg
+images/748.jpg
+images/841.jpg
+images/877.jpg
+images/888.jpg
+images/897.jpg
+images/913.jpg
+images/920.jpg
+images/928.jpg
+images/937.jpg
+images/947.jpg
+images/949.jpg
+images/975.jpg
+images/1137.jpg
+images/1225.jpg
+images/1278.jpg
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing
+.pytest_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db

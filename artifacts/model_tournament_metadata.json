@@ -1,0 +1,60 @@
+{
+  "outer_split": {
+    "method": "GroupShuffleSplit grouped by UserId",
+    "development_rows": 42475,
+    "test_rows": 10455,
+    "development_users": 26824,
+    "test_users": 6706,
+    "user_overlap": 0,
+    "test_fraction": 0.2
+  },
+  "cv": {
+    "folds": 5,
+    "development_user_fraction": 0.6,
+    "cv_rows": 25556,
+    "cv_users": 16094,
+    "validation_rows": 25556,
+    "validation_users": 16094,
+    "validation_uses_all_development_users": false,
+    "final_estimators_refit_on_all_development_rows": true,
+    "regression": "GroupKFold(UserId)",
+    "classification": "StratifiedKFold over one modal VisitMode label per UserId, expanded back to row indices; users remain disjoint.",
+    "classification_stratification": "Each visitor is assigned one modal visit-mode stratum for efficient user-level stratification; all of that visitor's transaction rows stay in one fold.",
+    "preprocessing": "OneHotEncoder/StandardScaler refit inside each fold; CatBoost uses native categorical columns.",
+    "model_selection": "Broad 5-fold tournament, compact finalist tuning on development folds only, one final untouched test evaluation."
+  },
+  "candidate_models": {
+    "regression": [
+      "DummyMean",
+      "Ridge",
+      "ElasticNet",
+      "LinearSVR",
+      "RBFSVR",
+      "KNN",
+      "RandomForest",
+      "ExtraTrees",
+      "HistGradientBoosting",
+      "CatBoost",
+      "XGBoost",
+      "LightGBM"
+    ],
+    "classification": [
+      "DummyMostFrequent",
+      "LogisticRegression",
+      "LinearSVC",
+      "RBFSVC",
+      "KNN",
+      "RandomForest",
+      "ExtraTrees",
+      "HistGradientBoosting",
+      "CatBoost",
+      "XGBoost",
+      "LightGBM"
+    ]
+  },
+  "candidate_failures": {
+    "regression": [],
+    "classification": []
+  },
+  "recommendation": "See recommendation tournament report; recommendation models have separate interaction-level evaluation."
+}

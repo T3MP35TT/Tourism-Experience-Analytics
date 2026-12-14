@@ -1,0 +1,11 @@
+{
+  "project": "Tourism Experience Analytics",
+  "transactions": 52930,
+  "users": 33530,
+  "observed_attractions": 30,
+  "catalogue_attractions": 1698,
+  "rating_model": "LightGBM",
+  "visit_mode_model": "HistGradientBoosting",
+  "recommendation_method": "Hybrid",
+  "user_overlap": 0
+}
